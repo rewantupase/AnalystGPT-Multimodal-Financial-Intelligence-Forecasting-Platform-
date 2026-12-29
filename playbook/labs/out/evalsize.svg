@@ -1,0 +1,347 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="evalsize-figure_1">
+  <g id="evalsize-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="evalsize-axes_1">
+   <g id="evalsize-patch_2">
+    <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+L 433.44 17.518594 
+L 58.860313 17.518594 
+L 58.860313 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="evalsize-matplotlib.axis_1">
+    <g id="evalsize-xtick_1">
+     <g id="evalsize-line2d_1">
+      <path d="M 75.886662 218.439063 
+L 75.886662 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_2">
+      <defs>
+       <path id="evalsize-m5e284e3028" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="75.886662" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="75.886662" y="234.55625" transform="rotate(-0 75.886662 234.55625)">25</text>
+     </g>
+    </g>
+    <g id="evalsize-xtick_2">
+     <g id="evalsize-line2d_3">
+      <path d="M 132.64116 218.439063 
+L 132.64116 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_4">
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="132.64116" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="132.64116" y="234.55625" transform="rotate(-0 132.64116 234.55625)">50</text>
+     </g>
+    </g>
+    <g id="evalsize-xtick_3">
+     <g id="evalsize-line2d_5">
+      <path d="M 189.395658 218.439063 
+L 189.395658 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_6">
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="189.395658" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="189.395658" y="234.55625" transform="rotate(-0 189.395658 234.55625)">100</text>
+     </g>
+    </g>
+    <g id="evalsize-xtick_4">
+     <g id="evalsize-line2d_7">
+      <path d="M 246.150156 218.439063 
+L 246.150156 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_8">
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="246.150156" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.150156" y="234.55625" transform="rotate(-0 246.150156 234.55625)">200</text>
+     </g>
+    </g>
+    <g id="evalsize-xtick_5">
+     <g id="evalsize-line2d_9">
+      <path d="M 302.904654 218.439063 
+L 302.904654 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_10">
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="302.904654" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="302.904654" y="234.55625" transform="rotate(-0 302.904654 234.55625)">400</text>
+     </g>
+    </g>
+    <g id="evalsize-xtick_6">
+     <g id="evalsize-line2d_11">
+      <path d="M 359.659152 218.439063 
+L 359.659152 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_12">
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="359.659152" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="359.659152" y="234.55625" transform="rotate(-0 359.659152 234.55625)">800</text>
+     </g>
+    </g>
+    <g id="evalsize-xtick_7">
+     <g id="evalsize-line2d_13">
+      <path d="M 416.413651 218.439063 
+L 416.413651 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_14">
+      <g>
+       <use xlink:href="#evalsize-m5e284e3028" x="416.413651" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.413651" y="234.55625" transform="rotate(-0 416.413651 234.55625)">1600</text>
+     </g>
+    </g>
+    <g id="evalsize-text_8">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.150156" y="250.557187" transform="rotate(-0 246.150156 250.557187)">Questions in the eval set</text>
+    </g>
+   </g>
+   <g id="evalsize-matplotlib.axis_2">
+    <g id="evalsize-ytick_1">
+     <g id="evalsize-line2d_15">
+      <path d="M 58.860313 218.439062 
+L 433.44 218.439062 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_16">
+      <defs>
+       <path id="evalsize-m767a584a1e" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="218.439062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="222.997656" transform="rotate(-0 51.860313 222.997656)">60</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_2">
+     <g id="evalsize-line2d_17">
+      <path d="M 58.860313 193.324004 
+L 433.44 193.324004 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_18">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="193.324004" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="197.882598" transform="rotate(-0 51.860313 197.882598)">65</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_3">
+     <g id="evalsize-line2d_19">
+      <path d="M 58.860313 168.208945 
+L 433.44 168.208945 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_20">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="168.208945" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="172.767539" transform="rotate(-0 51.860313 172.767539)">70</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_4">
+     <g id="evalsize-line2d_21">
+      <path d="M 58.860313 143.093887 
+L 433.44 143.093887 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_22">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="143.093887" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="147.65248" transform="rotate(-0 51.860313 147.65248)">75</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_5">
+     <g id="evalsize-line2d_23">
+      <path d="M 58.860313 117.978828 
+L 433.44 117.978828 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_24">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="117.978828" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="122.537422" transform="rotate(-0 51.860313 122.537422)">80</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_6">
+     <g id="evalsize-line2d_25">
+      <path d="M 58.860313 92.86377 
+L 433.44 92.86377 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_26">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="92.86377" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="97.422363" transform="rotate(-0 51.860313 97.422363)">85</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_7">
+     <g id="evalsize-line2d_27">
+      <path d="M 58.860313 67.748711 
+L 433.44 67.748711 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_28">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="67.748711" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="72.307305" transform="rotate(-0 51.860313 72.307305)">90</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_8">
+     <g id="evalsize-line2d_29">
+      <path d="M 58.860313 42.633652 
+L 433.44 42.633652 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_30">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="42.633652" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_16">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="47.192246" transform="rotate(-0 51.860313 47.192246)">95</text>
+     </g>
+    </g>
+    <g id="evalsize-ytick_9">
+     <g id="evalsize-line2d_31">
+      <path d="M 58.860313 17.518594 
+L 433.44 17.518594 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalsize-line2d_32">
+      <g>
+       <use xlink:href="#evalsize-m767a584a1e" x="58.860313" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalsize-text_17">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="22.077188" transform="rotate(-0 51.860313 22.077188)">100</text>
+     </g>
+    </g>
+    <g id="evalsize-text_18">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="117.978828" transform="rotate(-90 22.0725 117.978828)">Measured accuracy, 95% range (%)</text>
+    </g>
+   </g>
+   <g id="evalsize-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="evalsize-m42a0227e75" d="M 75.886662 -227.181996 
+L 75.886662 -69.660348 
+L 132.64116 -92.728859 
+L 189.395658 -109.04076 
+L 246.150156 -120.575016 
+L 302.904654 -128.730966 
+L 359.659152 -134.498094 
+L 416.413651 -138.576069 
+L 416.413651 -158.266275 
+L 416.413651 -158.266275 
+L 359.659152 -162.34425 
+L 302.904654 -168.111378 
+L 246.150156 -176.267328 
+L 189.395658 -187.801584 
+L 132.64116 -204.113484 
+L 75.886662 -227.181996 
+z
+"/>
+    </defs>
+    <g clip-path="url(#evalsize-pd2eb702ce7)">
+     <use xlink:href="#evalsize-m42a0227e75" x="0" y="266.4" style="fill: #257de0; fill-opacity: 0.22"/>
+    </g>
+   </g>
+   <g id="evalsize-line2d_33">
+    <path d="M 75.886662 117.978828 
+L 132.64116 117.978828 
+L 189.395658 117.978828 
+L 246.150156 117.978828 
+L 302.904654 117.978828 
+L 359.659152 117.978828 
+L 416.413651 117.978828 
+" clip-path="url(#evalsize-pd2eb702ce7)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="evalsize-patch_3">
+    <path d="M 58.860313 218.439062 
+L 58.860313 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="evalsize-patch_4">
+    <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="evalsize-text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="132.64116" y="56.286516" transform="rotate(-0 132.64116 56.286516)">±11.1</text>
+   </g>
+   <g id="evalsize-text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.150156" y="84.132672" transform="rotate(-0 246.150156 84.132672)">±5.5</text>
+   </g>
+   <g id="evalsize-text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="359.659152" y="98.05575" transform="rotate(-0 359.659152 98.05575)">±2.8</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="evalsize-pd2eb702ce7">
+   <rect x="58.860313" y="17.518594" width="374.579687" height="200.920469"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,315 @@
+<svg viewBox="0 0 504 273.6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="quant-figure_1">
+  <g id="quant-patch_1">
+   <path d="M 0 273.6 
+L 504 273.6 
+L 504 0 
+L 0 0 
+L 0 273.6 
+z
+" style="fill: none"/>
+  </g>
+  <g id="quant-axes_1">
+   <g id="quant-patch_2">
+    <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+L 491.04 15.445179 
+L 55.040938 15.445179 
+L 55.040938 225.639062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="quant-matplotlib.axis_1">
+    <g id="quant-xtick_1">
+     <g id="quant-line2d_1">
+      <defs>
+       <path id="quant-m97b24346ef" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="93.419872" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="93.419872" y="241.75625" transform="rotate(-0 93.419872 241.75625)">32</text>
+     </g>
+    </g>
+    <g id="quant-xtick_2">
+     <g id="quant-line2d_2">
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="153.293404" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="153.293404" y="241.75625" transform="rotate(-0 153.293404 241.75625)">8</text>
+     </g>
+    </g>
+    <g id="quant-xtick_3">
+     <g id="quant-line2d_3">
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="213.166936" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="213.166936" y="241.75625" transform="rotate(-0 213.166936 241.75625)">6</text>
+     </g>
+    </g>
+    <g id="quant-xtick_4">
+     <g id="quant-line2d_4">
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="273.040469" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="273.040469" y="241.75625" transform="rotate(-0 273.040469 241.75625)">5</text>
+     </g>
+    </g>
+    <g id="quant-xtick_5">
+     <g id="quant-line2d_5">
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="332.914001" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="332.914001" y="241.75625" transform="rotate(-0 332.914001 241.75625)">4</text>
+     </g>
+    </g>
+    <g id="quant-xtick_6">
+     <g id="quant-line2d_6">
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="392.787533" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="392.787533" y="241.75625" transform="rotate(-0 392.787533 241.75625)">3</text>
+     </g>
+    </g>
+    <g id="quant-xtick_7">
+     <g id="quant-line2d_7">
+      <g>
+       <use xlink:href="#quant-m97b24346ef" x="452.661066" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="452.661066" y="241.75625" transform="rotate(-0 452.661066 241.75625)">2</text>
+     </g>
+    </g>
+    <g id="quant-text_8">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="273.040469" y="257.757187" transform="rotate(-0 273.040469 257.757187)">Bits per weight</text>
+    </g>
+   </g>
+   <g id="quant-matplotlib.axis_2">
+    <g id="quant-ytick_1">
+     <g id="quant-line2d_8">
+      <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_9">
+      <defs>
+       <path id="quant-m6bb91abbaa" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="230.197656" transform="rotate(-0 48.040938 230.197656)">0.0</text>
+     </g>
+    </g>
+    <g id="quant-ytick_2">
+     <g id="quant-line2d_10">
+      <path d="M 55.040938 191.716313 
+L 491.04 191.716313 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_11">
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="191.716313" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="196.274907" transform="rotate(-0 48.040938 196.274907)">0.5</text>
+     </g>
+    </g>
+    <g id="quant-ytick_3">
+     <g id="quant-line2d_12">
+      <path d="M 55.040938 157.793564 
+L 491.04 157.793564 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_13">
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="157.793564" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="162.352158" transform="rotate(-0 48.040938 162.352158)">1.0</text>
+     </g>
+    </g>
+    <g id="quant-ytick_4">
+     <g id="quant-line2d_14">
+      <path d="M 55.040938 123.870815 
+L 491.04 123.870815 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_15">
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="123.870815" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="128.429409" transform="rotate(-0 48.040938 128.429409)">1.5</text>
+     </g>
+    </g>
+    <g id="quant-ytick_5">
+     <g id="quant-line2d_16">
+      <path d="M 55.040938 89.948066 
+L 491.04 89.948066 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_17">
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="89.948066" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="94.50666" transform="rotate(-0 48.040938 94.50666)">2.0</text>
+     </g>
+    </g>
+    <g id="quant-ytick_6">
+     <g id="quant-line2d_18">
+      <path d="M 55.040938 56.025317 
+L 491.04 56.025317 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_19">
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="56.025317" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="60.583911" transform="rotate(-0 48.040938 60.583911)">2.5</text>
+     </g>
+    </g>
+    <g id="quant-ytick_7">
+     <g id="quant-line2d_20">
+      <path d="M 55.040938 22.102568 
+L 491.04 22.102568 
+" clip-path="url(#quant-pef31edbc0c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="quant-line2d_21">
+      <g>
+       <use xlink:href="#quant-m6bb91abbaa" x="55.040938" y="22.102568" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="quant-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="26.661162" transform="rotate(-0 48.040938 26.661162)">3.0</text>
+     </g>
+    </g>
+    <g id="quant-text_16">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="120.542121" transform="rotate(-90 22.074375 120.542121)">Validation loss (lower is better)</text>
+    </g>
+   </g>
+   <g id="quant-patch_3">
+    <path d="M 74.859077 225.639062 
+L 111.980667 225.639062 
+L 111.980667 111.207735 
+L 74.859077 111.207735 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #257de0"/>
+   </g>
+   <g id="quant-patch_4">
+    <path d="M 134.732609 225.639062 
+L 171.854199 225.639062 
+L 171.854199 111.2042 
+L 134.732609 111.2042 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #257de0"/>
+   </g>
+   <g id="quant-patch_5">
+    <path d="M 194.606141 225.639062 
+L 231.727731 225.639062 
+L 231.727731 111.097216 
+L 194.606141 111.097216 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #257de0"/>
+   </g>
+   <g id="quant-patch_6">
+    <path d="M 254.479674 225.639062 
+L 291.601264 225.639062 
+L 291.601264 110.951157 
+L 254.479674 110.951157 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #257de0"/>
+   </g>
+   <g id="quant-patch_7">
+    <path d="M 314.353206 225.639062 
+L 351.474796 225.639062 
+L 351.474796 110.208659 
+L 314.353206 110.208659 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #257de0"/>
+   </g>
+   <g id="quant-patch_8">
+    <path d="M 374.226738 225.639062 
+L 411.348328 225.639062 
+L 411.348328 105.600179 
+L 374.226738 105.600179 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #f47230"/>
+   </g>
+   <g id="quant-patch_9">
+    <path d="M 434.100271 225.639062 
+L 471.221861 225.639062 
+L 471.221861 25.454411 
+L 434.100271 25.454411 
+z
+" clip-path="url(#quant-pef31edbc0c)" style="fill: #f47230"/>
+   </g>
+   <g id="quant-patch_10">
+    <path d="M 55.040938 225.639062 
+L 55.040938 15.445179 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="quant-patch_11">
+    <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="quant-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="93.419872" y="107.815461" transform="rotate(-0 93.419872 107.815461)">1.69</text>
+   </g>
+   <g id="quant-text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="153.293404" y="107.811925" transform="rotate(-0 153.293404 107.811925)">1.69</text>
+   </g>
+   <g id="quant-text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="213.166936" y="107.704941" transform="rotate(-0 213.166936 107.704941)">1.69</text>
+   </g>
+   <g id="quant-text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="273.040469" y="107.558882" transform="rotate(-0 273.040469 107.558882)">1.69</text>
+   </g>
+   <g id="quant-text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="332.914001" y="106.816384" transform="rotate(-0 332.914001 106.816384)">1.70</text>
+   </g>
+   <g id="quant-text_22">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="392.787533" y="102.207904" transform="rotate(-0 392.787533 102.207904)">1.77</text>
+   </g>
+   <g id="quant-text_23">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="452.661066" y="22.062136" transform="rotate(-0 452.661066 22.062136)">2.95</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="quant-pef31edbc0c">
+   <rect x="55.040938" y="15.445179" width="435.999063" height="210.193884"/>
+  </clipPath>
+ </defs>
+</svg>

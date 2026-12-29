@@ -1,0 +1,33 @@
+{
+ "sizes": {
+  "English": [
+   33,
+   33,
+   11
+  ],
+  "Hindi": [
+   24,
+   64,
+   64
+  ],
+  "Number": [
+   10,
+   10,
+   10
+  ]
+ },
+ "pieces": [
+  "T",
+  "he ",
+  "k",
+  "ing ",
+  "will ",
+  "sp",
+  "ea",
+  "k ",
+  "to the ",
+  "peop",
+  "le"
+ ],
+ "compression": 2.1892616715012863
+}

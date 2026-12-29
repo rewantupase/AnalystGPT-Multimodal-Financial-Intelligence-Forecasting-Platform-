@@ -1,0 +1,556 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="overfit-figure_1">
+  <g id="overfit-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="overfit-axes_1">
+   <g id="overfit-patch_2">
+    <path d="M 64.400938 218.439063 
+L 433.44 218.439063 
+L 433.44 12.96 
+L 64.400938 12.96 
+L 64.400938 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="overfit-matplotlib.axis_1">
+    <g id="overfit-xtick_1">
+     <g id="overfit-line2d_1">
+      <path d="M 109.132945 218.439063 
+L 109.132945 12.96 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_2">
+      <defs>
+       <path id="overfit-ma609df5e4d" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#overfit-ma609df5e4d" x="109.132945" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="109.132945" y="234.55625" transform="rotate(-0 109.132945 234.55625)">2</text>
+     </g>
+    </g>
+    <g id="overfit-xtick_2">
+     <g id="overfit-line2d_3">
+      <path d="M 165.047955 218.439063 
+L 165.047955 12.96 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_4">
+      <g>
+       <use xlink:href="#overfit-ma609df5e4d" x="165.047955" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="165.047955" y="234.55625" transform="rotate(-0 165.047955 234.55625)">4</text>
+     </g>
+    </g>
+    <g id="overfit-xtick_3">
+     <g id="overfit-line2d_5">
+      <path d="M 220.962964 218.439063 
+L 220.962964 12.96 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_6">
+      <g>
+       <use xlink:href="#overfit-ma609df5e4d" x="220.962964" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="220.962964" y="234.55625" transform="rotate(-0 220.962964 234.55625)">6</text>
+     </g>
+    </g>
+    <g id="overfit-xtick_4">
+     <g id="overfit-line2d_7">
+      <path d="M 276.877973 218.439063 
+L 276.877973 12.96 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_8">
+      <g>
+       <use xlink:href="#overfit-ma609df5e4d" x="276.877973" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="276.877973" y="234.55625" transform="rotate(-0 276.877973 234.55625)">8</text>
+     </g>
+    </g>
+    <g id="overfit-xtick_5">
+     <g id="overfit-line2d_9">
+      <path d="M 332.792983 218.439063 
+L 332.792983 12.96 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_10">
+      <g>
+       <use xlink:href="#overfit-ma609df5e4d" x="332.792983" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="332.792983" y="234.55625" transform="rotate(-0 332.792983 234.55625)">10</text>
+     </g>
+    </g>
+    <g id="overfit-xtick_6">
+     <g id="overfit-line2d_11">
+      <path d="M 388.707992 218.439063 
+L 388.707992 12.96 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_12">
+      <g>
+       <use xlink:href="#overfit-ma609df5e4d" x="388.707992" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="388.707992" y="234.55625" transform="rotate(-0 388.707992 234.55625)">12</text>
+     </g>
+    </g>
+    <g id="overfit-text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="248.920469" y="250.557188" transform="rotate(-0 248.920469 250.557188)">Model complexity (polynomial degree)</text>
+    </g>
+   </g>
+   <g id="overfit-matplotlib.axis_2">
+    <g id="overfit-ytick_1">
+     <g id="overfit-line2d_13">
+      <path d="M 64.400938 186.284406 
+L 433.44 186.284406 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_14">
+      <defs>
+       <path id="overfit-m43b02e7496" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#overfit-m43b02e7496" x="64.400938" y="186.284406" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_8">
+      <!-- $\mathdefault{10^{-1}}$ -->
+      <g style="fill: currentColor" transform="translate(29.200938 191.864406)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_2">
+     <g id="overfit-line2d_15">
+      <path d="M 64.400938 139.643476 
+L 433.44 139.643476 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_16">
+      <g>
+       <use xlink:href="#overfit-m43b02e7496" x="64.400938" y="139.643476" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_9">
+      <!-- $\mathdefault{10^{0}}$ -->
+      <g style="fill: currentColor" transform="translate(36.280938 145.283476)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_3">
+     <g id="overfit-line2d_17">
+      <path d="M 64.400938 93.002547 
+L 433.44 93.002547 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_18">
+      <g>
+       <use xlink:href="#overfit-m43b02e7496" x="64.400938" y="93.002547" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_10">
+      <!-- $\mathdefault{10^{1}}$ -->
+      <g style="fill: currentColor" transform="translate(36.280938 98.582547)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_4">
+     <g id="overfit-line2d_19">
+      <path d="M 64.400938 46.361618 
+L 433.44 46.361618 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="overfit-line2d_20">
+      <g>
+       <use xlink:href="#overfit-m43b02e7496" x="64.400938" y="46.361618" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="overfit-text_11">
+      <!-- $\mathdefault{10^{2}}$ -->
+      <g style="fill: currentColor" transform="translate(36.280938 52.001618)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">2</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_5">
+     <g id="overfit-line2d_21">
+      <defs>
+       <path id="overfit-m44d1b211fe" d="M 0 0 
+L -2 0 
+" style="stroke: currentColor; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="210.671956" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_6">
+     <g id="overfit-line2d_22">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="204.844697" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_7">
+     <g id="overfit-line2d_23">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="200.324724" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_8">
+     <g id="overfit-line2d_24">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="196.631637" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_9">
+     <g id="overfit-line2d_25">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="193.509177" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_10">
+     <g id="overfit-line2d_26">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="190.804379" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_11">
+     <g id="overfit-line2d_27">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="188.418577" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_12">
+     <g id="overfit-line2d_28">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="172.244087" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_13">
+     <g id="overfit-line2d_29">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="164.031027" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_14">
+     <g id="overfit-line2d_30">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="158.203768" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_15">
+     <g id="overfit-line2d_31">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="153.683795" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_16">
+     <g id="overfit-line2d_32">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="149.990708" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_17">
+     <g id="overfit-line2d_33">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="146.868248" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_18">
+     <g id="overfit-line2d_34">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="144.163449" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_19">
+     <g id="overfit-line2d_35">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="141.777648" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_20">
+     <g id="overfit-line2d_36">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="125.603158" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_21">
+     <g id="overfit-line2d_37">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="117.390098" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_22">
+     <g id="overfit-line2d_38">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="111.562839" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_23">
+     <g id="overfit-line2d_39">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="107.042866" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_24">
+     <g id="overfit-line2d_40">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="103.349779" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_25">
+     <g id="overfit-line2d_41">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="100.227319" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_26">
+     <g id="overfit-line2d_42">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="97.52252" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_27">
+     <g id="overfit-line2d_43">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="95.136719" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_28">
+     <g id="overfit-line2d_44">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="78.962229" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_29">
+     <g id="overfit-line2d_45">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="70.749169" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_30">
+     <g id="overfit-line2d_46">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="64.92191" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_31">
+     <g id="overfit-line2d_47">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="60.401937" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_32">
+     <g id="overfit-line2d_48">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="56.70885" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_33">
+     <g id="overfit-line2d_49">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="53.58639" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_34">
+     <g id="overfit-line2d_50">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="50.881591" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_35">
+     <g id="overfit-line2d_51">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="48.49579" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_36">
+     <g id="overfit-line2d_52">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="32.321299" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_37">
+     <g id="overfit-line2d_53">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="24.10824" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_38">
+     <g id="overfit-line2d_54">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="18.280981" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-ytick_39">
+     <g id="overfit-line2d_55">
+      <g>
+       <use xlink:href="#overfit-m44d1b211fe" x="64.400938" y="13.761008" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="overfit-text_12">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.318125" y="115.699531" transform="rotate(-90 22.318125 115.699531)">Mean squared error (log)</text>
+    </g>
+   </g>
+   <g id="overfit-line2d_56">
+    <path d="M 81.17544 165.691115 
+L 109.132945 166.932903 
+L 137.09045 192.368591 
+L 165.047955 193.977422 
+L 193.005459 195.149456 
+L 220.962964 196.624534 
+L 248.920469 198.624802 
+L 276.877973 200.032001 
+L 304.835478 203.222191 
+L 332.792983 204.581677 
+L 360.750488 206.143702 
+L 388.707992 206.742358 
+L 416.665497 209.099105 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="overfit-line2d_57">
+    <path d="M 81.17544 160.665121 
+L 109.132945 159.335644 
+L 137.09045 183.146145 
+L 165.047955 181.949614 
+L 193.005459 180.388757 
+L 220.962964 179.014648 
+L 248.920469 175.622911 
+L 276.877973 163.432776 
+L 304.835478 143.692715 
+L 332.792983 129.941144 
+L 360.750488 106.823501 
+L 388.707992 49.807104 
+L 416.665497 22.299957 
+" clip-path="url(#overfit-pf0148c2d62)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="overfit-line2d_58">
+    <defs>
+     <path id="overfit-m4d209807c6" d="M 0 4.5 
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981 
+C 4.025852 2.338109 4.5 1.193414 4.5 0 
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981 
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5 
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981 
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0 
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981 
+C -2.338109 4.025852 -1.193414 4.5 0 4.5 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#overfit-pf0148c2d62)">
+     <use xlink:href="#overfit-m4d209807c6" x="137.09045" y="183.146145" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="overfit-patch_3">
+    <path d="M 64.400938 218.439063 
+L 64.400938 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="overfit-patch_4">
+    <path d="M 64.400938 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="overfit-patch_5">
+    <path d="M 137.09045 148.026343 
+Q 137.09045 164.585209 137.09045 181.144076 
+" style="fill: none; stroke: #808080; stroke-linecap: round"/>
+   </g>
+   <g id="overfit-text_13">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="137.09045" y="141.146145" transform="rotate(-0 137.09045 141.146145)">sweet spot: degree 3</text>
+   </g>
+   <g id="overfit-text_14">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="360.750488" y="97.303156" transform="rotate(-0 360.750488 97.303156)">unseen data</text>
+   </g>
+   <g id="overfit-text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="360.750488" y="215.826746" transform="rotate(-0 360.750488 215.826746)">training data</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="overfit-pf0148c2d62">
+   <rect x="64.400938" y="12.96" width="369.039062" height="205.479063"/>
+  </clipPath>
+ </defs>
+</svg>

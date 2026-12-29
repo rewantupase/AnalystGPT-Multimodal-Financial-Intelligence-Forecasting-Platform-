@@ -1,0 +1,979 @@
+<svg viewBox="0 0 576 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="qlearn-figure_1">
+  <g id="qlearn-patch_1">
+   <path d="M 0 266.4 
+L 576 266.4 
+L 576 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="qlearn-axes_1">
+   <g id="qlearn-patch_2">
+    <path d="M 43.594063 218.439063 
+L 321.387859 218.439063 
+L 321.387859 15.695943 
+L 43.594063 15.695943 
+L 43.594063 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="qlearn-matplotlib.axis_1">
+    <g id="qlearn-xtick_1">
+     <g id="qlearn-line2d_1">
+      <path d="M 56.221053 218.439063 
+L 56.221053 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_2">
+      <defs>
+       <path id="qlearn-mb417084214" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="56.221053" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="56.221053" y="234.55625" transform="rotate(-0 56.221053 234.55625)">0</text>
+     </g>
+    </g>
+    <g id="qlearn-xtick_2">
+     <g id="qlearn-line2d_3">
+      <path d="M 99.390252 218.439063 
+L 99.390252 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_4">
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="99.390252" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="99.390252" y="234.55625" transform="rotate(-0 99.390252 234.55625)">100</text>
+     </g>
+    </g>
+    <g id="qlearn-xtick_3">
+     <g id="qlearn-line2d_5">
+      <path d="M 142.559451 218.439063 
+L 142.559451 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_6">
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="142.559451" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="142.559451" y="234.55625" transform="rotate(-0 142.559451 234.55625)">200</text>
+     </g>
+    </g>
+    <g id="qlearn-xtick_4">
+     <g id="qlearn-line2d_7">
+      <path d="M 185.728651 218.439063 
+L 185.728651 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_8">
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="185.728651" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="185.728651" y="234.55625" transform="rotate(-0 185.728651 234.55625)">300</text>
+     </g>
+    </g>
+    <g id="qlearn-xtick_5">
+     <g id="qlearn-line2d_9">
+      <path d="M 228.89785 218.439063 
+L 228.89785 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_10">
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="228.89785" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="228.89785" y="234.55625" transform="rotate(-0 228.89785 234.55625)">400</text>
+     </g>
+    </g>
+    <g id="qlearn-xtick_6">
+     <g id="qlearn-line2d_11">
+      <path d="M 272.067049 218.439063 
+L 272.067049 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_12">
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="272.067049" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="272.067049" y="234.55625" transform="rotate(-0 272.067049 234.55625)">500</text>
+     </g>
+    </g>
+    <g id="qlearn-xtick_7">
+     <g id="qlearn-line2d_13">
+      <path d="M 315.236248 218.439063 
+L 315.236248 15.695943 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_14">
+      <g>
+       <use xlink:href="#qlearn-mb417084214" x="315.236248" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="315.236248" y="234.55625" transform="rotate(-0 315.236248 234.55625)">600</text>
+     </g>
+    </g>
+    <g id="qlearn-text_8">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="182.490961" y="250.557188" transform="rotate(-0 182.490961 250.557188)">Episode</text>
+    </g>
+   </g>
+   <g id="qlearn-matplotlib.axis_2">
+    <g id="qlearn-ytick_1">
+     <g id="qlearn-line2d_15">
+      <path d="M 43.594063 192.798988 
+L 321.387859 192.798988 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_16">
+      <defs>
+       <path id="qlearn-m9bee2aea02" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#qlearn-m9bee2aea02" x="43.594063" y="192.798988" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="36.594063" y="197.357582" transform="rotate(-0 36.594063 197.357582)">4</text>
+     </g>
+    </g>
+    <g id="qlearn-ytick_2">
+     <g id="qlearn-line2d_17">
+      <path d="M 43.594063 160.339546 
+L 321.387859 160.339546 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_18">
+      <g>
+       <use xlink:href="#qlearn-m9bee2aea02" x="43.594063" y="160.339546" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="36.594063" y="164.89814" transform="rotate(-0 36.594063 164.89814)">5</text>
+     </g>
+    </g>
+    <g id="qlearn-ytick_3">
+     <g id="qlearn-line2d_19">
+      <path d="M 43.594063 127.880104 
+L 321.387859 127.880104 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_20">
+      <g>
+       <use xlink:href="#qlearn-m9bee2aea02" x="43.594063" y="127.880104" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="36.594063" y="132.438697" transform="rotate(-0 36.594063 132.438697)">6</text>
+     </g>
+    </g>
+    <g id="qlearn-ytick_4">
+     <g id="qlearn-line2d_21">
+      <path d="M 43.594063 95.420661 
+L 321.387859 95.420661 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_22">
+      <g>
+       <use xlink:href="#qlearn-m9bee2aea02" x="43.594063" y="95.420661" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="36.594063" y="99.979255" transform="rotate(-0 36.594063 99.979255)">7</text>
+     </g>
+    </g>
+    <g id="qlearn-ytick_5">
+     <g id="qlearn-line2d_23">
+      <path d="M 43.594063 62.961219 
+L 321.387859 62.961219 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_24">
+      <g>
+       <use xlink:href="#qlearn-m9bee2aea02" x="43.594063" y="62.961219" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="36.594063" y="67.519813" transform="rotate(-0 36.594063 67.519813)">8</text>
+     </g>
+    </g>
+    <g id="qlearn-ytick_6">
+     <g id="qlearn-line2d_25">
+      <path d="M 43.594063 30.501777 
+L 321.387859 30.501777 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="qlearn-line2d_26">
+      <g>
+       <use xlink:href="#qlearn-m9bee2aea02" x="43.594063" y="30.501777" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="qlearn-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="36.594063" y="35.060371" transform="rotate(-0 36.594063 35.060371)">9</text>
+     </g>
+    </g>
+    <g id="qlearn-text_15">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.07625" y="117.067503" transform="rotate(-90 22.07625 117.067503)">Average reward per episode</text>
+    </g>
+   </g>
+   <g id="qlearn-line2d_27">
+    <path d="M 56.221053 209.223466 
+L 56.652745 157.822136 
+L 57.516129 107.142127 
+L 58.379513 79.472255 
+L 58.811205 73.615129 
+L 59.242897 65.99798 
+L 59.674589 61.460872 
+L 60.106281 55.048328 
+L 60.537973 52.530918 
+L 61.401357 46.334771 
+L 62.696433 41.76881 
+L 63.128125 40.145838 
+L 63.559817 37.844824 
+L 64.423201 35.349054 
+L 65.718277 33.574604 
+L 66.149969 34.519534 
+L 67.013353 34.209366 
+L 67.445045 35.54381 
+L 67.876737 35.558237 
+L 68.308429 35.442825 
+L 68.740121 35.507744 
+L 69.171813 34.267072 
+L 69.603505 34.303138 
+L 70.035197 36.979239 
+L 70.898581 37.087437 
+L 71.330273 35.54381 
+L 71.761965 35.392333 
+L 72.193657 36.820548 
+L 72.625349 35.399546 
+L 73.057041 35.421186 
+L 73.488733 34.021823 
+L 74.352117 33.697229 
+L 74.783809 32.204094 
+L 75.215501 33.524112 
+L 75.647193 33.43034 
+L 76.078885 34.829702 
+L 76.510577 31.908353 
+L 76.942269 30.472924 
+L 77.805653 30.206035 
+L 78.237345 30.234888 
+L 78.669037 28.806673 
+L 79.964113 28.849952 
+L 80.395805 27.544361 
+L 80.827497 29.030282 
+L 81.259189 29.051922 
+L 81.690881 27.796823 
+L 82.122573 27.703052 
+L 82.554265 26.325329 
+L 82.985957 26.491232 
+L 84.281033 26.599431 
+L 84.712725 27.96994 
+L 85.576109 28.027646 
+L 86.007801 27.854529 
+L 86.439493 29.246678 
+L 86.871185 29.427009 
+L 87.302877 27.96994 
+L 87.734569 28.056499 
+L 88.166261 30.86965 
+L 88.597953 31.013915 
+L 89.461337 31.028341 
+L 89.893029 32.398851 
+L 90.324721 32.406064 
+L 90.756413 33.747721 
+L 91.188105 32.470983 
+L 92.051488 32.737872 
+L 92.48318 32.752298 
+L 92.914872 31.482773 
+L 93.346564 34.166087 
+L 93.778256 34.245432 
+L 94.209948 35.709714 
+L 94.64164 32.889349 
+L 95.936716 32.737872 
+L 96.368408 31.331296 
+L 96.8001 31.302443 
+L 97.231792 30.054558 
+L 97.663484 31.4972 
+L 98.526868 31.208671 
+L 99.390252 31.165392 
+L 99.821944 28.359454 
+L 100.685328 28.287322 
+L 101.11702 28.157484 
+L 101.980404 28.323388 
+L 102.412096 28.207976 
+L 103.27548 31.136539 
+L 103.707172 31.078834 
+L 104.138864 29.643405 
+L 105.002248 29.650618 
+L 106.297324 29.657831 
+L 106.729016 29.592912 
+L 107.160708 28.070925 
+L 108.024092 28.106991 
+L 108.455784 28.106991 
+L 108.887476 28.39552 
+L 109.319168 27.082716 
+L 110.182552 26.82304 
+L 110.614244 29.578486 
+L 111.045936 29.549633 
+L 111.477628 29.636192 
+L 111.90932 29.455861 
+L 112.341012 32.2618 
+L 112.772704 33.754934 
+L 114.499472 34.086742 
+L 114.931164 34.000183 
+L 115.362856 33.776574 
+L 115.794548 33.791 
+L 116.22624 32.492623 
+L 116.657932 32.449343 
+L 117.089624 29.787669 
+L 117.953008 29.787669 
+L 118.3847 29.953573 
+L 118.816392 27.111568 
+L 119.248084 25.733845 
+L 119.679776 25.813191 
+L 120.111468 27.22698 
+L 120.54316 27.299112 
+L 120.974852 28.525357 
+L 121.406544 28.604703 
+L 122.70162 28.39552 
+L 123.133312 29.94636 
+L 123.565004 29.794882 
+L 123.996696 29.852588 
+L 124.428388 31.150966 
+L 125.291772 31.107686 
+L 125.723464 31.028341 
+L 126.155156 32.434917 
+L 126.586848 32.355572 
+L 127.01854 33.646736 
+L 127.450232 32.189668 
+L 128.313616 32.377211 
+L 128.745308 33.855919 
+L 129.177 33.841493 
+L 129.608692 32.341145 
+L 130.040384 32.326719 
+L 130.472076 33.769361 
+L 130.903768 32.398851 
+L 132.198844 32.470983 
+L 133.49392 28.222403 
+L 134.357304 27.998793 
+L 134.788996 29.383729 
+L 135.220688 27.948301 
+L 136.515764 27.948301 
+L 136.947456 26.556151 
+L 137.379148 26.657136 
+L 137.81084 26.613857 
+L 138.674224 26.700415 
+L 139.105916 26.592217 
+L 139.969299 26.671563 
+L 140.832683 29.72275 
+L 141.264375 28.316174 
+L 142.559451 28.532571 
+L 142.991143 31.316869 
+L 143.854527 31.194245 
+L 144.286219 31.136539 
+L 144.717911 33.805427 
+L 145.149603 33.83428 
+L 145.581295 35.226429 
+L 146.444679 35.219216 
+L 147.308063 32.247373 
+L 147.739755 34.973967 
+L 148.171447 34.937901 
+L 148.603139 36.272344 
+L 149.034831 36.250705 
+L 149.466523 33.387061 
+L 149.898215 33.401487 
+L 150.329907 33.242796 
+L 150.761599 33.300502 
+L 151.193291 30.465711 
+L 151.624983 30.545056 
+L 152.056675 29.109627 
+L 152.488367 29.037495 
+L 152.920059 29.145693 
+L 153.783443 29.124054 
+L 154.215135 26.282049 
+L 154.646827 26.332542 
+L 155.078519 24.918753 
+L 155.510211 24.91154 
+L 155.941903 26.368608 
+L 157.236979 26.469593 
+L 157.668671 27.81125 
+L 158.100363 27.804036 
+L 158.532055 27.926661 
+L 158.963747 29.427009 
+L 159.395439 29.398156 
+L 159.827131 29.52078 
+L 160.258823 30.941783 
+L 161.122207 30.91293 
+L 161.553899 32.24016 
+L 161.985591 32.211307 
+L 162.417283 30.833584 
+L 162.848975 32.2618 
+L 163.280667 32.333932 
+L 163.712359 32.2618 
+L 164.144051 32.44213 
+L 164.575743 33.805427 
+L 165.007435 33.891985 
+L 165.439127 32.384424 
+L 165.870819 33.791 
+L 166.302511 33.704442 
+L 166.734203 32.420491 
+L 167.597587 32.550328 
+L 168.029279 31.165392 
+L 168.892663 31.446707 
+L 169.324355 29.953573 
+L 169.756047 31.223098 
+L 170.187739 31.179818 
+L 171.051123 28.330601 
+L 171.914507 28.034859 
+L 172.346199 26.541725 
+L 172.777891 26.772548 
+L 174.936351 26.750908 
+L 175.799735 29.549633 
+L 176.231427 28.345027 
+L 177.094811 28.35224 
+L 178.821579 28.453225 
+L 179.684963 28.128631 
+L 180.116655 29.628978 
+L 180.548347 29.766029 
+L 181.411731 29.751603 
+L 182.275115 26.895172 
+L 183.138499 26.772548 
+L 183.570191 26.895172 
+L 184.001883 26.873532 
+L 184.865267 27.00337 
+L 185.296959 26.974517 
+L 186.160343 27.147634 
+L 186.592035 25.618434 
+L 187.455419 25.560728 
+L 187.88711 25.524662 
+L 188.318802 25.625647 
+L 189.613878 25.45253 
+L 190.477262 25.2722 
+L 192.20403 25.344332 
+L 192.635722 25.243347 
+L 193.067414 26.671563 
+L 193.499106 26.541725 
+L 193.930798 26.570578 
+L 194.36249 26.46238 
+L 195.225874 26.476806 
+L 195.657566 26.750908 
+L 196.089258 26.859106 
+L 196.52095 26.837466 
+L 196.952642 28.272895 
+L 197.384334 28.272895 
+L 198.247718 31.244737 
+L 199.111102 31.09326 
+L 199.542794 29.679471 
+L 200.406178 29.715537 
+L 200.83787 29.881441 
+L 202.132946 29.787669 
+L 202.564638 31.150966 
+L 202.99633 31.172605 
+L 203.428022 29.758816 
+L 203.859714 29.693897 
+L 204.291406 28.294535 
+L 204.723098 28.150271 
+L 205.15479 28.287322 
+L 206.018174 31.223098 
+L 206.881558 31.266377 
+L 207.31325 32.615247 
+L 208.608326 32.507049 
+L 209.040018 31.086047 
+L 210.766786 31.489986 
+L 211.198478 29.960786 
+L 211.63017 29.975213 
+L 212.061862 28.496505 
+L 213.356938 28.532571 
+L 213.78863 27.039436 
+L 214.652014 27.162061 
+L 215.083706 27.263046 
+L 215.515398 28.669622 
+L 216.810474 27.998793 
+L 217.242166 28.063712 
+L 217.673858 29.513567 
+L 218.10555 29.398156 
+L 218.968934 29.556846 
+L 219.400626 29.491927 
+L 219.832318 30.840798 
+L 220.695702 30.819158 
+L 221.559086 30.638828 
+L 221.990778 29.232252 
+L 222.42247 29.376516 
+L 222.854162 29.376516 
+L 223.285854 29.571273 
+L 223.717546 29.448648 
+L 224.149238 27.99158 
+L 224.58093 28.006006 
+L 225.012622 29.463075 
+L 225.444314 27.919448 
+L 225.876006 29.311597 
+L 226.307698 27.99158 
+L 226.73939 27.883382 
+L 227.171082 30.91293 
+L 228.034466 30.768666 
+L 228.89785 30.660467 
+L 229.329542 32.05983 
+L 229.761234 31.922779 
+L 230.192926 31.937205 
+L 230.624618 32.117536 
+L 231.05631 32.124749 
+L 231.488002 30.631615 
+L 232.351386 30.68932 
+L 232.783078 32.023764 
+L 233.21477 32.175241 
+L 233.646462 29.044709 
+L 235.37323 29.037495 
+L 235.804921 27.645346 
+L 236.236613 27.897808 
+L 236.668305 27.926661 
+L 237.099997 29.369303 
+L 237.531689 29.390943 
+L 237.963381 32.290653 
+L 238.395073 32.225734 
+L 239.258457 29.470288 
+L 239.690149 29.34045 
+L 240.121841 29.499141 
+L 240.985225 29.549633 
+L 241.416917 30.89129 
+L 242.711993 30.86965 
+L 243.143685 30.833584 
+L 243.575377 29.326024 
+L 244.007069 29.232252 
+L 244.438761 26.267623 
+L 245.733837 26.152212 
+L 246.165529 27.652559 
+L 246.597221 27.616493 
+L 247.460605 30.682107 
+L 247.892297 29.275531 
+L 249.187373 29.297171 
+L 249.619065 29.196186 
+L 250.050757 30.631615 
+L 250.482449 30.660467 
+L 250.914141 30.862437 
+L 252.209217 30.848011 
+L 252.640909 29.448648 
+L 253.072601 29.477501 
+L 253.935985 26.534512 
+L 254.799369 26.82304 
+L 255.662753 26.866319 
+L 256.094445 26.996157 
+L 256.526137 25.618434 
+L 256.957829 25.813191 
+L 257.389521 25.748272 
+L 258.252905 25.993521 
+L 258.684597 25.971881 
+L 259.116289 26.065653 
+L 259.547981 26.022374 
+L 259.979673 27.436163 
+L 260.411365 27.551574 
+L 260.843057 28.914871 
+L 261.274749 28.712901 
+L 261.706441 28.655195 
+L 262.138133 28.467652 
+L 262.569825 28.460439 
+L 263.001517 29.830948 
+L 264.728285 29.463075 
+L 266.023361 29.665045 
+L 266.455053 28.251255 
+L 266.886745 29.628978 
+L 267.318437 28.207976 
+L 267.750129 29.780456 
+L 268.613513 29.996852 
+L 269.045205 29.94636 
+L 269.476897 28.561423 
+L 269.908589 28.539784 
+L 270.340281 28.712901 
+L 270.771973 28.55421 
+L 271.203665 28.821099 
+L 271.635357 28.857165 
+L 272.067049 28.604703 
+L 272.930433 28.525357 
+L 273.362125 27.017797 
+L 273.793817 28.417159 
+L 274.225509 28.207976 
+L 275.088893 28.106991 
+L 275.520585 29.54242 
+L 276.815661 29.398156 
+L 277.247353 29.52078 
+L 277.679045 29.282744 
+L 278.542429 29.217826 
+L 279.405813 29.232252 
+L 279.837505 30.667681 
+L 280.700889 27.847316 
+L 281.132581 29.232252 
+L 281.564273 29.232252 
+L 281.995965 29.376516 
+L 282.427657 32.225734 
+L 282.859349 32.348358 
+L 283.291041 32.348358 
+L 283.722732 33.690015 
+L 284.154424 33.711655 
+L 284.586116 33.61067 
+L 285.881192 33.675589 
+L 286.312884 32.218521 
+L 287.176268 32.276226 
+L 288.039652 32.449343 
+L 288.471344 30.927356 
+L 288.903036 28.056499 
+L 289.334728 27.998793 
+L 289.76642 28.085352 
+L 290.198112 26.577791 
+L 291.061496 26.794187 
+L 291.493188 26.772548 
+L 291.92488 28.164697 
+L 293.219956 28.121418 
+L 293.651648 28.135844 
+L 294.08334 26.592217 
+L 294.946724 26.628283 
+L 295.378416 26.613857 
+L 295.810108 26.411887 
+L 296.2418 27.717478 
+L 296.673492 27.962727 
+L 297.968568 27.99158 
+L 298.40026 26.411887 
+L 299.695336 26.635497 
+L 300.127028 28.01322 
+L 300.55872 28.020433 
+L 300.990412 29.253892 
+L 302.285488 29.412582 
+L 302.71718 27.962727 
+L 303.580564 27.78961 
+L 305.307332 28.049286 
+L 306.170716 28.020433 
+L 307.0341 28.121418 
+L 307.465792 26.830253 
+L 308.760868 27.017797 
+L 308.760868 27.017797 
+" clip-path="url(#qlearn-p910bcc228a)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="qlearn-patch_3">
+    <path d="M 43.594063 218.439063 
+L 43.594063 15.695943 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="qlearn-patch_4">
+    <path d="M 43.594063 218.439063 
+L 321.387859 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="qlearn-axes_2">
+   <g id="qlearn-patch_5">
+    <path d="M 350.550922 218.439063 
+L 553.294041 218.439063 
+L 553.294041 15.695943 
+L 350.550922 15.695943 
+L 350.550922 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="qlearn-matplotlib.axis_3"/>
+   <g id="qlearn-matplotlib.axis_4"/>
+   <g id="qlearn-patch_6">
+    <path d="M 351.361894 16.506916 
+L 390.288573 16.506916 
+L 390.288573 55.433595 
+L 351.361894 55.433595 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.399002"/>
+   </g>
+   <g id="qlearn-patch_7">
+    <path d="M 391.910518 16.506916 
+L 430.837197 16.506916 
+L 430.837197 55.433595 
+L 391.910518 55.433595 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.421055"/>
+   </g>
+   <g id="qlearn-patch_8">
+    <path d="M 432.459142 16.506916 
+L 471.385821 16.506916 
+L 471.385821 55.433595 
+L 432.459142 55.433595 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.444269"/>
+   </g>
+   <g id="qlearn-patch_9">
+    <path d="M 473.007766 16.506916 
+L 511.934445 16.506916 
+L 511.934445 55.433595 
+L 473.007766 55.433595 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.197207"/>
+   </g>
+   <g id="qlearn-patch_10">
+    <path d="M 513.55639 16.506916 
+L 552.483069 16.506916 
+L 552.483069 55.433595 
+L 513.55639 55.433595 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.08"/>
+   </g>
+   <g id="qlearn-patch_11">
+    <path d="M 351.361894 57.05554 
+L 390.288573 57.05554 
+L 390.288573 95.982218 
+L 351.361894 95.982218 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.421055"/>
+   </g>
+   <g id="qlearn-patch_12">
+    <path d="M 391.910518 57.05554 
+L 430.837197 57.05554 
+L 430.837197 95.982218 
+L 391.910518 95.982218 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #808080"/>
+   </g>
+   <g id="qlearn-patch_13">
+    <path d="M 432.459142 57.05554 
+L 471.385821 57.05554 
+L 471.385821 95.982218 
+L 432.459142 95.982218 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.468704"/>
+   </g>
+   <g id="qlearn-patch_14">
+    <path d="M 473.007766 57.05554 
+L 511.934445 57.05554 
+L 511.934445 95.982218 
+L 473.007766 95.982218 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #808080"/>
+   </g>
+   <g id="qlearn-patch_15">
+    <path d="M 513.55639 57.05554 
+L 552.483069 57.05554 
+L 552.483069 95.982218 
+L 513.55639 95.982218 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.118218"/>
+   </g>
+   <g id="qlearn-patch_16">
+    <path d="M 351.361894 97.604163 
+L 390.288573 97.604163 
+L 390.288573 136.530842 
+L 351.361894 136.530842 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.444269"/>
+   </g>
+   <g id="qlearn-patch_17">
+    <path d="M 391.910518 97.604163 
+L 430.837197 97.604163 
+L 430.837197 136.530842 
+L 391.910518 136.530842 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #808080"/>
+   </g>
+   <g id="qlearn-patch_18">
+    <path d="M 432.459142 97.604163 
+L 471.385821 97.604163 
+L 471.385821 136.530842 
+L 432.459142 136.530842 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.494425"/>
+   </g>
+   <g id="qlearn-patch_19">
+    <path d="M 473.007766 97.604163 
+L 511.934445 97.604163 
+L 511.934445 136.530842 
+L 473.007766 136.530842 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #f47230"/>
+   </g>
+   <g id="qlearn-patch_20">
+    <path d="M 513.55639 97.604163 
+L 552.483069 97.604163 
+L 552.483069 136.530842 
+L 513.55639 136.530842 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.239753"/>
+   </g>
+   <g id="qlearn-patch_21">
+    <path d="M 351.361894 138.152787 
+L 390.288573 138.152787 
+L 390.288573 177.079466 
+L 351.361894 177.079466 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.468704"/>
+   </g>
+   <g id="qlearn-patch_22">
+    <path d="M 391.910518 138.152787 
+L 430.837197 138.152787 
+L 430.837197 177.079466 
+L 391.910518 177.079466 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.494425"/>
+   </g>
+   <g id="qlearn-patch_23">
+    <path d="M 432.459142 138.152787 
+L 471.385821 138.152787 
+L 471.385821 177.079466 
+L 432.459142 177.079466 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.5215"/>
+   </g>
+   <g id="qlearn-patch_24">
+    <path d="M 473.007766 138.152787 
+L 511.934445 138.152787 
+L 511.934445 177.079466 
+L 473.007766 177.079466 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #808080"/>
+   </g>
+   <g id="qlearn-patch_25">
+    <path d="M 513.55639 138.152787 
+L 552.483069 138.152787 
+L 552.483069 177.079466 
+L 513.55639 177.079466 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.448928"/>
+   </g>
+   <g id="qlearn-patch_26">
+    <path d="M 351.361894 178.701411 
+L 390.288573 178.701411 
+L 390.288573 217.62809 
+L 351.361894 217.62809 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.494425"/>
+   </g>
+   <g id="qlearn-patch_27">
+    <path d="M 391.910518 178.701411 
+L 430.837197 178.701411 
+L 430.837197 217.62809 
+L 391.910518 217.62809 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.5215"/>
+   </g>
+   <g id="qlearn-patch_28">
+    <path d="M 432.459142 178.701411 
+L 471.385821 178.701411 
+L 471.385821 217.62809 
+L 432.459142 217.62809 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.55"/>
+   </g>
+   <g id="qlearn-patch_29">
+    <path d="M 473.007766 178.701411 
+L 511.934445 178.701411 
+L 511.934445 217.62809 
+L 473.007766 217.62809 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #257de0; opacity: 0.58"/>
+   </g>
+   <g id="qlearn-patch_30">
+    <path d="M 513.55639 178.701411 
+L 552.483069 178.701411 
+L 552.483069 217.62809 
+L 513.55639 217.62809 
+z
+" clip-path="url(#qlearn-p40ada41e5a)" style="fill: #00a888"/>
+   </g>
+   <g id="qlearn-patch_31">
+    <path d="M 350.550922 218.439063 
+L 350.550922 15.695943 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="qlearn-patch_32">
+    <path d="M 350.550922 218.439063 
+L 553.294041 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="qlearn-text_16">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="370.825234" y="40.386271" transform="rotate(-0 370.825234 40.386271)">↓</text>
+   </g>
+   <g id="qlearn-text_17">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="411.373858" y="40.386271" transform="rotate(-0 411.373858 40.386271)">→</text>
+   </g>
+   <g id="qlearn-text_18">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="451.922482" y="40.386271" transform="rotate(-0 451.922482 40.386271)">↓</text>
+   </g>
+   <g id="qlearn-text_19">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="492.471105" y="40.386271" transform="rotate(-0 492.471105 40.386271)">←</text>
+   </g>
+   <g id="qlearn-text_20">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="533.019729" y="40.386271" transform="rotate(-0 533.019729 40.386271)">↓</text>
+   </g>
+   <g id="qlearn-text_21">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="370.825234" y="80.934895" transform="rotate(-0 370.825234 80.934895)">↓</text>
+   </g>
+   <g id="qlearn-text_22">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="451.922482" y="80.934895" transform="rotate(-0 451.922482 80.934895)">↓</text>
+   </g>
+   <g id="qlearn-text_23">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="533.019729" y="80.934895" transform="rotate(-0 533.019729 80.934895)">↓</text>
+   </g>
+   <g id="qlearn-text_24">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="370.825234" y="121.483518" transform="rotate(-0 370.825234 121.483518)">↓</text>
+   </g>
+   <g id="qlearn-text_25">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="451.922482" y="121.483518" transform="rotate(-0 451.922482 121.483518)">↓</text>
+   </g>
+   <g id="qlearn-text_26">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="492.471105" y="119.925354" transform="rotate(-0 492.471105 119.925354)">pit</text>
+   </g>
+   <g id="qlearn-text_27">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="533.019729" y="121.483518" transform="rotate(-0 533.019729 121.483518)">↓</text>
+   </g>
+   <g id="qlearn-text_28">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="370.825234" y="162.032142" transform="rotate(-0 370.825234 162.032142)">↓</text>
+   </g>
+   <g id="qlearn-text_29">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="411.373858" y="162.032142" transform="rotate(-0 411.373858 162.032142)">↓</text>
+   </g>
+   <g id="qlearn-text_30">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="451.922482" y="162.032142" transform="rotate(-0 451.922482 162.032142)">↓</text>
+   </g>
+   <g id="qlearn-text_31">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="533.019729" y="162.032142" transform="rotate(-0 533.019729 162.032142)">↓</text>
+   </g>
+   <g id="qlearn-text_32">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="370.825234" y="202.580766" transform="rotate(-0 370.825234 202.580766)">→</text>
+   </g>
+   <g id="qlearn-text_33">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="411.373858" y="202.580766" transform="rotate(-0 411.373858 202.580766)">→</text>
+   </g>
+   <g id="qlearn-text_34">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="451.922482" y="202.580766" transform="rotate(-0 451.922482 202.580766)">→</text>
+   </g>
+   <g id="qlearn-text_35">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="492.471105" y="202.580766" transform="rotate(-0 492.471105 202.580766)">→</text>
+   </g>
+   <g id="qlearn-text_36">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="533.019729" y="201.022602" transform="rotate(-0 533.019729 201.022602)">goal</text>
+   </g>
+   <g id="qlearn-text_37">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="451.922482" y="9.695943" transform="rotate(-0 451.922482 9.695943)">Learned policy (start: top left)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="qlearn-p910bcc228a">
+   <rect x="43.594063" y="15.695943" width="277.793796" height="202.743119"/>
+  </clipPath>
+  <clipPath id="qlearn-p40ada41e5a">
+   <rect x="350.550922" y="15.695943" width="202.743119" height="202.743119"/>
+  </clipPath>
+ </defs>
+</svg>

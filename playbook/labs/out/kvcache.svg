@@ -1,0 +1,316 @@
+<svg viewBox="0 0 504 273.6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="kvcache-figure_1">
+  <g id="kvcache-patch_1">
+   <path d="M 0 273.6 
+L 504 273.6 
+L 504 0 
+L 0 0 
+L 0 273.6 
+z
+" style="fill: none"/>
+  </g>
+  <g id="kvcache-axes_1">
+   <g id="kvcache-patch_2">
+    <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+L 491.04 20.502125 
+L 55.040938 20.502125 
+L 55.040938 225.639062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="kvcache-matplotlib.axis_1">
+    <g id="kvcache-xtick_1">
+     <g id="kvcache-line2d_1">
+      <path d="M 74.859077 225.639062 
+L 74.859077 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_2">
+      <defs>
+       <path id="kvcache-m19fcfa3004" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="74.859077" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="74.859077" y="241.75625" transform="rotate(-0 74.859077 241.75625)">50</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_2">
+     <g id="kvcache-line2d_3">
+      <path d="M 131.482332 225.639062 
+L 131.482332 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_4">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="131.482332" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="131.482332" y="241.75625" transform="rotate(-0 131.482332 241.75625)">100</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_3">
+     <g id="kvcache-line2d_5">
+      <path d="M 188.105586 225.639062 
+L 188.105586 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_6">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="188.105586" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="188.105586" y="241.75625" transform="rotate(-0 188.105586 241.75625)">150</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_4">
+     <g id="kvcache-line2d_7">
+      <path d="M 244.728841 225.639062 
+L 244.728841 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_8">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="244.728841" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="244.728841" y="241.75625" transform="rotate(-0 244.728841 241.75625)">200</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_5">
+     <g id="kvcache-line2d_9">
+      <path d="M 301.352096 225.639062 
+L 301.352096 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_10">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="301.352096" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="301.352096" y="241.75625" transform="rotate(-0 301.352096 241.75625)">250</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_6">
+     <g id="kvcache-line2d_11">
+      <path d="M 357.975351 225.639062 
+L 357.975351 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_12">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="357.975351" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="357.975351" y="241.75625" transform="rotate(-0 357.975351 241.75625)">300</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_7">
+     <g id="kvcache-line2d_13">
+      <path d="M 414.598606 225.639062 
+L 414.598606 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_14">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="414.598606" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="414.598606" y="241.75625" transform="rotate(-0 414.598606 241.75625)">350</text>
+     </g>
+    </g>
+    <g id="kvcache-xtick_8">
+     <g id="kvcache-line2d_15">
+      <path d="M 471.221861 225.639062 
+L 471.221861 20.502125 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_16">
+      <g>
+       <use xlink:href="#kvcache-m19fcfa3004" x="471.221861" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="471.221861" y="241.75625" transform="rotate(-0 471.221861 241.75625)">400</text>
+     </g>
+    </g>
+    <g id="kvcache-text_9">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="273.040469" y="257.757187" transform="rotate(-0 273.040469 257.757187)">Tokens generated</text>
+    </g>
+   </g>
+   <g id="kvcache-matplotlib.axis_2">
+    <g id="kvcache-ytick_1">
+     <g id="kvcache-line2d_17">
+      <path d="M 55.040938 223.528923 
+L 491.04 223.528923 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_18">
+      <defs>
+       <path id="kvcache-mc8674d58d1" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#kvcache-mc8674d58d1" x="55.040938" y="223.528923" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="228.087517" transform="rotate(-0 48.040938 228.087517)">0.0</text>
+     </g>
+    </g>
+    <g id="kvcache-ytick_2">
+     <g id="kvcache-line2d_19">
+      <path d="M 55.040938 181.903532 
+L 491.04 181.903532 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_20">
+      <g>
+       <use xlink:href="#kvcache-mc8674d58d1" x="55.040938" y="181.903532" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="186.462126" transform="rotate(-0 48.040938 186.462126)">0.5</text>
+     </g>
+    </g>
+    <g id="kvcache-ytick_3">
+     <g id="kvcache-line2d_21">
+      <path d="M 55.040938 140.278141 
+L 491.04 140.278141 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_22">
+      <g>
+       <use xlink:href="#kvcache-mc8674d58d1" x="55.040938" y="140.278141" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="144.836734" transform="rotate(-0 48.040938 144.836734)">1.0</text>
+     </g>
+    </g>
+    <g id="kvcache-ytick_4">
+     <g id="kvcache-line2d_23">
+      <path d="M 55.040938 98.652749 
+L 491.04 98.652749 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_24">
+      <g>
+       <use xlink:href="#kvcache-mc8674d58d1" x="55.040938" y="98.652749" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="103.211343" transform="rotate(-0 48.040938 103.211343)">1.5</text>
+     </g>
+    </g>
+    <g id="kvcache-ytick_5">
+     <g id="kvcache-line2d_25">
+      <path d="M 55.040938 57.027358 
+L 491.04 57.027358 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="kvcache-line2d_26">
+      <g>
+       <use xlink:href="#kvcache-mc8674d58d1" x="55.040938" y="57.027358" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="kvcache-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="61.585952" transform="rotate(-0 48.040938 61.585952)">2.0</text>
+     </g>
+    </g>
+    <g id="kvcache-text_15">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="123.070594" transform="rotate(-90 22.074375 123.070594)">Seconds (4 CPU threads)</text>
+    </g>
+   </g>
+   <g id="kvcache-line2d_27">
+    <path d="M 74.859077 211.728176 
+L 131.482332 197.74685 
+L 244.728841 157.658251 
+L 471.221861 29.826531 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="kvcache-m34ff11c3aa" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#kvcache-pbe2a14a752)">
+     <use xlink:href="#kvcache-m34ff11c3aa" x="74.859077" y="211.728176" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#kvcache-m34ff11c3aa" x="131.482332" y="197.74685" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#kvcache-m34ff11c3aa" x="244.728841" y="157.658251" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#kvcache-m34ff11c3aa" x="471.221861" y="29.826531" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="kvcache-line2d_28">
+    <path d="M 74.859077 216.314656 
+L 131.482332 208.936103 
+L 244.728841 193.670139 
+L 471.221861 162.659387 
+" clip-path="url(#kvcache-pbe2a14a752)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="kvcache-ma7fd44b5c9" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#kvcache-pbe2a14a752)">
+     <use xlink:href="#kvcache-ma7fd44b5c9" x="74.859077" y="216.314656" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#kvcache-ma7fd44b5c9" x="131.482332" y="208.936103" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#kvcache-ma7fd44b5c9" x="244.728841" y="193.670139" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#kvcache-ma7fd44b5c9" x="471.221861" y="162.659387" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="kvcache-patch_3">
+    <path d="M 55.040938 225.639062 
+L 55.040938 20.502125 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="kvcache-patch_4">
+    <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="kvcache-text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="463.221861" y="21.826531" transform="rotate(-0 463.221861 21.826531)">no cache: 2.3 s</text>
+   </g>
+   <g id="kvcache-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="463.221861" y="154.659387" transform="rotate(-0 463.221861 154.659387)">KV cache: 0.7 s</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="kvcache-pbe2a14a752">
+   <rect x="55.040938" y="20.502125" width="435.999062" height="205.136937"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,87 @@
+@ Foundations
+What is overfitting and how do you spot it?|The model memorised noise. Training score is good and validation is much worse. Fix with more data, regularisation, a simpler model or early stopping.
+Explain bias and variance.|Bias is error from a model too simple to capture the pattern. Variance is error from being too sensitive to the training sample. Bagging cuts variance, boosting cuts bias.
+Precision or recall?|Precision: of those flagged, how many were right. Recall: of those that existed, how many were caught. Choose by which mistake costs more.
+Why can ROC AUC mislead on rare events?|With many negatives the false positive rate stays tiny even when most alerts are false. Precision-recall shows that.
+What is data leakage?|Training uses information not available at prediction time. Common causes: preprocessing on all data, random splits over time, the same entity in both sets.
+L1 versus L2?|L1 pushes some weights to exactly zero, so it selects features. L2 shrinks all weights smoothly.
+What is cross-entropy?|Minus the log of the probability given to the correct answer. Confident wrong answers cost most. Its gradient on the logits is prediction minus truth.
+Why do gradients vanish and what fixes it?|The chain rule multiplies many small numbers. Residual connections, ReLU-family activations, normalisation and careful initialisation fix it.
+BatchNorm versus LayerNorm?|BatchNorm normalises over the batch and differs at inference. LayerNorm works within one example, so it suits variable-length sequences and any batch size.
+What does Adam add to SGD?|Momentum, plus a step size per weight scaled by recent gradient size. AdamW also applies weight decay correctly.
+Loss will not go down. First steps?|Inspect processed data, check the starting loss, overfit one small batch, then sweep the learning rate.
+@ Transformers
+Why divide by the square root of d in attention?|Dot products grow with dimension. Large scores saturate softmax and make gradients tiny. Scaling keeps them in range.
+What are query, key and value?|Query is what a token looks for, key is what it offers to match, value is the information passed on.
+Why multiple heads?|One softmax gives one pattern of attention. Several heads look for different relationships in parallel.
+What does RoPE do?|Rotates queries and keys by an angle based on position, so their dot product depends on relative distance.
+Cost of attention against sequence length?|Compute grows with the square. KV cache memory grows linearly.
+Encoder or decoder?|Encoders see text in both directions and suit embeddings and classification. Decoders see only the past and generate.
+What is mixture of experts?|A router sends each token to a few expert MLPs. Compute depends on active parameters, but memory must hold them all.
+Why do models miscount letters?|They read tokens, not characters.
+What is grouped-query attention?|Several query heads share one key/value head, shrinking the KV cache with little quality loss.
+@ Training
+What did Chinchilla show?|For fixed compute, model size and training tokens should grow equally: about 20 tokens per parameter.
+How does LoRA work?|Freeze the weight matrix and train a low-rank product beside it. Often under 1% of the parameters, and it can be merged with no added latency.
+LoRA versus QLoRA?|QLoRA also stores the frozen base in 4 bits, so larger models fit on one GPU.
+RLHF versus DPO?|RLHF trains a reward model, then uses RL. DPO optimises directly on preference pairs, relative to a reference model. Simpler and more stable.
+What is GRPO?|Sample several answers, score them, and reinforce those above the group average. No separate critic.
+When should you fine-tune?|For behaviour, format, or making a small model do a narrow job. Not for facts that change. Try prompting and RAG first.
+What is reward hacking?|The model raises the measured reward without doing what you wanted.
+What is distillation?|Training a small model to copy a large one's outputs or probabilities.
+@ Inference
+What is a KV cache?|Stored keys and values for earlier tokens, so each step processes only the new token. It trades memory for speed.
+Prefill versus decode?|Prefill reads the prompt in parallel and is limited by compute. Decode makes one token at a time and is limited by memory bandwidth.
+What is continuous batching?|A finished request's slot is refilled at once rather than waiting for the whole batch.
+Memory for a 7B model?|16-bit: 14 GB. 8-bit: 7 GB. 4-bit: 3.5 GB. Then add KV cache and overhead.
+How does speculative decoding work?|A small model drafts tokens and the large one verifies several in one pass. The output distribution stays the same.
+Temperature versus top-p?|Temperature sharpens or flattens the distribution. Top-p keeps the smallest set of tokens whose probability reaches p.
+Is temperature 0 deterministic?|Not guaranteed. Batching and floating-point order can flip near ties.
+What is prefix caching?|Reusing the KV cache for a shared beginning. Keep stable text first and changing text last.
+Why plan for 60 to 70% utilisation?|Waiting time grows as 1 / (1 − utilisation), so it explodes near full.
+@ RAG
+BM25 versus embeddings?|BM25 matches words and is strong on names and codes. Embeddings match meaning and handle paraphrase. Measure both.
+What is reciprocal rank fusion?|Combine lists by adding 1 / (k + rank). It avoids mixing scores on different scales.
+Bi-encoder versus cross-encoder?|A bi-encoder embeds separately, so it is fast to search. A cross-encoder reads both together, so it is accurate but slow. Retrieve with one, rerank with the other.
+How do you choose chunk size?|Test it with a fixed total token budget. Start near 300 to 500 tokens, split on structure, add title and section.
+How does HNSW work?|A layered graph. Start with long jumps on top and refine below. efSearch trades speed for recall.
+RAG is wrong but the document exists. Why?|Check in order: is it in the index, was it retrieved, did it survive reranking, did the model use it?
+Why filter inside the vector search?|Filtering afterwards can leave too few results and can leak data between customers.
+Does long context replace RAG?|For a few documents, yes. At scale you still need cost control, freshness, permissions and citations.
+You change embedding model. What must you do?|Re-embed everything. Build the new index beside the old and switch over.
+@ Agents
+What is an agent?|An LLM in a loop with tools, choosing the next step from what it has seen so far.
+Agent or workflow?|Workflow if the steps are known. Agent if they depend on what is discovered. Prefer the simpler.
+95% per step, 10 steps. Overall?|About 60% if steps are independent and nothing is repaired.
+How do you stop endless loops?|Limits on steps, tokens and time, plus detection of repeated calls.
+What is MCP?|An open protocol connecting AI apps to tools and data. Servers expose tools, resources and prompts. The 2026-07-28 revision made it stateless.
+How should tool errors be handled?|Return a clear message to the model so it can correct itself. Do not crash the loop.
+Why must write tools be idempotent?|Agents and networks retry. A request key prevents doing the action twice.
+How do you unit test an agent?|Replace the model with scripted replies and test the loop, limits and error handling.
+@ Evals and safety
+How do you start an eval set?|Collect about 50 real cases, read every output, group failures, write a check for each group.
+Known biases of LLM judges?|Position, verbosity and preferring their own style. Swap order, control for length, use another model family.
+Why Cohen's kappa and not agreement?|It removes agreement by luck. On 90% positive data, always saying yes gets 90% agreement and kappa of 0.
+50 questions, 80% to 85%. Real?|Unclear. The 95% range is about ±11 points. Use paired comparison and more questions.
+Faithful versus correct?|Faithful means supported by the given passages. Correct means true. A source can be wrong or old.
+What is indirect prompt injection?|Instructions hidden in content the model reads, such as a web page or email.
+Which three things make an agent dangerous?|Private data, untrusted content and a way to send data out, all together.
+How do you reduce hallucination?|Provide sources, require quotes and verify them in code, allow "I don't know", use tools for arithmetic.
+@ Software
+What does the GIL mean for you?|Threads help with waiting, not CPU-bound Python. Use processes or native libraries for CPU work.
+When does an index not help?|Tiny tables, conditions matching most rows, filtering on the second column only, or functions applied to the column.
+What is a cache stampede?|A hot key expires and many requests hit the database together. Let one refill it, or refresh early.
+Why add jitter to retries?|Otherwise clients retry in step and overload the service again.
+What does CAP say?|During a network split you must choose between consistent answers and always answering.
+At-least-once delivery: what must you do?|Make consumers idempotent, because messages can repeat.
+SSE or WebSocket for chat?|SSE for one-way token streaming. WebSocket when both sides stream, as with voice.
+Why consistent hashing?|Adding a server moves about 1/N of the keys rather than most of them.
+1 million requests a day is how many a second?|About 12 on average. Plan for several times that at peak.
+@ Production
+How do you cut LLM cost?|Trim context, shorten output, cache prefixes, route easy work to smaller models, batch offline work.
+Data drift versus concept drift?|Data drift: inputs change. Concept drift: the right answer for the same input changes.
+Shadow versus canary?|Shadow runs on real traffic without showing results. Canary shows a small share of users and can roll back.
+What is training-serving skew?|Features computed differently in training and production. Share the code or use a feature store.
+What do you log for each LLM call?|Prompt and model versions, chunk IDs, tool calls, tokens, timings, cost and feedback, with personal data removed.
+Why is semantic caching risky?|Similar questions can need different answers, for example with different years.
+Quality fell with no deploy. Why?|Provider model update, failed index refresh, upstream format change or a new traffic mix.

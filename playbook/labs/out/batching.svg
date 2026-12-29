@@ -1,0 +1,578 @@
+<svg viewBox="0 0 504 259.2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="batching-figure_1">
+  <g id="batching-patch_1">
+   <path d="M 0 259.2 
+L 504 259.2 
+L 504 0 
+L 0 0 
+L 0 259.2 
+z
+" style="fill: none"/>
+  </g>
+  <g id="batching-axes_1">
+   <g id="batching-patch_2">
+    <path d="M 28.960938 211.239062 
+L 248.548261 211.239062 
+L 248.548261 27.31875 
+L 28.960938 27.31875 
+L 28.960938 211.239062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="batching-matplotlib.axis_1">
+    <g id="batching-xtick_1">
+     <g id="batching-line2d_1">
+      <defs>
+       <path id="batching-m5f4949e664" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="28.960938" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="28.960938" y="227.35625" transform="rotate(-0 28.960938 227.35625)">0</text>
+     </g>
+    </g>
+    <g id="batching-xtick_2">
+     <g id="batching-line2d_2">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="97.126121" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="97.126121" y="227.35625" transform="rotate(-0 97.126121 227.35625)">500</text>
+     </g>
+    </g>
+    <g id="batching-xtick_3">
+     <g id="batching-line2d_3">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="165.291305" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="165.291305" y="227.35625" transform="rotate(-0 165.291305 227.35625)">1000</text>
+     </g>
+    </g>
+    <g id="batching-xtick_4">
+     <g id="batching-line2d_4">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="233.456489" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="233.456489" y="227.35625" transform="rotate(-0 233.456489 227.35625)">1500</text>
+     </g>
+    </g>
+    <g id="batching-text_5">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="138.754599" y="243.357188" transform="rotate(-0 138.754599 243.357188)">Decode step</text>
+    </g>
+   </g>
+   <g id="batching-matplotlib.axis_2">
+    <g id="batching-text_6">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.078125" y="119.278906" transform="rotate(-90 22.078125 119.278906)">GPU batch slot</text>
+    </g>
+   </g>
+   <g id="batching-patch_3">
+    <path d="M 28.960938 202.879048 
+L 42.184983 202.879048 
+L 42.184983 181.832859 
+L 28.960938 181.832859 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_4">
+    <path d="M 28.960938 173.648229 
+L 32.778188 173.648229 
+L 32.778188 152.60204 
+L 28.960938 152.60204 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_5">
+    <path d="M 28.960938 144.417411 
+L 33.59617 144.417411 
+L 33.59617 123.371221 
+L 28.960938 123.371221 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_6">
+    <path d="M 28.960938 115.186592 
+L 92.218228 115.186592 
+L 92.218228 94.140402 
+L 28.960938 94.140402 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_7">
+    <path d="M 28.960938 85.955773 
+L 37.549751 85.955773 
+L 37.549751 64.909583 
+L 28.960938 64.909583 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_8">
+    <path d="M 28.960938 56.724954 
+L 40.412688 56.724954 
+L 40.412688 35.678764 
+L 28.960938 35.678764 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_9">
+    <path d="M 92.218228 202.879048 
+L 112.395122 202.879048 
+L 112.395122 181.832859 
+L 92.218228 181.832859 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_10">
+    <path d="M 92.218228 173.648229 
+L 116.076042 173.648229 
+L 116.076042 152.60204 
+L 92.218228 152.60204 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_11">
+    <path d="M 92.218228 144.417411 
+L 155.611849 144.417411 
+L 155.611849 123.371221 
+L 92.218228 123.371221 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_12">
+    <path d="M 92.218228 115.186592 
+L 144.296428 115.186592 
+L 144.296428 94.140402 
+L 92.218228 94.140402 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_13">
+    <path d="M 92.218228 85.955773 
+L 96.308139 85.955773 
+L 96.308139 64.909583 
+L 92.218228 64.909583 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_14">
+    <path d="M 92.218228 56.724954 
+L 96.853461 56.724954 
+L 96.853461 35.678764 
+L 92.218228 35.678764 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_15">
+    <path d="M 155.611849 202.879048 
+L 194.057013 202.879048 
+L 194.057013 181.832859 
+L 155.611849 181.832859 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_16">
+    <path d="M 155.611849 173.648229 
+L 178.924342 173.648229 
+L 178.924342 152.60204 
+L 155.611849 152.60204 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_17">
+    <path d="M 155.611849 144.417411 
+L 167.336261 144.417411 
+L 167.336261 123.371221 
+L 155.611849 123.371221 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_18">
+    <path d="M 155.611849 115.186592 
+L 189.830771 115.186592 
+L 189.830771 94.140402 
+L 155.611849 94.140402 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_19">
+    <path d="M 155.611849 85.955773 
+L 208.235371 85.955773 
+L 208.235371 64.909583 
+L 155.611849 64.909583 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_20">
+    <path d="M 155.611849 56.724954 
+L 159.56543 56.724954 
+L 159.56543 35.678764 
+L 155.611849 35.678764 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_21">
+    <path d="M 208.235371 202.879048 
+L 223.504372 202.879048 
+L 223.504372 181.832859 
+L 208.235371 181.832859 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_22">
+    <path d="M 208.235371 173.648229 
+L 238.091721 173.648229 
+L 238.091721 152.60204 
+L 208.235371 152.60204 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_23">
+    <path d="M 208.235371 144.417411 
+L 229.366578 144.417411 
+L 229.366578 123.371221 
+L 208.235371 123.371221 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_24">
+    <path d="M 208.235371 115.186592 
+L 213.006934 115.186592 
+L 213.006934 94.140402 
+L 208.235371 94.140402 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_25">
+    <path d="M 208.235371 85.955773 
+L 214.779229 85.955773 
+L 214.779229 64.909583 
+L 208.235371 64.909583 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_26">
+    <path d="M 208.235371 56.724954 
+L 223.777033 56.724954 
+L 223.777033 35.678764 
+L 208.235371 35.678764 
+z
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-line2d_5">
+    <path d="M 92.218228 211.239062 
+L 92.218228 27.31875 
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: none; stroke: #808080; stroke-linecap: square"/>
+   </g>
+   <g id="batching-line2d_6">
+    <path d="M 155.611849 211.239062 
+L 155.611849 27.31875 
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: none; stroke: #808080; stroke-linecap: square"/>
+   </g>
+   <g id="batching-line2d_7">
+    <path d="M 208.235371 211.239062 
+L 208.235371 27.31875 
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: none; stroke: #808080; stroke-linecap: square"/>
+   </g>
+   <g id="batching-line2d_8">
+    <path d="M 238.091721 211.239062 
+L 238.091721 27.31875 
+" clip-path="url(#batching-p2be5ae2eca)" style="fill: none; stroke: #808080; stroke-linecap: square"/>
+   </g>
+   <g id="batching-patch_27">
+    <path d="M 28.960938 211.239062 
+L 28.960938 27.31875 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="batching-patch_28">
+    <path d="M 28.960938 211.239062 
+L 248.548261 211.239062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="batching-text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="138.754599" y="21.31875" transform="rotate(-0 138.754599 21.31875)">Static: everyone waits for the slowest</text>
+   </g>
+  </g>
+  <g id="batching-axes_2">
+   <g id="batching-patch_29">
+    <path d="M 268.38875 211.239062 
+L 487.976073 211.239062 
+L 487.976073 27.31875 
+L 268.38875 27.31875 
+L 268.38875 211.239062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="batching-matplotlib.axis_3">
+    <g id="batching-xtick_5">
+     <g id="batching-line2d_9">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="268.38875" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="268.38875" y="227.35625" transform="rotate(-0 268.38875 227.35625)">0</text>
+     </g>
+    </g>
+    <g id="batching-xtick_6">
+     <g id="batching-line2d_10">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="336.553934" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="336.553934" y="227.35625" transform="rotate(-0 336.553934 227.35625)">500</text>
+     </g>
+    </g>
+    <g id="batching-xtick_7">
+     <g id="batching-line2d_11">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="404.719118" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="404.719118" y="227.35625" transform="rotate(-0 404.719118 227.35625)">1000</text>
+     </g>
+    </g>
+    <g id="batching-xtick_8">
+     <g id="batching-line2d_12">
+      <g>
+       <use xlink:href="#batching-m5f4949e664" x="472.884301" y="211.239062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="batching-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="472.884301" y="227.35625" transform="rotate(-0 472.884301 227.35625)">1500</text>
+     </g>
+    </g>
+    <g id="batching-text_12">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="378.182412" y="243.357188" transform="rotate(-0 378.182412 243.357188)">Decode step</text>
+    </g>
+   </g>
+   <g id="batching-matplotlib.axis_4"/>
+   <g id="batching-patch_30">
+    <path d="M 268.38875 202.879048 
+L 280.794813 202.879048 
+L 280.794813 181.832859 
+L 268.38875 181.832859 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_31">
+    <path d="M 268.38875 173.648229 
+L 271.388018 173.648229 
+L 271.388018 152.60204 
+L 268.38875 152.60204 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_32">
+    <path d="M 268.38875 144.417411 
+L 272.206 144.417411 
+L 272.206 123.371221 
+L 268.38875 123.371221 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_33">
+    <path d="M 268.38875 115.186592 
+L 330.828058 115.186592 
+L 330.828058 94.140402 
+L 268.38875 94.140402 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_34">
+    <path d="M 268.38875 85.955773 
+L 276.159581 85.955773 
+L 276.159581 64.909583 
+L 268.38875 64.909583 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_35">
+    <path d="M 268.38875 56.724954 
+L 279.022519 56.724954 
+L 279.022519 35.678764 
+L 268.38875 35.678764 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_36">
+    <path d="M 272.206 173.648229 
+L 291.564912 173.648229 
+L 291.564912 152.60204 
+L 272.206 152.60204 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_37">
+    <path d="M 273.023982 144.417411 
+L 296.063815 144.417411 
+L 296.063815 123.371221 
+L 273.023982 123.371221 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_38">
+    <path d="M 276.977563 85.955773 
+L 339.553202 85.955773 
+L 339.553202 64.909583 
+L 276.977563 64.909583 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_39">
+    <path d="M 279.840501 56.724954 
+L 331.100719 56.724954 
+L 331.100719 35.678764 
+L 279.840501 35.678764 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_40">
+    <path d="M 281.612796 202.879048 
+L 284.884724 202.879048 
+L 284.884724 181.832859 
+L 281.612796 181.832859 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_41">
+    <path d="M 285.702707 202.879048 
+L 289.519957 202.879048 
+L 289.519957 181.832859 
+L 285.702707 181.832859 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_42">
+    <path d="M 290.337939 202.879048 
+L 327.965121 202.879048 
+L 327.965121 181.832859 
+L 290.337939 181.832859 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_43">
+    <path d="M 292.382895 173.648229 
+L 314.877405 173.648229 
+L 314.877405 152.60204 
+L 292.382895 152.60204 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_44">
+    <path d="M 296.881797 144.417411 
+L 307.788226 144.417411 
+L 307.788226 123.371221 
+L 296.881797 123.371221 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_45">
+    <path d="M 308.606208 144.417411 
+L 342.007149 144.417411 
+L 342.007149 123.371221 
+L 308.606208 123.371221 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_46">
+    <path d="M 315.695388 173.648229 
+L 367.500927 173.648229 
+L 367.500927 152.60204 
+L 315.695388 152.60204 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_47">
+    <path d="M 328.783103 202.879048 
+L 331.918701 202.879048 
+L 331.918701 181.832859 
+L 328.783103 181.832859 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_48">
+    <path d="M 331.646041 115.186592 
+L 346.09706 115.186592 
+L 346.09706 94.140402 
+L 331.646041 94.140402 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_49">
+    <path d="M 331.918701 56.724954 
+L 360.95707 56.724954 
+L 360.95707 35.678764 
+L 331.918701 35.678764 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_50">
+    <path d="M 332.736684 202.879048 
+L 353.049908 202.879048 
+L 353.049908 181.832859 
+L 332.736684 181.832859 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_51">
+    <path d="M 340.371184 85.955773 
+L 344.324765 85.955773 
+L 344.324765 64.909583 
+L 340.371184 64.909583 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #257de0"/>
+   </g>
+   <g id="batching-patch_52">
+    <path d="M 342.825131 144.417411 
+L 348.551006 144.417411 
+L 348.551006 123.371221 
+L 342.825131 123.371221 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #f47230"/>
+   </g>
+   <g id="batching-patch_53">
+    <path d="M 345.142747 85.955773 
+L 359.866427 85.955773 
+L 359.866427 64.909583 
+L 345.142747 64.909583 
+z
+" clip-path="url(#batching-p5597aac9ea)" style="fill: #00a888"/>
+   </g>
+   <g id="batching-patch_54">
+    <path d="M 268.38875 211.239062 
+L 268.38875 27.31875 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="batching-patch_55">
+    <path d="M 268.38875 211.239062 
+L 487.976073 211.239062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="batching-text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="378.182412" y="21.31875" transform="rotate(-0 378.182412 21.31875)">Continuous: refill a slot at once</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="batching-p2be5ae2eca">
+   <rect x="28.960938" y="27.31875" width="219.587323" height="183.920312"/>
+  </clipPath>
+  <clipPath id="batching-p5597aac9ea">
+   <rect x="268.38875" y="27.31875" width="219.587323" height="183.920312"/>
+  </clipPath>
+ </defs>
+</svg>

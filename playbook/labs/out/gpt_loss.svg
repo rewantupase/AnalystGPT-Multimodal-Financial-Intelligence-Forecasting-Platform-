@@ -1,0 +1,291 @@
+<svg viewBox="0 0 504 273.6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="gpt_loss-figure_1">
+  <g id="gpt_loss-patch_1">
+   <path d="M 0 273.6 
+L 504 273.6 
+L 504 0 
+L 0 0 
+L 0 273.6 
+z
+" style="fill: none"/>
+  </g>
+  <g id="gpt_loss-axes_1">
+   <g id="gpt_loss-patch_2">
+    <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+L 491.04 12.96 
+L 55.040938 12.96 
+L 55.040938 225.639062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="gpt_loss-matplotlib.axis_1">
+    <g id="gpt_loss-xtick_1">
+     <g id="gpt_loss-line2d_1">
+      <path d="M 74.859077 225.639062 
+L 74.859077 12.96 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_2">
+      <defs>
+       <path id="gpt_loss-m54ba3650c4" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#gpt_loss-m54ba3650c4" x="74.859077" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="74.859077" y="241.75625" transform="rotate(-0 74.859077 241.75625)">0</text>
+     </g>
+    </g>
+    <g id="gpt_loss-xtick_2">
+     <g id="gpt_loss-line2d_3">
+      <path d="M 162.939695 225.639062 
+L 162.939695 12.96 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_4">
+      <g>
+       <use xlink:href="#gpt_loss-m54ba3650c4" x="162.939695" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="162.939695" y="241.75625" transform="rotate(-0 162.939695 241.75625)">200</text>
+     </g>
+    </g>
+    <g id="gpt_loss-xtick_3">
+     <g id="gpt_loss-line2d_5">
+      <path d="M 251.020314 225.639062 
+L 251.020314 12.96 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_6">
+      <g>
+       <use xlink:href="#gpt_loss-m54ba3650c4" x="251.020314" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="251.020314" y="241.75625" transform="rotate(-0 251.020314 241.75625)">400</text>
+     </g>
+    </g>
+    <g id="gpt_loss-xtick_4">
+     <g id="gpt_loss-line2d_7">
+      <path d="M 339.100933 225.639062 
+L 339.100933 12.96 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_8">
+      <g>
+       <use xlink:href="#gpt_loss-m54ba3650c4" x="339.100933" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="339.100933" y="241.75625" transform="rotate(-0 339.100933 241.75625)">600</text>
+     </g>
+    </g>
+    <g id="gpt_loss-xtick_5">
+     <g id="gpt_loss-line2d_9">
+      <path d="M 427.181551 225.639062 
+L 427.181551 12.96 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_10">
+      <g>
+       <use xlink:href="#gpt_loss-m54ba3650c4" x="427.181551" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="427.181551" y="241.75625" transform="rotate(-0 427.181551 241.75625)">800</text>
+     </g>
+    </g>
+    <g id="gpt_loss-text_6">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="273.040469" y="257.757187" transform="rotate(-0 273.040469 257.757187)">Training step</text>
+    </g>
+   </g>
+   <g id="gpt_loss-matplotlib.axis_2">
+    <g id="gpt_loss-ytick_1">
+     <g id="gpt_loss-line2d_11">
+      <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_12">
+      <defs>
+       <path id="gpt_loss-m6e305995b3" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="225.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="230.197656" transform="rotate(-0 48.040938 230.197656)">1.0</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_2">
+     <g id="gpt_loss-line2d_13">
+      <path d="M 55.040938 196.100304 
+L 491.04 196.100304 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_14">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="196.100304" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="200.658898" transform="rotate(-0 48.040938 200.658898)">1.5</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_3">
+     <g id="gpt_loss-line2d_15">
+      <path d="M 55.040938 166.561545 
+L 491.04 166.561545 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_16">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="166.561545" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="171.120139" transform="rotate(-0 48.040938 171.120139)">2.0</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_4">
+     <g id="gpt_loss-line2d_17">
+      <path d="M 55.040938 137.022786 
+L 491.04 137.022786 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_18">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="137.022786" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="141.58138" transform="rotate(-0 48.040938 141.58138)">2.5</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_5">
+     <g id="gpt_loss-line2d_19">
+      <path d="M 55.040938 107.484028 
+L 491.04 107.484028 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_20">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="107.484028" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="112.042622" transform="rotate(-0 48.040938 112.042622)">3.0</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_6">
+     <g id="gpt_loss-line2d_21">
+      <path d="M 55.040938 77.945269 
+L 491.04 77.945269 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_22">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="77.945269" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="82.503863" transform="rotate(-0 48.040938 82.503863)">3.5</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_7">
+     <g id="gpt_loss-line2d_23">
+      <path d="M 55.040938 48.40651 
+L 491.04 48.40651 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_24">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="48.40651" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="52.965104" transform="rotate(-0 48.040938 52.965104)">4.0</text>
+     </g>
+    </g>
+    <g id="gpt_loss-ytick_8">
+     <g id="gpt_loss-line2d_25">
+      <path d="M 55.040938 18.867752 
+L 491.04 18.867752 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gpt_loss-line2d_26">
+      <g>
+       <use xlink:href="#gpt_loss-m6e305995b3" x="55.040938" y="18.867752" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gpt_loss-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="23.426345" transform="rotate(-0 48.040938 23.426345)">4.5</text>
+     </g>
+    </g>
+    <g id="gpt_loss-text_15">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="119.299531" transform="rotate(-90 22.074375 119.299531)">Validation loss (nats per character)</text>
+    </g>
+   </g>
+   <g id="gpt_loss-line2d_27">
+    <path d="M 74.859077 29.890763 
+L 96.879231 138.940086 
+L 118.899386 154.813881 
+L 140.919541 162.546197 
+L 162.939695 167.027627 
+L 184.95985 170.122787 
+L 206.980005 172.824734 
+L 229.000159 174.75052 
+L 251.020314 176.880233 
+L 273.040469 177.413882 
+L 295.060623 179.26863 
+L 317.080778 180.798447 
+L 339.100933 181.309702 
+L 361.121087 182.6901 
+L 383.141242 183.388221 
+L 405.161397 183.951186 
+L 427.181551 184.437706 
+L 449.201706 184.887768 
+L 471.221861 185.080408 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="gpt_loss-line2d_28">
+    <path d="M 55.040938 38.104143 
+L 491.04 38.104143 
+" clip-path="url(#gpt_loss-p97e836f9b2)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="gpt_loss-patch_3">
+    <path d="M 55.040938 225.639062 
+L 55.040938 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="gpt_loss-patch_4">
+    <path d="M 55.040938 225.639062 
+L 491.04 225.639062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="gpt_loss-text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="471.221861" y="50.766919" transform="rotate(-0 471.221861 50.766919)">pure guessing: ln(65) = 4.17</text>
+   </g>
+   <g id="gpt_loss-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="471.221861" y="175.080408" transform="rotate(-0 471.221861 175.080408)">1.69</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="gpt_loss-p97e836f9b2">
+   <rect x="55.040938" y="12.96" width="435.999063" height="212.679062"/>
+  </clipPath>
+ </defs>
+</svg>
