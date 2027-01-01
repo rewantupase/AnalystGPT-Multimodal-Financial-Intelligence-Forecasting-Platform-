@@ -15,11 +15,15 @@ Making a picture in one jump is hard. Removing a *little* noise is easy. So do t
 
 The training target is just `picture − noise`. No rival network, no balance to keep. One ordinary squared error, which falls steadily and lets you sleep.
 
-{{img:flow.jpg|My flow model: a small U-Net trained for a few minutes on a CPU, 50 steps per picture.}}
+{{img:flow.jpg|My flow model: a small U-Net trained for about six minutes on a CPU, 50 steps per picture. The strokes are crisp, but several are not real digits yet. Longer training would help.}}
 
 **But lines cross!** At a given point, different pictures pull in different directions. The network learns the *average* direction, so the real paths bend. That is why you need several steps.
 
-@@STEPS@@
+| Steps | 1 | 2 | 5 | 20 | 50 |
+|---|---|---|---|---|---|
+| Clear digits | 19% | 11% | 34% | 47% | 50% |
+
+"Clear" means that a separate classifier is over 90% sure. Real digits score 85%. More steps help, and the gain flattens after about 20. (One step gives a soft average, which the classifier sometimes mistakes for a digit. Look at the pictures, not only the score.)
 
 ## And diffusion?
 

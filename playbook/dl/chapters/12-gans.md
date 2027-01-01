@@ -14,7 +14,7 @@ a > b
 b > c
 c > e
 d > e
-e >> b : how you were caught
+e >> b
 ```
 caption: The forger never sees a real picture. It learns only from the detective's gradient.
 
@@ -47,7 +47,9 @@ I trained a separate classifier and counted how often it was over 90% sure which
 | Real test images | 85% |
 | VAE | 49% |
 | GAN | 54% |
-| Flow model (next chapter) | **@@FLOW@@** |
+| Flow model (next chapter) | 49% |
+
+All three are far from real, and my GAN scored highest. That says little about the methods: each had a few minutes on a CPU. This score also cannot see blur or variety. With serious training, diffusion and flow models overtook GANs.
 
 ## Still used for
 
