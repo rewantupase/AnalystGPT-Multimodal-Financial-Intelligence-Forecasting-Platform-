@@ -1,0 +1,458 @@
+<svg viewBox="0 0 576 237.6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="goodhart-figure_1">
+  <g id="goodhart-patch_1">
+   <path d="M 0 237.6 
+L 576 237.6 
+L 576 0 
+L 0 0 
+L 0 237.6 
+z
+" style="fill: none"/>
+  </g>
+  <g id="goodhart-axes_1">
+   <g id="goodhart-patch_2">
+    <path d="M 35.22625 189.639062 
+L 278.084078 189.639062 
+L 278.084078 28.078125 
+L 35.22625 28.078125 
+L 35.22625 189.639062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="goodhart-matplotlib.axis_1">
+    <g id="goodhart-xtick_1">
+     <g id="goodhart-line2d_1">
+      <path d="M 46.265242 189.639062 
+L 46.265242 28.078125 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_2">
+      <defs>
+       <path id="goodhart-m7280afbf5e" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="46.265242" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="46.265242" y="205.75625" transform="rotate(-0 46.265242 205.75625)">1</text>
+     </g>
+    </g>
+    <g id="goodhart-xtick_2">
+     <g id="goodhart-line2d_3">
+      <path d="M 119.858523 189.639062 
+L 119.858523 28.078125 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_4">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="119.858523" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="119.858523" y="205.75625" transform="rotate(-0 119.858523 205.75625)">8</text>
+     </g>
+    </g>
+    <g id="goodhart-xtick_3">
+     <g id="goodhart-line2d_5">
+      <path d="M 193.451805 189.639062 
+L 193.451805 28.078125 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_6">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="193.451805" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="193.451805" y="205.75625" transform="rotate(-0 193.451805 205.75625)">64</text>
+     </g>
+    </g>
+    <g id="goodhart-xtick_4">
+     <g id="goodhart-line2d_7">
+      <path d="M 267.045086 189.639062 
+L 267.045086 28.078125 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_8">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="267.045086" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="267.045086" y="205.75625" transform="rotate(-0 267.045086 205.75625)">512</text>
+     </g>
+    </g>
+    <g id="goodhart-text_5">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="156.655164" y="221.757187" transform="rotate(-0 156.655164 221.757187)">Answers to choose from</text>
+    </g>
+   </g>
+   <g id="goodhart-matplotlib.axis_2">
+    <g id="goodhart-ytick_1">
+     <g id="goodhart-line2d_9">
+      <path d="M 35.22625 181.915757 
+L 278.084078 181.915757 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_10">
+      <defs>
+       <path id="goodhart-ma0e7599948" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="35.22625" y="181.915757" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="28.22625" y="186.474351" transform="rotate(-0 28.22625 186.474351)">0.0</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_2">
+     <g id="goodhart-line2d_11">
+      <path d="M 35.22625 150.243365 
+L 278.084078 150.243365 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_12">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="35.22625" y="150.243365" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="28.22625" y="154.801959" transform="rotate(-0 28.22625 154.801959)">2.5</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_3">
+     <g id="goodhart-line2d_13">
+      <path d="M 35.22625 118.570972 
+L 278.084078 118.570972 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_14">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="35.22625" y="118.570972" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="28.22625" y="123.129566" transform="rotate(-0 28.22625 123.129566)">5.0</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_4">
+     <g id="goodhart-line2d_15">
+      <path d="M 35.22625 86.89858 
+L 278.084078 86.89858 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_16">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="35.22625" y="86.89858" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="28.22625" y="91.457174" transform="rotate(-0 28.22625 91.457174)">7.5</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_5">
+     <g id="goodhart-line2d_17">
+      <path d="M 35.22625 55.226188 
+L 278.084078 55.226188 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_18">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="35.22625" y="55.226188" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="28.22625" y="59.784781" transform="rotate(-0 28.22625 59.784781)">10.0</text>
+     </g>
+    </g>
+   </g>
+   <g id="goodhart-line2d_19">
+    <path d="M 46.265242 182.295384 
+L 70.796336 169.029765 
+L 95.32743 158.729924 
+L 119.858523 147.643566 
+L 144.389617 136.920499 
+L 168.920711 123.414682 
+L 193.451805 109.325282 
+L 217.982898 90.808865 
+L 242.513992 67.038314 
+L 267.045086 35.421804 
+" clip-path="url(#goodhart-pc29a45690f)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="goodhart-m563ab2c5c3" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#goodhart-pc29a45690f)">
+     <use xlink:href="#goodhart-m563ab2c5c3" x="46.265242" y="182.295384" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="70.796336" y="169.029765" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="95.32743" y="158.729924" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="119.858523" y="147.643566" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="144.389617" y="136.920499" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="168.920711" y="123.414682" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="193.451805" y="109.325282" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="217.982898" y="90.808865" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="242.513992" y="67.038314" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#goodhart-m563ab2c5c3" x="267.045086" y="35.421804" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="goodhart-patch_3">
+    <path d="M 35.22625 189.639062 
+L 35.22625 28.078125 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="goodhart-patch_4">
+    <path d="M 35.22625 189.639062 
+L 278.084078 189.639062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="goodhart-text_11">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="156.655164" y="22.078125" transform="rotate(-0 156.655164 22.078125)">What the judge reports</text>
+   </g>
+  </g>
+  <g id="goodhart-axes_2">
+   <g id="goodhart-patch_5">
+    <path d="M 317.955625 189.639062 
+L 560.813453 189.639062 
+L 560.813453 28.078125 
+L 317.955625 28.078125 
+L 317.955625 189.639062 
+z
+" style="fill: none"/>
+   </g>
+   <g id="goodhart-matplotlib.axis_3">
+    <g id="goodhart-xtick_5">
+     <g id="goodhart-line2d_20">
+      <path d="M 328.994617 189.639062 
+L 328.994617 28.078125 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_21">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="328.994617" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="328.994617" y="205.75625" transform="rotate(-0 328.994617 205.75625)">1</text>
+     </g>
+    </g>
+    <g id="goodhart-xtick_6">
+     <g id="goodhart-line2d_22">
+      <path d="M 402.587898 189.639062 
+L 402.587898 28.078125 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_23">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="402.587898" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="402.587898" y="205.75625" transform="rotate(-0 402.587898 205.75625)">8</text>
+     </g>
+    </g>
+    <g id="goodhart-xtick_7">
+     <g id="goodhart-line2d_24">
+      <path d="M 476.18118 189.639062 
+L 476.18118 28.078125 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_25">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="476.18118" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="476.18118" y="205.75625" transform="rotate(-0 476.18118 205.75625)">64</text>
+     </g>
+    </g>
+    <g id="goodhart-xtick_8">
+     <g id="goodhart-line2d_26">
+      <path d="M 549.774461 189.639062 
+L 549.774461 28.078125 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_27">
+      <g>
+       <use xlink:href="#goodhart-m7280afbf5e" x="549.774461" y="189.639062" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="549.774461" y="205.75625" transform="rotate(-0 549.774461 205.75625)">512</text>
+     </g>
+    </g>
+    <g id="goodhart-text_16">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="439.384539" y="221.757187" transform="rotate(-0 439.384539 221.757187)">Answers to choose from</text>
+    </g>
+   </g>
+   <g id="goodhart-matplotlib.axis_4">
+    <g id="goodhart-ytick_6">
+     <g id="goodhart-line2d_28">
+      <path d="M 317.955625 189.080604 
+L 560.813453 189.080604 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_29">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="317.955625" y="189.080604" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_17">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="310.955625" y="193.639198" transform="rotate(-0 310.955625 193.639198)">−5</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_7">
+     <g id="goodhart-line2d_30">
+      <path d="M 317.955625 161.690659 
+L 560.813453 161.690659 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_31">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="317.955625" y="161.690659" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_18">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="310.955625" y="166.249253" transform="rotate(-0 310.955625 166.249253)">−4</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_8">
+     <g id="goodhart-line2d_32">
+      <path d="M 317.955625 134.300714 
+L 560.813453 134.300714 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_33">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="317.955625" y="134.300714" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_19">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="310.955625" y="138.859308" transform="rotate(-0 310.955625 138.859308)">−3</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_9">
+     <g id="goodhart-line2d_34">
+      <path d="M 317.955625 106.910769 
+L 560.813453 106.910769 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_35">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="317.955625" y="106.910769" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_20">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="310.955625" y="111.469362" transform="rotate(-0 310.955625 111.469362)">−2</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_10">
+     <g id="goodhart-line2d_36">
+      <path d="M 317.955625 79.520824 
+L 560.813453 79.520824 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_37">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="317.955625" y="79.520824" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_21">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="310.955625" y="84.079417" transform="rotate(-0 310.955625 84.079417)">−1</text>
+     </g>
+    </g>
+    <g id="goodhart-ytick_11">
+     <g id="goodhart-line2d_38">
+      <path d="M 317.955625 52.130878 
+L 560.813453 52.130878 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="goodhart-line2d_39">
+      <g>
+       <use xlink:href="#goodhart-ma0e7599948" x="317.955625" y="52.130878" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="goodhart-text_22">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="310.955625" y="56.689472" transform="rotate(-0 310.955625 56.689472)">0</text>
+     </g>
+    </g>
+   </g>
+   <g id="goodhart-line2d_40">
+    <path d="M 328.994617 53.265752 
+L 353.525711 44.041267 
+L 378.056805 37.573104 
+L 402.587898 35.421804 
+L 427.118992 38.222152 
+L 451.650086 45.869302 
+L 476.18118 61.777744 
+L 500.712273 85.963929 
+L 525.243367 124.446977 
+L 549.774461 182.295384 
+" clip-path="url(#goodhart-p0f981265e8)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="goodhart-m44d3aa575a" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#goodhart-p0f981265e8)">
+     <use xlink:href="#goodhart-m44d3aa575a" x="328.994617" y="53.265752" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="353.525711" y="44.041267" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="378.056805" y="37.573104" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="402.587898" y="35.421804" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="427.118992" y="38.222152" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="451.650086" y="45.869302" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="476.18118" y="61.777744" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="500.712273" y="85.963929" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="525.243367" y="124.446977" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#goodhart-m44d3aa575a" x="549.774461" y="182.295384" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="goodhart-patch_6">
+    <path d="M 317.955625 189.639062 
+L 317.955625 28.078125 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="goodhart-patch_7">
+    <path d="M 317.955625 189.639062 
+L 560.813453 189.639062 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="goodhart-text_23">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="439.384539" y="22.078125" transform="rotate(-0 439.384539 22.078125)">Real quality</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="goodhart-pc29a45690f">
+   <rect x="35.22625" y="28.078125" width="242.857828" height="161.560938"/>
+  </clipPath>
+  <clipPath id="goodhart-p0f981265e8">
+   <rect x="317.955625" y="28.078125" width="242.857828" height="161.560938"/>
+  </clipPath>
+ </defs>
+</svg>

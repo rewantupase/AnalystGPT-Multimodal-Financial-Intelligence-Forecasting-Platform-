@@ -1,0 +1,480 @@
+<svg viewBox="0 0 576 230.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="moe-figure_1">
+  <g id="moe-patch_1">
+   <path d="M 0 230.4 
+L 576 230.4 
+L 576 0 
+L 0 0 
+L 0 230.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="moe-axes_1">
+   <g id="moe-patch_2">
+    <path d="M 51.227187 182.439063 
+L 298.903594 182.439063 
+L 298.903594 28.078125 
+L 51.227187 28.078125 
+L 51.227187 182.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="moe-matplotlib.axis_1">
+    <g id="moe-xtick_1">
+     <g id="moe-line2d_1">
+      <defs>
+       <path id="moe-mb8c672a722" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="101.961375" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="101.961375" y="198.55625" transform="rotate(-0 101.961375 198.55625)">2</text>
+     </g>
+    </g>
+    <g id="moe-xtick_2">
+     <g id="moe-line2d_2">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="160.444587" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="160.444587" y="198.55625" transform="rotate(-0 160.444587 198.55625)">4</text>
+     </g>
+    </g>
+    <g id="moe-xtick_3">
+     <g id="moe-line2d_3">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="218.9278" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="218.9278" y="198.55625" transform="rotate(-0 218.9278 198.55625)">6</text>
+     </g>
+    </g>
+    <g id="moe-xtick_4">
+     <g id="moe-line2d_4">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="277.411013" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="277.411013" y="198.55625" transform="rotate(-0 277.411013 198.55625)">8</text>
+     </g>
+    </g>
+    <g id="moe-text_5">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="175.065391" y="214.557187" transform="rotate(-0 175.065391 214.557187)">Expert, busiest first</text>
+    </g>
+   </g>
+   <g id="moe-matplotlib.axis_2">
+    <g id="moe-ytick_1">
+     <g id="moe-line2d_5">
+      <path d="M 51.227187 182.439063 
+L 298.903594 182.439063 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_6">
+      <defs>
+       <path id="moe-m633adc0afe" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="51.227187" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227187" y="186.997656" transform="rotate(-0 44.227187 186.997656)">0</text>
+     </g>
+    </g>
+    <g id="moe-ytick_2">
+     <g id="moe-line2d_7">
+      <path d="M 51.227187 155.523936 
+L 298.903594 155.523936 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_8">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="51.227187" y="155.523936" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227187" y="160.08253" transform="rotate(-0 44.227187 160.08253)">5</text>
+     </g>
+    </g>
+    <g id="moe-ytick_3">
+     <g id="moe-line2d_9">
+      <path d="M 51.227187 128.60881 
+L 298.903594 128.60881 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_10">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="51.227187" y="128.60881" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227187" y="133.167404" transform="rotate(-0 44.227187 133.167404)">10</text>
+     </g>
+    </g>
+    <g id="moe-ytick_4">
+     <g id="moe-line2d_11">
+      <path d="M 51.227187 101.693684 
+L 298.903594 101.693684 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_12">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="51.227187" y="101.693684" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227187" y="106.252278" transform="rotate(-0 44.227187 106.252278)">15</text>
+     </g>
+    </g>
+    <g id="moe-ytick_5">
+     <g id="moe-line2d_13">
+      <path d="M 51.227187 74.778558 
+L 298.903594 74.778558 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_14">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="51.227187" y="74.778558" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227187" y="79.337151" transform="rotate(-0 44.227187 79.337151)">20</text>
+     </g>
+    </g>
+    <g id="moe-ytick_6">
+     <g id="moe-line2d_15">
+      <path d="M 51.227187 47.863431 
+L 298.903594 47.863431 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_16">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="51.227187" y="47.863431" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227187" y="52.422025" transform="rotate(-0 44.227187 52.422025)">25</text>
+     </g>
+    </g>
+    <g id="moe-text_12">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="105.258594" transform="rotate(-90 22.074375 105.258594)">Share of the work (%)</text>
+    </g>
+   </g>
+   <g id="moe-patch_3">
+    <path d="M 62.485206 182.439063 
+L 82.95433 182.439063 
+L 82.95433 35.428646 
+L 62.485206 35.428646 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_4">
+    <path d="M 91.726812 182.439063 
+L 112.195937 182.439063 
+L 112.195937 105.878987 
+L 91.726812 105.878987 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_5">
+    <path d="M 120.968419 182.439063 
+L 141.437543 182.439063 
+L 141.437543 110.27961 
+L 120.968419 110.27961 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_6">
+    <path d="M 150.210025 182.439063 
+L 170.67915 182.439063 
+L 170.67915 121.543589 
+L 150.210025 121.543589 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_7">
+    <path d="M 179.451632 182.439063 
+L 199.920756 182.439063 
+L 199.920756 127.478375 
+L 179.451632 127.478375 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_8">
+    <path d="M 208.693238 182.439063 
+L 229.162362 182.439063 
+L 229.162362 136.844837 
+L 208.693238 136.844837 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_9">
+    <path d="M 237.934844 182.439063 
+L 258.403969 182.439063 
+L 258.403969 136.979416 
+L 237.934844 136.979416 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-patch_10">
+    <path d="M 267.176451 182.439063 
+L 287.645575 182.439063 
+L 287.645575 146.776523 
+L 267.176451 146.776523 
+z
+" clip-path="url(#moe-p121f6921b6)" style="fill: #f47230"/>
+   </g>
+   <g id="moe-line2d_17">
+    <path d="M 51.227187 115.151247 
+L 298.903594 115.151247 
+" clip-path="url(#moe-p121f6921b6)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="moe-patch_11">
+    <path d="M 51.227187 182.439063 
+L 51.227187 28.078125 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="moe-patch_12">
+    <path d="M 51.227187 182.439063 
+L 298.903594 182.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="moe-text_13">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="175.065391" y="22.078125" transform="rotate(-0 175.065391 22.078125)">No balance term</text>
+   </g>
+  </g>
+  <g id="moe-axes_2">
+   <g id="moe-patch_13">
+    <path d="M 315.363594 182.439063 
+L 563.04 182.439063 
+L 563.04 28.078125 
+L 315.363594 28.078125 
+L 315.363594 182.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="moe-matplotlib.axis_3">
+    <g id="moe-xtick_5">
+     <g id="moe-line2d_18">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="366.097781" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="366.097781" y="198.55625" transform="rotate(-0 366.097781 198.55625)">2</text>
+     </g>
+    </g>
+    <g id="moe-xtick_6">
+     <g id="moe-line2d_19">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="424.580994" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="424.580994" y="198.55625" transform="rotate(-0 424.580994 198.55625)">4</text>
+     </g>
+    </g>
+    <g id="moe-xtick_7">
+     <g id="moe-line2d_20">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="483.064206" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_16">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="483.064206" y="198.55625" transform="rotate(-0 483.064206 198.55625)">6</text>
+     </g>
+    </g>
+    <g id="moe-xtick_8">
+     <g id="moe-line2d_21">
+      <g>
+       <use xlink:href="#moe-mb8c672a722" x="541.547419" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="moe-text_17">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="541.547419" y="198.55625" transform="rotate(-0 541.547419 198.55625)">8</text>
+     </g>
+    </g>
+    <g id="moe-text_18">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="439.201797" y="214.557187" transform="rotate(-0 439.201797 214.557187)">Expert, busiest first</text>
+    </g>
+   </g>
+   <g id="moe-matplotlib.axis_4">
+    <g id="moe-ytick_7">
+     <g id="moe-line2d_22">
+      <path d="M 315.363594 182.439063 
+L 563.04 182.439063 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_23">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="315.363594" y="182.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="moe-ytick_8">
+     <g id="moe-line2d_24">
+      <path d="M 315.363594 155.523936 
+L 563.04 155.523936 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_25">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="315.363594" y="155.523936" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="moe-ytick_9">
+     <g id="moe-line2d_26">
+      <path d="M 315.363594 128.60881 
+L 563.04 128.60881 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_27">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="315.363594" y="128.60881" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="moe-ytick_10">
+     <g id="moe-line2d_28">
+      <path d="M 315.363594 101.693684 
+L 563.04 101.693684 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_29">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="315.363594" y="101.693684" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="moe-ytick_11">
+     <g id="moe-line2d_30">
+      <path d="M 315.363594 74.778558 
+L 563.04 74.778558 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_31">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="315.363594" y="74.778558" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="moe-ytick_12">
+     <g id="moe-line2d_32">
+      <path d="M 315.363594 47.863431 
+L 563.04 47.863431 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="moe-line2d_33">
+      <g>
+       <use xlink:href="#moe-m633adc0afe" x="315.363594" y="47.863431" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="moe-patch_14">
+    <path d="M 326.621612 182.439063 
+L 347.090737 182.439063 
+L 347.090737 98.302382 
+L 326.621612 98.302382 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_15">
+    <path d="M 355.863219 182.439063 
+L 376.332343 182.439063 
+L 376.332343 104.721635 
+L 355.863219 104.721635 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_16">
+    <path d="M 385.104825 182.439063 
+L 405.57395 182.439063 
+L 405.57395 110.710252 
+L 385.104825 110.710252 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_17">
+    <path d="M 414.346431 182.439063 
+L 434.815556 182.439063 
+L 434.815556 113.024949 
+L 414.346431 113.024949 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_18">
+    <path d="M 443.588038 182.439063 
+L 464.057162 182.439063 
+L 464.057162 115.716467 
+L 443.588038 115.716467 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_19">
+    <path d="M 472.829644 182.439063 
+L 493.298769 182.439063 
+L 493.298769 119.376921 
+L 472.829644 119.376921 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_20">
+    <path d="M 502.071251 182.439063 
+L 522.540375 182.439063 
+L 522.540375 126.334479 
+L 502.071251 126.334479 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-patch_21">
+    <path d="M 531.312857 182.439063 
+L 551.781982 182.439063 
+L 551.781982 133.022894 
+L 531.312857 133.022894 
+z
+" clip-path="url(#moe-pc90b519836)" style="fill: #257de0"/>
+   </g>
+   <g id="moe-line2d_34">
+    <path d="M 315.363594 115.151247 
+L 563.04 115.151247 
+" clip-path="url(#moe-pc90b519836)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="moe-patch_22">
+    <path d="M 315.363594 182.439063 
+L 315.363594 28.078125 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="moe-patch_23">
+    <path d="M 315.363594 182.439063 
+L 563.04 182.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="moe-text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="439.201797" y="22.078125" transform="rotate(-0 439.201797 22.078125)">With balance term</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="moe-p121f6921b6">
+   <rect x="51.227187" y="28.078125" width="247.676406" height="154.360937"/>
+  </clipPath>
+  <clipPath id="moe-pc90b519836">
+   <rect x="315.363594" y="28.078125" width="247.676406" height="154.360937"/>
+  </clipPath>
+ </defs>
+</svg>

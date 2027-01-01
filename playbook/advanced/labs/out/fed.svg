@@ -1,0 +1,344 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="fed-figure_1">
+  <g id="fed-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="fed-axes_1">
+   <g id="fed-patch_2">
+    <path d="M 58.859375 218.439063 
+L 433.44 218.439063 
+L 433.44 17.518594 
+L 58.859375 17.518594 
+L 58.859375 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="fed-matplotlib.axis_1">
+    <g id="fed-xtick_1">
+     <g id="fed-line2d_1">
+      <path d="M 64.143428 218.439063 
+L 64.143428 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_2">
+      <defs>
+       <path id="fed-m15f881f5b4" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="64.143428" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="64.143428" y="234.55625" transform="rotate(-0 64.143428 234.55625)">0</text>
+     </g>
+    </g>
+    <g id="fed-xtick_2">
+     <g id="fed-line2d_3">
+      <path d="M 122.855124 218.439063 
+L 122.855124 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_4">
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="122.855124" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="122.855124" y="234.55625" transform="rotate(-0 122.855124 234.55625)">5</text>
+     </g>
+    </g>
+    <g id="fed-xtick_3">
+     <g id="fed-line2d_5">
+      <path d="M 181.566821 218.439063 
+L 181.566821 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_6">
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="181.566821" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="181.566821" y="234.55625" transform="rotate(-0 181.566821 234.55625)">10</text>
+     </g>
+    </g>
+    <g id="fed-xtick_4">
+     <g id="fed-line2d_7">
+      <path d="M 240.278518 218.439063 
+L 240.278518 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_8">
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="240.278518" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="240.278518" y="234.55625" transform="rotate(-0 240.278518 234.55625)">15</text>
+     </g>
+    </g>
+    <g id="fed-xtick_5">
+     <g id="fed-line2d_9">
+      <path d="M 298.990215 218.439063 
+L 298.990215 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_10">
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="298.990215" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="298.990215" y="234.55625" transform="rotate(-0 298.990215 234.55625)">20</text>
+     </g>
+    </g>
+    <g id="fed-xtick_6">
+     <g id="fed-line2d_11">
+      <path d="M 357.701911 218.439063 
+L 357.701911 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_12">
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="357.701911" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="357.701911" y="234.55625" transform="rotate(-0 357.701911 234.55625)">25</text>
+     </g>
+    </g>
+    <g id="fed-xtick_7">
+     <g id="fed-line2d_13">
+      <path d="M 416.413608 218.439063 
+L 416.413608 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_14">
+      <g>
+       <use xlink:href="#fed-m15f881f5b4" x="416.413608" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.413608" y="234.55625" transform="rotate(-0 416.413608 234.55625)">30</text>
+     </g>
+    </g>
+    <g id="fed-text_8">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.149688" y="250.557187" transform="rotate(-0 246.149688 250.557187)">Rounds</text>
+    </g>
+   </g>
+   <g id="fed-matplotlib.axis_2">
+    <g id="fed-ytick_1">
+     <g id="fed-line2d_15">
+      <path d="M 58.859375 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_16">
+      <defs>
+       <path id="fed-m7ba207528b" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#fed-m7ba207528b" x="58.859375" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="222.997656" transform="rotate(-0 51.859375 222.997656)">0</text>
+     </g>
+    </g>
+    <g id="fed-ytick_2">
+     <g id="fed-line2d_17">
+      <path d="M 58.859375 178.254969 
+L 433.44 178.254969 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_18">
+      <g>
+       <use xlink:href="#fed-m7ba207528b" x="58.859375" y="178.254969" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="182.813562" transform="rotate(-0 51.859375 182.813562)">20</text>
+     </g>
+    </g>
+    <g id="fed-ytick_3">
+     <g id="fed-line2d_19">
+      <path d="M 58.859375 138.070875 
+L 433.44 138.070875 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_20">
+      <g>
+       <use xlink:href="#fed-m7ba207528b" x="58.859375" y="138.070875" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="142.629469" transform="rotate(-0 51.859375 142.629469)">40</text>
+     </g>
+    </g>
+    <g id="fed-ytick_4">
+     <g id="fed-line2d_21">
+      <path d="M 58.859375 97.886781 
+L 433.44 97.886781 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_22">
+      <g>
+       <use xlink:href="#fed-m7ba207528b" x="58.859375" y="97.886781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="102.445375" transform="rotate(-0 51.859375 102.445375)">60</text>
+     </g>
+    </g>
+    <g id="fed-ytick_5">
+     <g id="fed-line2d_23">
+      <path d="M 58.859375 57.702687 
+L 433.44 57.702687 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_24">
+      <g>
+       <use xlink:href="#fed-m7ba207528b" x="58.859375" y="57.702687" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="62.261281" transform="rotate(-0 51.859375 62.261281)">80</text>
+     </g>
+    </g>
+    <g id="fed-ytick_6">
+     <g id="fed-line2d_25">
+      <path d="M 58.859375 17.518594 
+L 433.44 17.518594 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="fed-line2d_26">
+      <g>
+       <use xlink:href="#fed-m7ba207528b" x="58.859375" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="fed-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="22.077188" transform="rotate(-0 51.859375 22.077188)">100</text>
+     </g>
+    </g>
+    <g id="fed-text_15">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.071563" y="117.978828" transform="rotate(-90 22.071563 117.978828)">Accuracy (%)</text>
+    </g>
+   </g>
+   <g id="fed-line2d_27">
+    <path d="M 75.885767 41.247299 
+L 87.628106 39.037178 
+L 99.370446 37.208798 
+L 111.112785 36.887331 
+L 122.855124 35.963088 
+L 134.597464 35.460787 
+L 146.339803 34.757568 
+L 158.082142 35.058951 
+L 169.824482 34.576746 
+L 181.566821 34.657115 
+L 193.30916 34.737473 
+L 205.0515 34.496376 
+L 216.793839 34.275363 
+L 228.536178 33.933801 
+L 240.278518 33.913706 
+L 252.020857 33.893611 
+L 263.763197 33.913706 
+L 275.505536 33.933801 
+L 287.247875 33.994076 
+L 298.990215 33.712788 
+L 310.732554 33.592228 
+L 322.474893 33.652502 
+L 334.217233 33.953885 
+L 345.959572 33.813241 
+L 357.701911 33.632419 
+L 369.444251 33.692693 
+L 381.18659 33.692693 
+L 392.928929 33.531954 
+L 404.671269 33.692693 
+L 416.413608 33.692693 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="fed-line2d_28">
+    <path d="M 75.885767 144.359686 
+L 87.628106 77.312519 
+L 99.370446 90.211622 
+L 111.112785 75.082303 
+L 122.855124 69.014504 
+L 134.597464 60.656215 
+L 146.339803 59.59134 
+L 158.082142 56.818632 
+L 169.824482 54.548237 
+L 181.566821 54.146389 
+L 193.30916 52.418474 
+L 205.0515 52.579213 
+L 216.793839 51.172776 
+L 228.536178 50.590106 
+L 240.278518 50.429367 
+L 252.020857 48.902369 
+L 263.763197 49.40467 
+L 275.505536 49.123383 
+L 287.247875 48.259425 
+L 298.990215 48.138877 
+L 310.732554 47.516016 
+L 322.474893 47.315098 
+L 334.217233 47.61648 
+L 345.959572 46.873071 
+L 357.701911 45.828291 
+L 369.444251 46.45114 
+L 381.18659 45.607278 
+L 392.928929 45.607278 
+L 404.671269 45.948839 
+L 416.413608 46.009113 
+" clip-path="url(#fed-p496fb341e3)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="fed-patch_3">
+    <path d="M 58.859375 218.439063 
+L 58.859375 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="fed-patch_4">
+    <path d="M 58.859375 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="fed-legend_1">
+    <g id="fed-line2d_29">
+     <path d="M 237.140625 182.555313 
+L 249.140625 182.555313 
+L 261.140625 182.555313 
+" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="fed-text_16">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="270.740625" y="186.755313" transform="rotate(-0 270.740625 186.755313)">everyone has every digit</text>
+    </g>
+    <g id="fed-line2d_30">
+     <path d="M 237.140625 200.55625 
+L 249.140625 200.55625 
+L 261.140625 200.55625 
+" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="fed-text_17">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="270.740625" y="204.75625" transform="rotate(-0 270.740625 204.75625)">each phone has one digit</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="fed-p496fb341e3">
+   <rect x="58.859375" y="17.518594" width="374.580625" height="200.920469"/>
+  </clipPath>
+ </defs>
+</svg>

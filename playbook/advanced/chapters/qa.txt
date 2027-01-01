@@ -1,0 +1,59 @@
+@ Machines
+Why is writing tokens slow?|Each token needs all the weights read from memory once. Memory speed is the limit.
+Why does batching help?|The weights are read once and used for many sequences.
+Compute-bound or memory-bound?|Compare operations per byte with the chip's own ratio. Low intensity means memory-bound.
+Operations to train a model?|About 6 × parameters × tokens.
+KV cache per token?|2 × layers × KV heads × head size × bytes.
+What does all-reduce in a ring cost each GPU?|About twice the gradient's size, whatever the number of GPUs.
+DDP, FSDP, tensor or pipeline parallel?|Split data; split data and weights; split matrices; split layers.
+How does Megatron cut a pair of matrices?|The first by columns, the second by rows, so that it communicates once.
+What is the pipeline bubble?|Idle time while stages wait: (p − 1)/(m + p − 1).
+Why create the optimiser after sharding?|It must hold the sharded parameters.
+@ Scaling
+What did Chinchilla find?|Grow parameters and tokens together, near 20 tokens per parameter for training compute alone.
+Why do people train far beyond 20 to 1?|Smaller models are cheaper to run, and use costs more than training.
+What is μP for?|Tune settings on a small model and reuse them on a large one.
+Why may abilities seem to appear suddenly?|All-or-nothing scores hide smooth progress.
+@ Inference
+What does GQA do?|Query heads share fewer key and value heads, so the cache shrinks.
+What does PagedAttention do?|Stores the cache in small blocks handed out as needed, which cuts waste and allows sharing.
+Does speculative decoding change the output?|No. With the right accept rule, the distribution is the same.
+When can speculative decoding hurt?|At high load, when there is no spare compute.
+Why separate prefill and decode?|One needs compute and the other memory, and long prompts stall typing.
+What is goodput?|Requests per second that met the time limit.
+@ Designs
+What is a mixture of experts?|Many networks, with a router that wakes a few for each token.
+Main downside of MoE?|All experts must be in memory, and tokens travel between GPUs.
+What is routing collapse?|A few experts get most tokens. Fix with a balance loss or adjusted scores.
+What does RoPE do?|Rotates queries and keys by position, so that comparisons depend on distance.
+Why can state space models train in parallel?|The update is linear, so it can be a long filter or a parallel scan.
+What does Mamba add to S4?|Rates that depend on the input, so it chooses what to remember.
+Weak point of state space models?|A fixed-size memory loses exact details.
+@ Reasoning
+What does PPO's clip do?|Stops the policy moving too far from the one that made the samples.
+How does GRPO avoid a value network?|It uses the group's average reward as the baseline.
+When can reinforcement learning not help?|When the model never succeeds, so there is no signal.
+What is reward hacking?|Scoring highly in a way you did not intend.
+What limits best-of-n?|The quality of the checker.
+When is test-time compute poor value?|On very easy questions, and ones far beyond the model.
+@ Understanding
+What is superposition?|Storing more ideas than neurons, as overlapping directions.
+What does a sparse autoencoder do?|Splits activations into many units with few active, each closer to one idea.
+What is grokking?|Generalising long after memorising.
+Does a probe prove the model uses something?|No. Only an intervention shows cause.
+What is an adversarial example?|A tiny, chosen change that flips the answer.
+What did Sleeper Agents show?|Standard safety training may not remove a planted backdoor.
+What does conformal prediction promise?|Sets that hold the truth at a chosen rate on average, if the data does not shift.
+Cheapest strong method for model doubt?|A small ensemble.
+@ Beyond text
+What is a world model?|A network that predicts what follows a state and an action.
+Why do planners exploit model errors?|They search for the best imagined result, including false ones.
+Why does averaging fail in imitation learning?|The average of two good choices can be a bad one.
+What is DAgger?|Let the copy act, ask the expert what to do in those states, and retrain.
+What is action chunking?|Predicting a short run of actions at once, to reduce drift.
+NeRF or Gaussian splatting?|A network queried along rays, or explicit blobs drawn in real time.
+How does a language model see?|A vision encoder turns patches into vectors, and an adapter maps them to word space.
+What is a physics-informed network?|One trained to satisfy an equation at random points.
+Is federated learning private?|Not by itself. Updates can leak. Add secure aggregation and differential privacy.
+Two steps of DP-SGD?|Clip each person's gradient, then add noise.
+What does epsilon mean?|How much one person's data can change the result. Smaller is more private.

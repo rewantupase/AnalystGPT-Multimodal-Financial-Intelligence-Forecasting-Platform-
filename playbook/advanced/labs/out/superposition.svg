@@ -1,0 +1,169 @@
+<svg viewBox="0 0 518.4 259.2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="superposition-figure_1">
+  <g id="superposition-patch_1">
+   <path d="M 0 259.2 
+L 518.4 259.2 
+L 518.4 0 
+L 0 0 
+L 0 259.2 
+z
+" style="fill: none"/>
+  </g>
+  <g id="superposition-axes_1">
+   <g id="superposition-patch_2">
+    <path d="M 19.517608 246.24 
+L 246.162392 246.24 
+L 246.162392 19.595216 
+L 19.517608 19.595216 
+L 19.517608 246.24 
+z
+" style="fill: none"/>
+   </g>
+   <g id="superposition-matplotlib.axis_1"/>
+   <g id="superposition-matplotlib.axis_2"/>
+   <g id="superposition-patch_3">
+    <path d="M 19.517608 246.24 
+L 19.517608 19.595216 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="superposition-patch_4">
+    <path d="M 19.517608 246.24 
+L 246.162392 246.24 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="superposition-patch_5">
+    <path d="M 134.830523 133.107164 
+Q 170.498481 136.503808 203.495242 139.646074 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 198.944381 136.80184 
+L 203.495242 139.646074 
+L 198.489338 141.580222 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_6">
+    <path d="M 132.653923 134.905871 
+Q 129.319628 170.533342 126.235363 203.489206 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 129.072188 198.933723 
+L 126.235363 203.489206 
+L 124.293071 198.486456 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_7">
+    <path d="M 132.84 132.917608 
+Q 132.574741 132.994321 134.887133 132.325575 
+" style="fill: none; stroke: #808080; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 140.164937 133.297578 
+L 134.887133 132.325575 
+L 138.831418 128.686534 
+z
+" style="fill: #808080; stroke: #808080; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_8">
+    <path d="M 132.84 132.917608 
+Q 133.226865 133.240885 131.554707 131.843573 
+" style="fill: none; stroke: #808080; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 129.410359 126.924044 
+L 131.554707 131.843573 
+L 126.332475 130.607335 
+z
+" style="fill: #808080; stroke: #808080; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_9">
+    <path d="M 132.84 132.917608 
+Q 132.422525 132.561756 134.047136 133.946561 
+" style="fill: none; stroke: #808080; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 136.143238 138.88684 
+L 134.047136 133.946561 
+L 139.25702 135.233847 
+z
+" style="fill: #808080; stroke: #808080; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="132.84" y="13.595216" transform="rotate(-0 132.84 13.595216)">Ideas always present</text>
+   </g>
+  </g>
+  <g id="superposition-axes_2">
+   <g id="superposition-patch_10">
+    <path d="M 272.237608 246.24 
+L 498.882392 246.24 
+L 498.882392 19.595216 
+L 272.237608 19.595216 
+L 272.237608 246.24 
+z
+" style="fill: none"/>
+   </g>
+   <g id="superposition-matplotlib.axis_3"/>
+   <g id="superposition-matplotlib.axis_4"/>
+   <g id="superposition-patch_11">
+    <path d="M 272.237608 246.24 
+L 272.237608 19.595216 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="superposition-patch_12">
+    <path d="M 272.237608 246.24 
+L 498.882392 246.24 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="superposition-patch_13">
+    <path d="M 385.931469 134.880605 
+Q 393.557579 175.180208 400.684773 212.843321 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 402.150431 207.680779 
+L 400.684773 212.843321 
+L 397.434134 208.573269 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_14">
+    <path d="M 387.549352 133.125975 
+Q 427.835099 137.345556 465.452163 141.285616 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 460.928289 138.398651 
+L 465.452163 141.285616 
+L 460.428267 143.172536 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_15">
+    <path d="M 383.797641 133.865584 
+Q 348.011361 153.115091 314.588185 171.093481 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 319.952356 170.93326 
+L 314.588185 171.093481 
+L 317.678511 166.706011 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_16">
+    <path d="M 386.352856 131.081692 
+Q 402.40873 93.903126 417.400772 59.187944 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 413.294413 62.643058 
+L 417.400772 59.187944 
+L 417.701048 64.5461 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-patch_17">
+    <path d="M 384.099568 131.55276 
+Q 354.686648 104.0649 327.234166 78.409167 
+" style="fill: none; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 329.102397 83.440043 
+L 327.234166 78.409167 
+L 332.379805 79.933108 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="superposition-text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="385.56" y="13.595216" transform="rotate(-0 385.56 13.595216)">Each present 5% of the time</text>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,395 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="ssm-figure_1">
+  <g id="ssm-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="ssm-axes_1">
+   <g id="ssm-patch_2">
+    <path d="M 55.040938 218.44 
+L 433.44 218.44 
+L 433.44 12.96 
+L 55.040938 12.96 
+L 55.040938 218.44 
+z
+" style="fill: none"/>
+   </g>
+   <g id="ssm-matplotlib.axis_1">
+    <g id="ssm-xtick_1">
+     <g id="ssm-line2d_1">
+      <path d="M 72.240895 218.44 
+L 72.240895 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_2">
+      <defs>
+       <path id="ssm-ma7df364adf" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="72.240895" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="72.240895" y="234.557188" transform="rotate(-0 72.240895 234.557188)">0</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_2">
+     <g id="ssm-line2d_3">
+      <path d="M 115.348558 218.44 
+L 115.348558 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_4">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="115.348558" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="115.348558" y="234.557188" transform="rotate(-0 115.348558 234.557188)">50</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_3">
+     <g id="ssm-line2d_5">
+      <path d="M 158.45622 218.44 
+L 158.45622 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_6">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="158.45622" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="158.45622" y="234.557188" transform="rotate(-0 158.45622 234.557188)">100</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_4">
+     <g id="ssm-line2d_7">
+      <path d="M 201.563883 218.44 
+L 201.563883 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_8">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="201.563883" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="201.563883" y="234.557188" transform="rotate(-0 201.563883 234.557188)">150</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_5">
+     <g id="ssm-line2d_9">
+      <path d="M 244.671545 218.44 
+L 244.671545 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_10">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="244.671545" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="244.671545" y="234.557188" transform="rotate(-0 244.671545 234.557188)">200</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_6">
+     <g id="ssm-line2d_11">
+      <path d="M 287.779208 218.44 
+L 287.779208 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_12">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="287.779208" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="287.779208" y="234.557188" transform="rotate(-0 287.779208 234.557188)">250</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_7">
+     <g id="ssm-line2d_13">
+      <path d="M 330.886871 218.44 
+L 330.886871 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_14">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="330.886871" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="330.886871" y="234.557188" transform="rotate(-0 330.886871 234.557188)">300</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_8">
+     <g id="ssm-line2d_15">
+      <path d="M 373.994533 218.44 
+L 373.994533 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_16">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="373.994533" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="373.994533" y="234.557188" transform="rotate(-0 373.994533 234.557188)">350</text>
+     </g>
+    </g>
+    <g id="ssm-xtick_9">
+     <g id="ssm-line2d_17">
+      <path d="M 417.102196 218.44 
+L 417.102196 12.96 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_18">
+      <g>
+       <use xlink:href="#ssm-ma7df364adf" x="417.102196" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="417.102196" y="234.557188" transform="rotate(-0 417.102196 234.557188)">400</text>
+     </g>
+    </g>
+    <g id="ssm-text_10">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="244.240469" y="250.557188" transform="rotate(-0 244.240469 250.557188)">Steps ago</text>
+    </g>
+   </g>
+   <g id="ssm-matplotlib.axis_2">
+    <g id="ssm-ytick_1">
+     <g id="ssm-line2d_19">
+      <path d="M 55.040938 209.1 
+L 433.44 209.1 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_20">
+      <defs>
+       <path id="ssm-m8059bbfdaf" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ssm-m8059bbfdaf" x="55.040938" y="209.1" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="213.658594" transform="rotate(-0 48.040938 213.658594)">0.0</text>
+     </g>
+    </g>
+    <g id="ssm-ytick_2">
+     <g id="ssm-line2d_21">
+      <path d="M 55.040938 171.74 
+L 433.44 171.74 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_22">
+      <g>
+       <use xlink:href="#ssm-m8059bbfdaf" x="55.040938" y="171.74" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="176.298594" transform="rotate(-0 48.040938 176.298594)">0.2</text>
+     </g>
+    </g>
+    <g id="ssm-ytick_3">
+     <g id="ssm-line2d_23">
+      <path d="M 55.040938 134.38 
+L 433.44 134.38 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_24">
+      <g>
+       <use xlink:href="#ssm-m8059bbfdaf" x="55.040938" y="134.38" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="138.938594" transform="rotate(-0 48.040938 138.938594)">0.4</text>
+     </g>
+    </g>
+    <g id="ssm-ytick_4">
+     <g id="ssm-line2d_25">
+      <path d="M 55.040938 97.02 
+L 433.44 97.02 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_26">
+      <g>
+       <use xlink:href="#ssm-m8059bbfdaf" x="55.040938" y="97.02" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="101.578594" transform="rotate(-0 48.040938 101.578594)">0.6</text>
+     </g>
+    </g>
+    <g id="ssm-ytick_5">
+     <g id="ssm-line2d_27">
+      <path d="M 55.040938 59.66 
+L 433.44 59.66 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_28">
+      <g>
+       <use xlink:href="#ssm-m8059bbfdaf" x="55.040938" y="59.66" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="64.218594" transform="rotate(-0 48.040938 64.218594)">0.8</text>
+     </g>
+    </g>
+    <g id="ssm-ytick_6">
+     <g id="ssm-line2d_29">
+      <path d="M 55.040938 22.3 
+L 433.44 22.3 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="ssm-line2d_30">
+      <g>
+       <use xlink:href="#ssm-m8059bbfdaf" x="55.040938" y="22.3" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="ssm-text_16">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="26.858594" transform="rotate(-0 48.040938 26.858594)">1.0</text>
+     </g>
+    </g>
+    <g id="ssm-text_17">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="115.7" transform="rotate(-90 22.074375 115.7)">Memory that remains</text>
+    </g>
+   </g>
+   <g id="ssm-line2d_31">
+    <path d="M 72.240895 22.3 
+L 73.965201 57.792 
+L 75.689508 86.54052 
+L 77.413814 109.826821 
+L 79.138121 128.688725 
+L 80.862427 143.966867 
+L 82.586734 156.342163 
+L 84.31104 166.366152 
+L 86.035347 174.485583 
+L 87.759653 181.062322 
+L 89.48396 186.389481 
+L 91.208266 190.70448 
+L 92.932573 194.199628 
+L 94.656879 197.030699 
+L 96.381186 199.323866 
+L 98.105492 201.181332 
+L 99.829799 202.685879 
+L 101.554105 203.904562 
+L 103.278412 204.891695 
+L 105.864872 206.032146 
+L 108.451331 206.863534 
+L 111.037791 207.469616 
+L 114.486404 208.030305 
+L 118.797171 208.468356 
+L 123.97009 208.764318 
+L 131.729469 208.96995 
+L 145.523921 209.075901 
+L 193.804503 209.099934 
+L 416.240043 209.1 
+L 416.240043 209.1 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="ssm-line2d_32">
+    <path d="M 72.240895 22.3 
+L 76.551661 31.455059 
+L 80.862427 40.161428 
+L 85.173194 48.441099 
+L 89.48396 56.314984 
+L 93.794726 63.80297 
+L 98.967646 72.305731 
+L 104.140565 80.310911 
+L 109.313485 87.847629 
+L 114.486404 94.9433 
+L 119.659324 101.623733 
+L 124.832243 107.913228 
+L 130.005163 113.834663 
+L 135.178082 119.409576 
+L 140.351002 124.658246 
+L 145.523921 129.599765 
+L 150.696841 134.252107 
+L 155.86976 138.632194 
+L 161.04268 142.75596 
+L 167.077753 147.263019 
+L 173.112825 151.463893 
+L 179.147898 155.379382 
+L 185.182971 159.028873 
+L 191.218044 162.430438 
+L 197.253116 165.600918 
+L 204.150343 168.961453 
+L 211.047569 172.062369 
+L 217.944795 174.923722 
+L 224.842021 177.564021 
+L 232.6014 180.291339 
+L 240.360779 182.782792 
+L 248.982312 185.299189 
+L 257.603844 187.574973 
+L 266.225377 189.633151 
+L 275.709062 191.670586 
+L 286.054901 193.650831 
+L 296.400741 195.40609 
+L 307.608733 197.083306 
+L 319.678878 198.660548 
+L 332.611177 200.121462 
+L 346.405629 201.455154 
+L 361.924388 202.720271 
+L 378.3053 203.829268 
+L 396.410518 204.832141 
+L 416.240043 205.712966 
+L 416.240043 205.712966 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="ssm-line2d_33">
+    <path d="M 72.240895 22.3 
+L 102.416259 28.728067 
+L 133.453776 35.109099 
+L 164.491293 41.26439 
+L 196.390963 47.363822 
+L 229.152787 53.397449 
+L 261.91461 59.205989 
+L 295.538587 64.942141 
+L 330.024717 70.597424 
+L 365.373001 76.16392 
+L 400.721284 81.506695 
+L 416.240043 83.783957 
+L 416.240043 83.783957 
+" clip-path="url(#ssm-p9f6b954446)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="ssm-patch_3">
+    <path d="M 55.040938 218.44 
+L 55.040938 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="ssm-patch_4">
+    <path d="M 55.040938 218.44 
+L 433.44 218.44 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="ssm-text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="97.208266" y="185.70448" transform="rotate(-0 97.208266 185.70448)">keep 0.9</text>
+   </g>
+   <g id="ssm-text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="173.077753" y="142.263019" transform="rotate(-0 173.077753 142.263019)">keep 0.99</text>
+   </g>
+   <g id="ssm-text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="336.886871" y="65.735926" transform="rotate(-0 336.886871 65.735926)">keep 0.999</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="ssm-p9f6b954446">
+   <rect x="55.040938" y="12.96" width="378.399062" height="205.48"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,312 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="grpo-figure_1">
+  <g id="grpo-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="grpo-axes_1">
+   <g id="grpo-patch_2">
+    <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+L 433.44 13.496476 
+L 58.860313 13.496476 
+L 58.860313 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="grpo-matplotlib.axis_1">
+    <g id="grpo-xtick_1">
+     <g id="grpo-line2d_1">
+      <path d="M 75.886662 218.439063 
+L 75.886662 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_2">
+      <defs>
+       <path id="grpo-m4820a28ba6" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="75.886662" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="75.886662" y="234.55625" transform="rotate(-0 75.886662 234.55625)">0</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_2">
+     <g id="grpo-line2d_3">
+      <path d="M 118.452536 218.439063 
+L 118.452536 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_4">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="118.452536" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="118.452536" y="234.55625" transform="rotate(-0 118.452536 234.55625)">50</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_3">
+     <g id="grpo-line2d_5">
+      <path d="M 161.018409 218.439063 
+L 161.018409 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_6">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="161.018409" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="161.018409" y="234.55625" transform="rotate(-0 161.018409 234.55625)">100</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_4">
+     <g id="grpo-line2d_7">
+      <path d="M 203.584283 218.439063 
+L 203.584283 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_8">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="203.584283" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="203.584283" y="234.55625" transform="rotate(-0 203.584283 234.55625)">150</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_5">
+     <g id="grpo-line2d_9">
+      <path d="M 246.150156 218.439063 
+L 246.150156 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_10">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="246.150156" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.150156" y="234.55625" transform="rotate(-0 246.150156 234.55625)">200</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_6">
+     <g id="grpo-line2d_11">
+      <path d="M 288.71603 218.439063 
+L 288.71603 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_12">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="288.71603" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="288.71603" y="234.55625" transform="rotate(-0 288.71603 234.55625)">250</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_7">
+     <g id="grpo-line2d_13">
+      <path d="M 331.281903 218.439063 
+L 331.281903 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_14">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="331.281903" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="331.281903" y="234.55625" transform="rotate(-0 331.281903 234.55625)">300</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_8">
+     <g id="grpo-line2d_15">
+      <path d="M 373.847777 218.439063 
+L 373.847777 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_16">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="373.847777" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="373.847777" y="234.55625" transform="rotate(-0 373.847777 234.55625)">350</text>
+     </g>
+    </g>
+    <g id="grpo-xtick_9">
+     <g id="grpo-line2d_17">
+      <path d="M 416.413651 218.439063 
+L 416.413651 13.496476 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_18">
+      <g>
+       <use xlink:href="#grpo-m4820a28ba6" x="416.413651" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.413651" y="234.55625" transform="rotate(-0 416.413651 234.55625)">400</text>
+     </g>
+    </g>
+    <g id="grpo-text_10">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.150156" y="250.557187" transform="rotate(-0 246.150156 250.557187)">Updates</text>
+    </g>
+   </g>
+   <g id="grpo-matplotlib.axis_2">
+    <g id="grpo-ytick_1">
+     <g id="grpo-line2d_19">
+      <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_20">
+      <defs>
+       <path id="grpo-mb518b52bbd" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#grpo-mb518b52bbd" x="58.860313" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="222.997656" transform="rotate(-0 51.860313 222.997656)">0</text>
+     </g>
+    </g>
+    <g id="grpo-ytick_2">
+     <g id="grpo-line2d_21">
+      <path d="M 58.860313 178.254242 
+L 433.44 178.254242 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_22">
+      <g>
+       <use xlink:href="#grpo-mb518b52bbd" x="58.860313" y="178.254242" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="182.812835" transform="rotate(-0 51.860313 182.812835)">20</text>
+     </g>
+    </g>
+    <g id="grpo-ytick_3">
+     <g id="grpo-line2d_23">
+      <path d="M 58.860313 138.069421 
+L 433.44 138.069421 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_24">
+      <g>
+       <use xlink:href="#grpo-mb518b52bbd" x="58.860313" y="138.069421" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="142.628015" transform="rotate(-0 51.860313 142.628015)">40</text>
+     </g>
+    </g>
+    <g id="grpo-ytick_4">
+     <g id="grpo-line2d_25">
+      <path d="M 58.860313 97.8846 
+L 433.44 97.8846 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_26">
+      <g>
+       <use xlink:href="#grpo-mb518b52bbd" x="58.860313" y="97.8846" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="102.443194" transform="rotate(-0 51.860313 102.443194)">60</text>
+     </g>
+    </g>
+    <g id="grpo-ytick_5">
+     <g id="grpo-line2d_27">
+      <path d="M 58.860313 57.699779 
+L 433.44 57.699779 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_28">
+      <g>
+       <use xlink:href="#grpo-mb518b52bbd" x="58.860313" y="57.699779" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="62.258373" transform="rotate(-0 51.860313 62.258373)">80</text>
+     </g>
+    </g>
+    <g id="grpo-ytick_6">
+     <g id="grpo-line2d_29">
+      <path d="M 58.860313 17.514958 
+L 433.44 17.514958 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="grpo-line2d_30">
+      <g>
+       <use xlink:href="#grpo-mb518b52bbd" x="58.860313" y="17.514958" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="grpo-text_16">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="22.073552" transform="rotate(-0 51.860313 22.073552)">100</text>
+     </g>
+    </g>
+    <g id="grpo-text_17">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="115.967769" transform="rotate(-90 22.0725 115.967769)">Sums fully right (%)</text>
+    </g>
+   </g>
+   <g id="grpo-line2d_31">
+    <path d="M 75.886662 70.458455 
+L 92.913011 80.906517 
+L 109.939361 71.764463 
+L 126.96571 59.206706 
+L 143.99206 57.097012 
+L 161.018409 49.562353 
+L 178.044759 52.676679 
+L 195.071108 46.448028 
+L 212.097457 48.457267 
+L 229.123807 46.849883 
+L 246.150156 45.543875 
+L 263.176506 40.420311 
+L 280.202855 34.894891 
+L 297.229205 34.794436 
+L 314.255554 39.415691 
+L 331.281903 36.100432 
+L 348.308253 35.095813 
+L 365.334602 35.196279 
+L 382.360952 33.488428 
+L 399.387301 34.693969 
+L 416.413651 30.876413 
+" clip-path="url(#grpo-p6e1f3a89d2)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="grpo-patch_3">
+    <path d="M 58.860313 218.439063 
+L 58.860313 13.496476 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="grpo-patch_4">
+    <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="grpo-p6e1f3a89d2">
+   <rect x="58.860313" y="13.496476" width="374.579687" height="204.942586"/>
+  </clipPath>
+ </defs>
+</svg>
