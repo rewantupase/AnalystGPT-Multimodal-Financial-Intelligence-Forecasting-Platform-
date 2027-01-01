@@ -33,7 +33,15 @@ During training, hide the instruction 15% of the time. Now the network can draw 
 
 {{img:guidance.jpg|My small digit generator, asked for 0, 1, 4 and 7, three of each. From top: guidance 0, 1, 3 and 8.}}
 
-@@GUIDE@@
+| Guidance | Drew the digit I asked for | Variety |
+|---|---|---|
+| 0 (ignore me) | 9%, which is chance | 0.35 |
+| 1 (as trained) | 90% | 0.29 |
+| 3 | **100%** | 0.25 |
+| 8 | 100% | 0.23 |
+| *Real digits* | | *0.32* |
+
+Obedience goes up, **variety goes down**. At 8, every 7 begins to look like the same 7. In large models, too much guidance also gives burnt colours and plastic faces. (Variety here is how much pixels differ between pictures of the same digit.)
 
 The cost: two network runs per step. Many recent models learn the guided result directly and skip this.
 
