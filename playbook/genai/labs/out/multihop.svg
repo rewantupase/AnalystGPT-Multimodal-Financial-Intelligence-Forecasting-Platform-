@@ -1,0 +1,314 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="multihop-figure_1">
+  <g id="multihop-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="multihop-axes_1">
+   <g id="multihop-patch_2">
+    <path d="M 58.860313 234.439063 
+L 390.848438 234.439063 
+L 390.848438 35.961719 
+L 58.860313 35.961719 
+L 58.860313 234.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="multihop-matplotlib.axis_1">
+    <g id="multihop-xtick_1">
+     <g id="multihop-line2d_1">
+      <defs>
+       <path id="multihop-m0b89cdb701" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#multihop-m0b89cdb701" x="116.290567" y="234.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="116.290567" y="250.557188" transform="rotate(-0 116.290567 250.557188)">1 fact</text>
+     </g>
+    </g>
+    <g id="multihop-xtick_2">
+     <g id="multihop-line2d_2">
+      <g>
+       <use xlink:href="#multihop-m0b89cdb701" x="224.854375" y="234.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="224.854375" y="250.557188" transform="rotate(-0 224.854375 250.557188)">2 facts in a chain</text>
+     </g>
+    </g>
+    <g id="multihop-xtick_3">
+     <g id="multihop-line2d_3">
+      <g>
+       <use xlink:href="#multihop-m0b89cdb701" x="333.418183" y="234.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="333.418183" y="250.557188" transform="rotate(-0 333.418183 250.557188)">3 in a chain</text>
+     </g>
+    </g>
+   </g>
+   <g id="multihop-matplotlib.axis_2">
+    <g id="multihop-ytick_1">
+     <g id="multihop-line2d_4">
+      <path d="M 58.860313 234.439063 
+L 390.848438 234.439063 
+" clip-path="url(#multihop-pcf326baec2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="multihop-line2d_5">
+      <defs>
+       <path id="multihop-m62e065deb0" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#multihop-m62e065deb0" x="58.860313" y="234.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="238.997656" transform="rotate(-0 51.860313 238.997656)">0</text>
+     </g>
+    </g>
+    <g id="multihop-ytick_2">
+     <g id="multihop-line2d_6">
+      <path d="M 58.860313 198.99668 
+L 390.848438 198.99668 
+" clip-path="url(#multihop-pcf326baec2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="multihop-line2d_7">
+      <g>
+       <use xlink:href="#multihop-m62e065deb0" x="58.860313" y="198.99668" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="203.555273" transform="rotate(-0 51.860313 203.555273)">20</text>
+     </g>
+    </g>
+    <g id="multihop-ytick_3">
+     <g id="multihop-line2d_8">
+      <path d="M 58.860313 163.554297 
+L 390.848438 163.554297 
+" clip-path="url(#multihop-pcf326baec2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="multihop-line2d_9">
+      <g>
+       <use xlink:href="#multihop-m62e065deb0" x="58.860313" y="163.554297" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="168.112891" transform="rotate(-0 51.860313 168.112891)">40</text>
+     </g>
+    </g>
+    <g id="multihop-ytick_4">
+     <g id="multihop-line2d_10">
+      <path d="M 58.860313 128.111914 
+L 390.848438 128.111914 
+" clip-path="url(#multihop-pcf326baec2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="multihop-line2d_11">
+      <g>
+       <use xlink:href="#multihop-m62e065deb0" x="58.860313" y="128.111914" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="132.670508" transform="rotate(-0 51.860313 132.670508)">60</text>
+     </g>
+    </g>
+    <g id="multihop-ytick_5">
+     <g id="multihop-line2d_12">
+      <path d="M 58.860313 92.669531 
+L 390.848438 92.669531 
+" clip-path="url(#multihop-pcf326baec2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="multihop-line2d_13">
+      <g>
+       <use xlink:href="#multihop-m62e065deb0" x="58.860313" y="92.669531" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="97.228125" transform="rotate(-0 51.860313 97.228125)">80</text>
+     </g>
+    </g>
+    <g id="multihop-ytick_6">
+     <g id="multihop-line2d_14">
+      <path d="M 58.860313 57.227148 
+L 390.848438 57.227148 
+" clip-path="url(#multihop-pcf326baec2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="multihop-line2d_15">
+      <g>
+       <use xlink:href="#multihop-m62e065deb0" x="58.860313" y="57.227148" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="multihop-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="61.785742" transform="rotate(-0 51.860313 61.785742)">100</text>
+     </g>
+    </g>
+    <g id="multihop-text_10">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="135.200391" transform="rotate(-90 22.0725 135.200391)">Right passage found (%)</text>
+    </g>
+   </g>
+   <g id="multihop-patch_3">
+    <path d="M 73.950682 234.439063 
+L 100.005996 234.439063 
+L 100.005996 57.227148 
+L 73.950682 57.227148 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #00a888"/>
+   </g>
+   <g id="multihop-patch_4">
+    <path d="M 182.51449 234.439063 
+L 208.569804 234.439063 
+L 208.569804 234.439063 
+L 182.51449 234.439063 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #00a888"/>
+   </g>
+   <g id="multihop-patch_5">
+    <path d="M 291.078298 234.439063 
+L 317.133612 234.439063 
+L 317.133612 234.439063 
+L 291.078298 234.439063 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #00a888"/>
+   </g>
+   <g id="multihop-patch_6">
+    <path d="M 103.26291 234.439063 
+L 129.318224 234.439063 
+L 129.318224 57.227148 
+L 103.26291 57.227148 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #f47230"/>
+   </g>
+   <g id="multihop-patch_7">
+    <path d="M 211.826718 234.439063 
+L 237.882032 234.439063 
+L 237.882032 234.439063 
+L 211.826718 234.439063 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #f47230"/>
+   </g>
+   <g id="multihop-patch_8">
+    <path d="M 320.390526 234.439063 
+L 346.44584 234.439063 
+L 346.44584 234.439063 
+L 320.390526 234.439063 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #f47230"/>
+   </g>
+   <g id="multihop-patch_9">
+    <path d="M 132.575138 234.439063 
+L 158.630452 234.439063 
+L 158.630452 57.227148 
+L 132.575138 57.227148 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #257de0"/>
+   </g>
+   <g id="multihop-patch_10">
+    <path d="M 241.138946 234.439063 
+L 267.19426 234.439063 
+L 267.19426 57.227148 
+L 241.138946 57.227148 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #257de0"/>
+   </g>
+   <g id="multihop-patch_11">
+    <path d="M 349.702754 234.439063 
+L 375.758068 234.439063 
+L 375.758068 57.227148 
+L 349.702754 57.227148 
+z
+" clip-path="url(#multihop-pcf326baec2)" style="fill: #257de0"/>
+   </g>
+   <g id="multihop-patch_12">
+    <path d="M 58.860313 234.439063 
+L 58.860313 35.961719 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="multihop-patch_13">
+    <path d="M 58.860313 234.439063 
+L 390.848438 234.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="multihop-text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="86.978339" y="54.56897" transform="rotate(-0 86.978339 54.56897)">100</text>
+   </g>
+   <g id="multihop-text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="195.542147" y="231.780884" transform="rotate(-0 195.542147 231.780884)">0</text>
+   </g>
+   <g id="multihop-text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="304.105955" y="231.780884" transform="rotate(-0 304.105955 231.780884)">0</text>
+   </g>
+   <g id="multihop-text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="116.290567" y="54.56897" transform="rotate(-0 116.290567 54.56897)">100</text>
+   </g>
+   <g id="multihop-text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="224.854375" y="231.780884" transform="rotate(-0 224.854375 231.780884)">0</text>
+   </g>
+   <g id="multihop-text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="333.418183" y="231.780884" transform="rotate(-0 333.418183 231.780884)">0</text>
+   </g>
+   <g id="multihop-text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="145.602795" y="54.56897" transform="rotate(-0 145.602795 54.56897)">100</text>
+   </g>
+   <g id="multihop-text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="254.166603" y="54.56897" transform="rotate(-0 254.166603 54.56897)">100</text>
+   </g>
+   <g id="multihop-text_19">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="362.730411" y="54.56897" transform="rotate(-0 362.730411 54.56897)">100</text>
+   </g>
+   <g id="multihop-legend_1">
+    <g id="multihop-patch_14">
+     <path d="M 13.306719 24.559375 
+L 33.306719 24.559375 
+L 33.306719 17.559375 
+L 13.306719 17.559375 
+z
+" style="fill: #00a888"/>
+    </g>
+    <g id="multihop-text_20">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="41.306719" y="24.559375" transform="rotate(-0 41.306719 24.559375)">one search, 6 results</text>
+    </g>
+    <g id="multihop-patch_15">
+     <path d="M 165.706719 24.559375 
+L 185.706719 24.559375 
+L 185.706719 17.559375 
+L 165.706719 17.559375 
+z
+" style="fill: #f47230"/>
+    </g>
+    <g id="multihop-text_21">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="193.706719" y="24.559375" transform="rotate(-0 193.706719 24.559375)">one search, 30 results</text>
+    </g>
+    <g id="multihop-patch_16">
+     <path d="M 324.469219 24.559375 
+L 344.469219 24.559375 
+L 344.469219 17.559375 
+L 324.469219 17.559375 
+z
+" style="fill: #257de0"/>
+    </g>
+    <g id="multihop-text_22">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="352.469219" y="24.559375" transform="rotate(-0 352.469219 24.559375)">3 small searches</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="multihop-pcf326baec2">
+   <rect x="58.860313" y="35.961719" width="331.988125" height="198.477344"/>
+  </clipPath>
+ </defs>
+</svg>

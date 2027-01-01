@@ -1,0 +1,363 @@
+<svg viewBox="0 0 446.4 388.8" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="confusion-figure_1">
+  <g id="confusion-patch_1">
+   <path d="M 0 388.8 
+L 446.4 388.8 
+L 446.4 0 
+L 0 0 
+L 0 388.8 
+z
+" style="fill: none"/>
+  </g>
+  <g id="confusion-axes_1">
+   <g id="confusion-patch_2">
+    <path d="M 91.373631 317.001675 
+L 395.415306 317.001675 
+L 395.415306 12.96 
+L 91.373631 12.96 
+L 91.373631 317.001675 
+z
+" style="fill: none"/>
+   </g>
+   <g clip-path="url(#confusion-p191c8108a7)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAA0wAAANNCAYAAACkwf4SAAATcklEQVR4nO3Zv4pcZQCH4Tmzk91ESfAPCBLIVlYquQY7C8HbsBSsk2DSW2jhFXgB9jbegBBMsJQEQiAiiolxx+zO8QZ8hQkfmXXzPO2Bw8ePgZl3vmme5wUAnBbzPE+7PsNZM02TL/uB1s/m8yPf97I7ODcd7foMZ837N+8/3fUZzpLlrg8AAABwWgkmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAiCCQAAIAgmAACAIJgAAACCYAIAAAjTPM/1DABeuHmeJ7Nzmk3T5MfTQO9+fm898n0sFndvHB7YYRw3TAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAgmAAAALbjhgkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAwqoeAMAuzPNisvxYy+W0sek4V2/df2zPce7eODyw51jrZ/N5m47jhgkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAQTAAAANtxwwQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAQTABAAAEwQQAABAEEwAAQBBMAAAAYfXg9+PDesj2Lr+2ume3sZ4cbS7ZdJz91bS251hP1j6jI73x6t4vQ1/I4pNvHn1rhnFuX7ty0Z7jbDazP/AHOzg3HY1+58vMBxQAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAwjTPcz0DgBfu6q37j80+1u1rVy7adJy/j+cDe46zv5rW9hzrZDPv2XQcN0wAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAACAYAIAANiOGyYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACKt6AKfFk6PNpV2f4SzZX03rXZ/hrPn464c/7PoMZ8nta1cu7voMZ81vT0/e3PUZzpLXX9n7dddngP+yt5xOLDSOGyYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAABAMAEAAGzHDRMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAEEwAQAABMEEAAAQBBMAAEAQTAAAAGH17GQ+Vw/Z3mq5OLbbWBf2pz9tOs4HXzz42Z5jfffp5Xdsymm2vzetd30GgP8rN0wAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAWC2nxaYesr1pmma7jfXRVw9+tOk43392+dCeY/1xtHnNpuPsr/bW9hzreDOfsynA83HDBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAAgmAACA7bhhAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgTPM81zOew3s37/1luLHuXD+8YNNxjk/mlT3H2lsuTmw6zjRNvpgAODXcMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAATBBAAAEAQTAABAEEwAAABBMAEAAAgmAACA7bhhAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgCCYAAIAgmAAAAIJgAgAACIIJAAAgrD788sFP9ZDt3bl+eMFuYx2fzCubjrOZ/VEy2mqajoe/FAZ69Pj4bYOO89bF1UN7jrPZzP7AH2y5nDaj3/ky8wEFAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgCCYAAAAgmACAAAIggkAACAIJgAAgMW/+wduY41lh0zBCgAAAABJRU5ErkJggg==" id="confusion-image30cda64ffb" transform="scale(1 -1) translate(0 -304.2)" x="91.44" y="-12.96" width="303.84" height="304.2"/>
+   </g>
+   <g id="confusion-matplotlib.axis_1">
+    <g id="confusion-xtick_1">
+     <g id="confusion-line2d_1">
+      <defs>
+       <path id="confusion-m7a22e83c0c" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="106.575715" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(82.84731 351.404273) rotate(-45)">T-shirt</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_2">
+     <g id="confusion-line2d_2">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="136.979882" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(109.501602 355.153596) rotate(-45)">Trouser</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_3">
+     <g id="confusion-line2d_3">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="167.38405" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(137.36571 357.694209) rotate(-45)">Pullover</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_4">
+     <g id="confusion-line2d_4">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="197.788217" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(176.175609 349.287924) rotate(-45)">Dress</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_5">
+     <g id="confusion-line2d_5">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="228.192385" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(210.124149 345.743552) rotate(-45)">Coat</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_6">
+     <g id="confusion-line2d_6">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="258.596553" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(232.807595 353.464826) rotate(-45)">Sandal</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_7">
+     <g id="confusion-line2d_7">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="289.00072" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(270.688312 345.988277) rotate(-45)">Shirt</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_8">
+     <g id="confusion-line2d_8">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="319.404888" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(288.951235 358.129521) rotate(-45)">Sneaker</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_9">
+     <g id="confusion-line2d_9">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="349.809055" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(334.436664 343.047707) rotate(-45)">Bag</text>
+     </g>
+    </g>
+    <g id="confusion-xtick_10">
+     <g id="confusion-line2d_10">
+      <g>
+       <use xlink:href="#confusion-m7a22e83c0c" x="380.213223" y="317.001675" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(362.237795 345.650744) rotate(-45)">Boot</text>
+     </g>
+    </g>
+    <g id="confusion-text_11">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="243.394469" y="372.94636" transform="rotate(-0 243.394469 372.94636)">Model said</text>
+    </g>
+   </g>
+   <g id="confusion-matplotlib.axis_2">
+    <g id="confusion-ytick_1">
+     <g id="confusion-line2d_11">
+      <defs>
+       <path id="confusion-m40c3869b54" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="28.162084" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="31.961303" transform="rotate(-0 84.373631 31.961303)">T-shirt</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_2">
+     <g id="confusion-line2d_12">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="58.566251" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="62.365079" transform="rotate(-0 84.373631 62.365079)">Trouser</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_3">
+     <g id="confusion-line2d_13">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="88.970419" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="92.769638" transform="rotate(-0 84.373631 92.769638)">Pullover</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_4">
+     <g id="confusion-line2d_14">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="119.374586" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_15">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="123.173415" transform="rotate(-0 84.373631 123.173415)">Dress</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_5">
+     <g id="confusion-line2d_15">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="149.778754" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_16">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="153.577582" transform="rotate(-0 84.373631 153.577582)">Coat</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_6">
+     <g id="confusion-line2d_16">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="180.182922" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_17">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="183.98214" transform="rotate(-0 84.373631 183.98214)">Sandal</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_7">
+     <g id="confusion-line2d_17">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="210.587089" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_18">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="214.386308" transform="rotate(-0 84.373631 214.386308)">Shirt</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_8">
+     <g id="confusion-line2d_18">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="240.991257" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_19">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="244.790475" transform="rotate(-0 84.373631 244.790475)">Sneaker</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_9">
+     <g id="confusion-line2d_19">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="271.395424" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_20">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="275.194252" transform="rotate(-0 84.373631 275.194252)">Bag</text>
+     </g>
+    </g>
+    <g id="confusion-ytick_10">
+     <g id="confusion-line2d_20">
+      <g>
+       <use xlink:href="#confusion-m40c3869b54" x="91.373631" y="301.799592" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="confusion-text_21">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="84.373631" y="305.59842" transform="rotate(-0 84.373631 305.59842)">Boot</text>
+     </g>
+    </g>
+    <g id="confusion-text_22">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="36.825194" y="164.980838" transform="rotate(-90 36.825194 164.980838)">Truth</text>
+    </g>
+   </g>
+   <g id="confusion-patch_3">
+    <path d="M 91.373631 317.001675 
+L 91.373631 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="confusion-patch_4">
+    <path d="M 91.373631 317.001675 
+L 395.415306 317.001675 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="confusion-text_23">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="106.575715" y="30.499974" transform="rotate(-0 106.575715 30.499974)">84</text>
+   </g>
+   <g id="confusion-text_24">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="167.38405" y="30.499974" transform="rotate(-0 167.38405 30.499974)">2</text>
+   </g>
+   <g id="confusion-text_25">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="197.788217" y="30.499974" transform="rotate(-0 197.788217 30.499974)">3</text>
+   </g>
+   <g id="confusion-text_26">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="289.00072" y="30.499974" transform="rotate(-0 289.00072 30.499974)">10</text>
+   </g>
+   <g id="confusion-text_27">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="136.979882" y="60.904142" transform="rotate(-0 136.979882 60.904142)">97</text>
+   </g>
+   <g id="confusion-text_28">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="197.788217" y="60.904142" transform="rotate(-0 197.788217 60.904142)">2</text>
+   </g>
+   <g id="confusion-text_29">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="106.575715" y="91.308309" transform="rotate(-0 106.575715 91.308309)">2</text>
+   </g>
+   <g id="confusion-text_30">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="167.38405" y="91.308309" transform="rotate(-0 167.38405 91.308309)">84</text>
+   </g>
+   <g id="confusion-text_31">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="228.192385" y="91.308309" transform="rotate(-0 228.192385 91.308309)">7</text>
+   </g>
+   <g id="confusion-text_32">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="289.00072" y="91.308309" transform="rotate(-0 289.00072 91.308309)">7</text>
+   </g>
+   <g id="confusion-text_33">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="106.575715" y="121.712477" transform="rotate(-0 106.575715 121.712477)">2</text>
+   </g>
+   <g id="confusion-text_34">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="167.38405" y="121.712477" transform="rotate(-0 167.38405 121.712477)">1</text>
+   </g>
+   <g id="confusion-text_35">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="197.788217" y="121.712477" transform="rotate(-0 197.788217 121.712477)">88</text>
+   </g>
+   <g id="confusion-text_36">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="228.192385" y="121.712477" transform="rotate(-0 228.192385 121.712477)">3</text>
+   </g>
+   <g id="confusion-text_37">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="289.00072" y="121.712477" transform="rotate(-0 289.00072 121.712477)">5</text>
+   </g>
+   <g id="confusion-text_38">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="167.38405" y="152.116645" transform="rotate(-0 167.38405 152.116645)">6</text>
+   </g>
+   <g id="confusion-text_39">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="197.788217" y="152.116645" transform="rotate(-0 197.788217 152.116645)">3</text>
+   </g>
+   <g id="confusion-text_40">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="228.192385" y="152.116645" transform="rotate(-0 228.192385 152.116645)">83</text>
+   </g>
+   <g id="confusion-text_41">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="289.00072" y="152.116645" transform="rotate(-0 289.00072 152.116645)">8</text>
+   </g>
+   <g id="confusion-text_42">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="258.596553" y="182.520812" transform="rotate(-0 258.596553 182.520812)">96</text>
+   </g>
+   <g id="confusion-text_43">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="319.404888" y="182.520812" transform="rotate(-0 319.404888 182.520812)">3</text>
+   </g>
+   <g id="confusion-text_44">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="380.213223" y="182.520812" transform="rotate(-0 380.213223 182.520812)">1</text>
+   </g>
+   <g id="confusion-text_45">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="106.575715" y="212.92498" transform="rotate(-0 106.575715 212.92498)">12</text>
+   </g>
+   <g id="confusion-text_46">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="167.38405" y="212.92498" transform="rotate(-0 167.38405 212.92498)">6</text>
+   </g>
+   <g id="confusion-text_47">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="197.788217" y="212.92498" transform="rotate(-0 197.788217 212.92498)">3</text>
+   </g>
+   <g id="confusion-text_48">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="228.192385" y="212.92498" transform="rotate(-0 228.192385 212.92498)">8</text>
+   </g>
+   <g id="confusion-text_49">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="289.00072" y="212.92498" transform="rotate(-0 289.00072 212.92498)">69</text>
+   </g>
+   <g id="confusion-text_50">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="319.404888" y="243.329147" transform="rotate(-0 319.404888 243.329147)">96</text>
+   </g>
+   <g id="confusion-text_51">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="380.213223" y="243.329147" transform="rotate(-0 380.213223 243.329147)">3</text>
+   </g>
+   <g id="confusion-text_52">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="349.809055" y="273.733315" transform="rotate(-0 349.809055 273.733315)">98</text>
+   </g>
+   <g id="confusion-text_53">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="319.404888" y="304.137482" transform="rotate(-0 319.404888 304.137482)">3</text>
+   </g>
+   <g id="confusion-text_54">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="380.213223" y="304.137482" transform="rotate(-0 380.213223 304.137482)">96</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="confusion-p191c8108a7">
+   <rect x="91.373631" y="12.96" width="304.041675" height="304.041675"/>
+  </clipPath>
+ </defs>
+</svg>

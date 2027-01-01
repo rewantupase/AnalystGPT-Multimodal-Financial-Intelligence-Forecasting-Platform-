@@ -1,0 +1,296 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="evalci-figure_1">
+  <g id="evalci-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="evalci-axes_1">
+   <g id="evalci-patch_2">
+    <path d="M 58.860313 218.44 
+L 425.616075 218.44 
+L 425.616075 17.518594 
+L 58.860313 17.518594 
+L 58.860313 218.44 
+z
+" style="fill: none"/>
+   </g>
+   <g id="evalci-matplotlib.axis_1">
+    <g id="evalci-xtick_1">
+     <g id="evalci-line2d_1">
+      <path d="M 75.531029 218.44 
+L 75.531029 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_2">
+      <defs>
+       <path id="evalci-m5469a55f70" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#evalci-m5469a55f70" x="75.531029" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="75.531029" y="234.557188" transform="rotate(-0 75.531029 234.557188)">20</text>
+     </g>
+    </g>
+    <g id="evalci-xtick_2">
+     <g id="evalci-line2d_3">
+      <path d="M 142.213895 218.44 
+L 142.213895 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_4">
+      <g>
+       <use xlink:href="#evalci-m5469a55f70" x="142.213895" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="142.213895" y="234.557188" transform="rotate(-0 142.213895 234.557188)">50</text>
+     </g>
+    </g>
+    <g id="evalci-xtick_3">
+     <g id="evalci-line2d_5">
+      <path d="M 208.896761 218.44 
+L 208.896761 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_6">
+      <g>
+       <use xlink:href="#evalci-m5469a55f70" x="208.896761" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="208.896761" y="234.557188" transform="rotate(-0 208.896761 234.557188)">100</text>
+     </g>
+    </g>
+    <g id="evalci-xtick_4">
+     <g id="evalci-line2d_7">
+      <path d="M 275.579627 218.44 
+L 275.579627 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_8">
+      <g>
+       <use xlink:href="#evalci-m5469a55f70" x="275.579627" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="275.579627" y="234.557188" transform="rotate(-0 275.579627 234.557188)">200</text>
+     </g>
+    </g>
+    <g id="evalci-xtick_5">
+     <g id="evalci-line2d_9">
+      <path d="M 342.262493 218.44 
+L 342.262493 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_10">
+      <g>
+       <use xlink:href="#evalci-m5469a55f70" x="342.262493" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="342.262493" y="234.557188" transform="rotate(-0 342.262493 234.557188)">500</text>
+     </g>
+    </g>
+    <g id="evalci-xtick_6">
+     <g id="evalci-line2d_11">
+      <path d="M 408.945359 218.44 
+L 408.945359 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_12">
+      <g>
+       <use xlink:href="#evalci-m5469a55f70" x="408.945359" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="408.945359" y="234.557188" transform="rotate(-0 408.945359 234.557188)">1000</text>
+     </g>
+    </g>
+    <g id="evalci-text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="242.238194" y="250.557188" transform="rotate(-0 242.238194 250.557188)">Test cases</text>
+    </g>
+   </g>
+   <g id="evalci-matplotlib.axis_2">
+    <g id="evalci-ytick_1">
+     <g id="evalci-line2d_13">
+      <path d="M 58.860313 218.44 
+L 425.616075 218.44 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_14">
+      <defs>
+       <path id="evalci-ma01b20e133" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#evalci-ma01b20e133" x="58.860313" y="218.44" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="222.998594" transform="rotate(-0 51.860313 222.998594)">50</text>
+     </g>
+    </g>
+    <g id="evalci-ytick_2">
+     <g id="evalci-line2d_15">
+      <path d="M 58.860313 178.255719 
+L 425.616075 178.255719 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_16">
+      <g>
+       <use xlink:href="#evalci-ma01b20e133" x="58.860313" y="178.255719" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="182.814312" transform="rotate(-0 51.860313 182.814312)">60</text>
+     </g>
+    </g>
+    <g id="evalci-ytick_3">
+     <g id="evalci-line2d_17">
+      <path d="M 58.860313 138.071438 
+L 425.616075 138.071438 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_18">
+      <g>
+       <use xlink:href="#evalci-ma01b20e133" x="58.860313" y="138.071438" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="142.630031" transform="rotate(-0 51.860313 142.630031)">70</text>
+     </g>
+    </g>
+    <g id="evalci-ytick_4">
+     <g id="evalci-line2d_19">
+      <path d="M 58.860313 97.887156 
+L 425.616075 97.887156 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_20">
+      <g>
+       <use xlink:href="#evalci-ma01b20e133" x="58.860313" y="97.887156" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="102.44575" transform="rotate(-0 51.860313 102.44575)">80</text>
+     </g>
+    </g>
+    <g id="evalci-ytick_5">
+     <g id="evalci-line2d_21">
+      <path d="M 58.860313 57.702875 
+L 425.616075 57.702875 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_22">
+      <g>
+       <use xlink:href="#evalci-ma01b20e133" x="58.860313" y="57.702875" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="62.261469" transform="rotate(-0 51.860313 62.261469)">90</text>
+     </g>
+    </g>
+    <g id="evalci-ytick_6">
+     <g id="evalci-line2d_23">
+      <path d="M 58.860313 17.518594 
+L 425.616075 17.518594 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="evalci-line2d_24">
+      <g>
+       <use xlink:href="#evalci-ma01b20e133" x="58.860313" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="evalci-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="22.077187" transform="rotate(-0 51.860313 22.077187)">100</text>
+     </g>
+    </g>
+    <g id="evalci-text_14">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="117.979297" transform="rotate(-90 22.0725 117.979297)">Possible true pass rate (%)</text>
+    </g>
+   </g>
+   <g id="evalci-line2d_25">
+    <path d="M 75.531029 184.693933 
+L 75.531029 49.92977 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #257de0; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="evalci-line2d_26">
+    <path d="M 142.213895 150.276899 
+L 142.213895 62.700313 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #257de0; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="evalci-line2d_27">
+    <path d="M 208.896761 133.58324 
+L 208.896761 71.110731 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #257de0; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="evalci-line2d_28">
+    <path d="M 275.579627 122.341862 
+L 275.579627 77.97633 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #257de0; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="evalci-line2d_29">
+    <path d="M 342.262493 112.871806 
+L 342.262493 84.740845 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #257de0; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="evalci-line2d_30">
+    <path d="M 408.945359 108.302705 
+L 408.945359 88.394294 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke: #257de0; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="evalci-line2d_31">
+    <path d="M 58.860313 97.887156 
+L 425.616075 97.887156 
+" clip-path="url(#evalci-pd53f85ff88)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="evalci-patch_3">
+    <path d="M 58.860313 218.44 
+L 58.860313 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="evalci-patch_4">
+    <path d="M 58.860313 218.44 
+L 425.616075 218.44 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="evalci-text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="84.86663" y="49.92977" transform="rotate(-0 84.86663 49.92977)">±17</text>
+   </g>
+   <g id="evalci-text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="151.549496" y="62.700313" transform="rotate(-0 151.549496 62.700313)">±11</text>
+   </g>
+   <g id="evalci-text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="218.232362" y="71.110731" transform="rotate(-0 218.232362 71.110731)">±8</text>
+   </g>
+   <g id="evalci-text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="284.915228" y="77.97633" transform="rotate(-0 284.915228 77.97633)">±6</text>
+   </g>
+   <g id="evalci-text_19">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="351.598094" y="84.740845" transform="rotate(-0 351.598094 84.740845)">±4</text>
+   </g>
+   <g id="evalci-text_20">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="418.28096" y="88.394294" transform="rotate(-0 418.28096 88.394294)">±2</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="evalci-pd53f85ff88">
+   <rect x="58.860313" y="17.518594" width="366.755763" height="200.921406"/>
+  </clipPath>
+ </defs>
+</svg>

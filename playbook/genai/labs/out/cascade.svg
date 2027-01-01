@@ -1,0 +1,397 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="cascade-figure_1">
+  <g id="cascade-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="cascade-axes_1">
+   <g id="cascade-patch_2">
+    <path d="M 62.674063 218.439063 
+L 425.658419 218.439063 
+L 425.658419 12.96 
+L 62.674063 12.96 
+L 62.674063 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="cascade-matplotlib.axis_1">
+    <g id="cascade-xtick_1">
+     <g id="cascade-line2d_1">
+      <path d="M 101.172843 218.439063 
+L 101.172843 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_2">
+      <defs>
+       <path id="cascade-m2f62d007b8" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="101.172843" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="101.172843" y="234.55625" transform="rotate(-0 101.172843 234.55625)">2</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_2">
+     <g id="cascade-line2d_3">
+      <path d="M 145.171827 218.439063 
+L 145.171827 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_4">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="145.171827" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="145.171827" y="234.55625" transform="rotate(-0 145.171827 234.55625)">4</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_3">
+     <g id="cascade-line2d_5">
+      <path d="M 189.170811 218.439063 
+L 189.170811 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_6">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="189.170811" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="189.170811" y="234.55625" transform="rotate(-0 189.170811 234.55625)">6</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_4">
+     <g id="cascade-line2d_7">
+      <path d="M 233.169795 218.439063 
+L 233.169795 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_8">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="233.169795" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="233.169795" y="234.55625" transform="rotate(-0 233.169795 234.55625)">8</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_5">
+     <g id="cascade-line2d_9">
+      <path d="M 277.168778 218.439063 
+L 277.168778 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_10">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="277.168778" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="277.168778" y="234.55625" transform="rotate(-0 277.168778 234.55625)">10</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_6">
+     <g id="cascade-line2d_11">
+      <path d="M 321.167762 218.439063 
+L 321.167762 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_12">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="321.167762" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="321.167762" y="234.55625" transform="rotate(-0 321.167762 234.55625)">12</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_7">
+     <g id="cascade-line2d_13">
+      <path d="M 365.166746 218.439063 
+L 365.166746 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_14">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="365.166746" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="365.166746" y="234.55625" transform="rotate(-0 365.166746 234.55625)">14</text>
+     </g>
+    </g>
+    <g id="cascade-xtick_8">
+     <g id="cascade-line2d_15">
+      <path d="M 409.16573 218.439063 
+L 409.16573 12.96 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_16">
+      <g>
+       <use xlink:href="#cascade-m2f62d007b8" x="409.16573" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="409.16573" y="234.55625" transform="rotate(-0 409.16573 234.55625)">16</text>
+     </g>
+    </g>
+    <g id="cascade-text_9">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="244.166241" y="250.557187" transform="rotate(-0 244.166241 250.557187)">Average cost per question (small model = 1)</text>
+    </g>
+   </g>
+   <g id="cascade-matplotlib.axis_2">
+    <g id="cascade-ytick_1">
+     <g id="cascade-line2d_17">
+      <path d="M 62.674063 214.687873 
+L 425.658419 214.687873 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_18">
+      <defs>
+       <path id="cascade-m7a9a135949" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="214.687873" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="219.246467" transform="rotate(-0 55.674063 219.246467)">72.5</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_2">
+     <g id="cascade-line2d_19">
+      <path d="M 62.674063 187.081281 
+L 425.658419 187.081281 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_20">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="187.081281" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="191.639875" transform="rotate(-0 55.674063 191.639875)">75.0</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_3">
+     <g id="cascade-line2d_21">
+      <path d="M 62.674063 159.474689 
+L 425.658419 159.474689 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_22">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="159.474689" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="164.033282" transform="rotate(-0 55.674063 164.033282)">77.5</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_4">
+     <g id="cascade-line2d_23">
+      <path d="M 62.674063 131.868096 
+L 425.658419 131.868096 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_24">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="131.868096" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="136.42669" transform="rotate(-0 55.674063 136.42669)">80.0</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_5">
+     <g id="cascade-line2d_25">
+      <path d="M 62.674063 104.261504 
+L 425.658419 104.261504 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_26">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="104.261504" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="108.820098" transform="rotate(-0 55.674063 108.820098)">82.5</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_6">
+     <g id="cascade-line2d_27">
+      <path d="M 62.674063 76.654912 
+L 425.658419 76.654912 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_28">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="76.654912" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="81.213506" transform="rotate(-0 55.674063 81.213506)">85.0</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_7">
+     <g id="cascade-line2d_29">
+      <path d="M 62.674063 49.04832 
+L 425.658419 49.04832 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_30">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="49.04832" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_16">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="53.606914" transform="rotate(-0 55.674063 53.606914)">87.5</text>
+     </g>
+    </g>
+    <g id="cascade-ytick_8">
+     <g id="cascade-line2d_31">
+      <path d="M 62.674063 21.441728 
+L 425.658419 21.441728 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="cascade-line2d_32">
+      <g>
+       <use xlink:href="#cascade-m7a9a135949" x="62.674063" y="21.441728" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="cascade-text_17">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="26.000321" transform="rotate(-0 55.674063 26.000321)">90.0</text>
+     </g>
+    </g>
+    <g id="cascade-text_18">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="115.699531" transform="rotate(-90 22.0725 115.699531)">Right answers (%)</text>
+    </g>
+   </g>
+   <g id="cascade-line2d_33">
+    <path d="M 79.173351 209.099105 
+L 95.67297 186.971081 
+L 112.172589 167.187752 
+L 128.672208 149.2416 
+L 145.171827 132.952712 
+L 161.671446 118.177385 
+L 178.171065 104.83807 
+L 194.670684 92.798592 
+L 211.170303 81.855294 
+L 227.669922 72.156502 
+L 244.169541 63.524829 
+L 260.669159 55.84246 
+L 277.168778 49.193006 
+L 293.668397 43.527832 
+L 310.168016 38.598029 
+L 326.667635 34.473443 
+L 343.167254 30.918964 
+L 359.666873 27.962189 
+L 376.166492 25.575825 
+L 383.056733 24.724937 
+L 383.056733 24.724937 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="cascade-line2d_34">
+    <path d="M 79.173351 209.099105 
+L 95.67297 196.919984 
+L 112.172589 187.701409 
+L 128.672208 178.083625 
+L 145.171827 168.894109 
+L 161.671446 159.650175 
+L 178.171065 150.472746 
+L 194.670684 141.301201 
+L 211.170303 132.060045 
+L 227.669922 122.984396 
+L 244.169541 113.462942 
+L 260.669159 104.035283 
+L 277.168778 94.716212 
+L 293.668397 85.218447 
+L 310.168016 75.999454 
+L 326.667635 66.80841 
+L 343.167254 57.461738 
+L 359.666873 48.016746 
+L 376.166492 38.336314 
+L 392.666111 28.973917 
+L 409.15913 22.30011 
+" clip-path="url(#cascade-pf981b95de2)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="cascade-line2d_35">
+    <defs>
+     <path id="cascade-mec0c7363a6" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #808080"/>
+    </defs>
+    <g clip-path="url(#cascade-pf981b95de2)">
+     <use xlink:href="#cascade-mec0c7363a6" x="387.166238" y="22.299957" style="fill: #808080; stroke: #808080"/>
+    </g>
+   </g>
+   <g id="cascade-patch_3">
+    <path d="M 62.674063 218.439063 
+L 62.674063 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="cascade-patch_4">
+    <path d="M 62.674063 218.439063 
+L 425.658419 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="cascade-patch_5">
+    <path d="M 387.166238 51.182726 
+Q 387.166238 37.740886 387.166238 24.299045 
+" style="fill: none; stroke: #808080; stroke-linecap: round"/>
+   </g>
+   <g id="cascade-text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="387.166238" y="64.299957" transform="rotate(-0 387.166238 64.299957)">big model only</text>
+   </g>
+   <g id="cascade-legend_1">
+    <g id="cascade-line2d_36">
+     <path d="M 230.446544 182.555313 
+L 242.446544 182.555313 
+L 254.446544 182.555313 
+" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="cascade-text_20">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="264.046544" y="186.755313" transform="rotate(-0 264.046544 186.755313)">knows when it is unsure</text>
+    </g>
+    <g id="cascade-line2d_37">
+     <path d="M 230.446544 200.55625 
+L 242.446544 200.55625 
+L 254.446544 200.55625 
+" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="cascade-text_21">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="264.046544" y="204.75625" transform="rotate(-0 264.046544 204.75625)">poor sense of confidence</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="cascade-pf981b95de2">
+   <rect x="62.674063" y="12.96" width="362.984356" height="205.479062"/>
+  </clipPath>
+ </defs>
+</svg>

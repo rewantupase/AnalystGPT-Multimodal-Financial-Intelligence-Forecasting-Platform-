@@ -1,0 +1,314 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="depthnet-figure_1">
+  <g id="depthnet-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="depthnet-axes_1">
+   <g id="depthnet-patch_2">
+    <path d="M 51.227188 218.439063 
+L 433.44 218.439063 
+L 433.44 12.96 
+L 51.227188 12.96 
+L 51.227188 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="depthnet-matplotlib.axis_1">
+    <g id="depthnet-xtick_1">
+     <g id="depthnet-line2d_1">
+      <path d="M 68.600497 218.439063 
+L 68.600497 12.96 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_2">
+      <defs>
+       <path id="depthnet-mf74048f687" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#depthnet-mf74048f687" x="68.600497" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="68.600497" y="234.55625" transform="rotate(-0 68.600497 234.55625)">2</text>
+     </g>
+    </g>
+    <g id="depthnet-xtick_2">
+     <g id="depthnet-line2d_3">
+      <path d="M 184.422562 218.439063 
+L 184.422562 12.96 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_4">
+      <g>
+       <use xlink:href="#depthnet-mf74048f687" x="184.422562" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="184.422562" y="234.55625" transform="rotate(-0 184.422562 234.55625)">8</text>
+     </g>
+    </g>
+    <g id="depthnet-xtick_3">
+     <g id="depthnet-line2d_5">
+      <path d="M 300.244626 218.439063 
+L 300.244626 12.96 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_6">
+      <g>
+       <use xlink:href="#depthnet-mf74048f687" x="300.244626" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="300.244626" y="234.55625" transform="rotate(-0 300.244626 234.55625)">20</text>
+     </g>
+    </g>
+    <g id="depthnet-xtick_4">
+     <g id="depthnet-line2d_7">
+      <path d="M 416.06669 218.439063 
+L 416.06669 12.96 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_8">
+      <g>
+       <use xlink:href="#depthnet-mf74048f687" x="416.06669" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.06669" y="234.55625" transform="rotate(-0 416.06669 234.55625)">40</text>
+     </g>
+    </g>
+    <g id="depthnet-text_5">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="242.333594" y="250.557188" transform="rotate(-0 242.333594 250.557188)">Hidden layers</text>
+    </g>
+   </g>
+   <g id="depthnet-matplotlib.axis_2">
+    <g id="depthnet-ytick_1">
+     <g id="depthnet-line2d_9">
+      <path d="M 51.227188 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_10">
+      <defs>
+       <path id="depthnet-m2dee725b0b" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#depthnet-m2dee725b0b" x="51.227188" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="222.997656" transform="rotate(-0 44.227188 222.997656)">0</text>
+     </g>
+    </g>
+    <g id="depthnet-ytick_2">
+     <g id="depthnet-line2d_11">
+      <path d="M 51.227188 175.180313 
+L 433.44 175.180313 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_12">
+      <g>
+       <use xlink:href="#depthnet-m2dee725b0b" x="51.227188" y="175.180313" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="179.738906" transform="rotate(-0 44.227188 179.738906)">20</text>
+     </g>
+    </g>
+    <g id="depthnet-ytick_3">
+     <g id="depthnet-line2d_13">
+      <path d="M 51.227188 131.921563 
+L 433.44 131.921563 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_14">
+      <g>
+       <use xlink:href="#depthnet-m2dee725b0b" x="51.227188" y="131.921563" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="136.480156" transform="rotate(-0 44.227188 136.480156)">40</text>
+     </g>
+    </g>
+    <g id="depthnet-ytick_4">
+     <g id="depthnet-line2d_15">
+      <path d="M 51.227188 88.662813 
+L 433.44 88.662813 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_16">
+      <g>
+       <use xlink:href="#depthnet-m2dee725b0b" x="51.227188" y="88.662813" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="93.221406" transform="rotate(-0 44.227188 93.221406)">60</text>
+     </g>
+    </g>
+    <g id="depthnet-ytick_5">
+     <g id="depthnet-line2d_17">
+      <path d="M 51.227188 45.404063 
+L 433.44 45.404063 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="depthnet-line2d_18">
+      <g>
+       <use xlink:href="#depthnet-m2dee725b0b" x="51.227188" y="45.404063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="depthnet-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="49.962656" transform="rotate(-0 44.227188 49.962656)">80</text>
+     </g>
+    </g>
+    <g id="depthnet-text_11">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="115.699531" transform="rotate(-90 22.074375 115.699531)">Accuracy after 600 steps (%)</text>
+    </g>
+   </g>
+   <g id="depthnet-line2d_19">
+    <path d="M 68.600497 36.384609 
+L 184.422562 48.583577 
+L 300.244626 155.562472 
+L 416.06669 196.809687 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="depthnet-m1a0f3e261b" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#depthnet-pdd4220e5a2)">
+     <use xlink:href="#depthnet-m1a0f3e261b" x="68.600497" y="36.384609" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#depthnet-m1a0f3e261b" x="184.422562" y="48.583577" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#depthnet-m1a0f3e261b" x="300.244626" y="155.562472" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#depthnet-m1a0f3e261b" x="416.06669" y="196.809687" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="depthnet-line2d_20">
+    <path d="M 68.600497 36.665799 
+L 184.422562 36.557647 
+L 300.244626 59.809229 
+L 416.06669 196.809687 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="depthnet-m54b3a486f7" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #00a888"/>
+    </defs>
+    <g clip-path="url(#depthnet-pdd4220e5a2)">
+     <use xlink:href="#depthnet-m54b3a486f7" x="68.600497" y="36.665799" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#depthnet-m54b3a486f7" x="184.422562" y="36.557647" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#depthnet-m54b3a486f7" x="300.244626" y="59.809229" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#depthnet-m54b3a486f7" x="416.06669" y="196.809687" style="fill: #00a888; stroke: #00a888"/>
+    </g>
+   </g>
+   <g id="depthnet-line2d_21">
+    <path d="M 68.600497 35.454547 
+L 184.422562 34.524484 
+L 300.244626 34.524484 
+L 416.06669 39.607392 
+" clip-path="url(#depthnet-pdd4220e5a2)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="depthnet-mea8d117bea" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#depthnet-pdd4220e5a2)">
+     <use xlink:href="#depthnet-mea8d117bea" x="68.600497" y="35.454547" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#depthnet-mea8d117bea" x="184.422562" y="34.524484" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#depthnet-mea8d117bea" x="300.244626" y="34.524484" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#depthnet-mea8d117bea" x="416.06669" y="39.607392" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="depthnet-patch_3">
+    <path d="M 51.227188 218.439063 
+L 51.227188 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="depthnet-patch_4">
+    <path d="M 51.227188 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="depthnet-legend_1">
+    <g id="depthnet-line2d_22">
+     <path d="M 62.027188 164.554375 
+L 74.027188 164.554375 
+L 86.027188 164.554375 
+" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#depthnet-m1a0f3e261b" x="74.027188" y="164.554375" style="fill: #f47230; stroke: #f47230"/>
+     </g>
+    </g>
+    <g id="depthnet-text_12">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="95.627188" y="168.754375" transform="rotate(-0 95.627188 168.754375)">plain</text>
+    </g>
+    <g id="depthnet-line2d_23">
+     <path d="M 62.027188 182.555313 
+L 74.027188 182.555313 
+L 86.027188 182.555313 
+" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#depthnet-m54b3a486f7" x="74.027188" y="182.555313" style="fill: #00a888; stroke: #00a888"/>
+     </g>
+    </g>
+    <g id="depthnet-text_13">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="95.627188" y="186.755313" transform="rotate(-0 95.627188 186.755313)">norm</text>
+    </g>
+    <g id="depthnet-line2d_24">
+     <path d="M 62.027188 200.55625 
+L 74.027188 200.55625 
+L 86.027188 200.55625 
+" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#depthnet-mea8d117bea" x="74.027188" y="200.55625" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="depthnet-text_14">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="95.627188" y="204.75625" transform="rotate(-0 95.627188 204.75625)">skip + norm</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="depthnet-pdd4220e5a2">
+   <rect x="51.227188" y="12.96" width="382.212812" height="205.479063"/>
+  </clipPath>
+ </defs>
+</svg>

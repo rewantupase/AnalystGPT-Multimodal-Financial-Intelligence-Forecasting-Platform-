@@ -1,0 +1,351 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="voting-figure_1">
+  <g id="voting-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="voting-axes_1">
+   <g id="voting-patch_2">
+    <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+L 433.44 17.518594 
+L 58.860313 17.518594 
+L 58.860313 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="voting-matplotlib.axis_1">
+    <g id="voting-xtick_1">
+     <g id="voting-line2d_1">
+      <path d="M 75.886662 218.439063 
+L 75.886662 17.518594 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_2">
+      <defs>
+       <path id="voting-me5a5a611d5" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#voting-me5a5a611d5" x="75.886662" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="75.886662" y="234.55625" transform="rotate(-0 75.886662 234.55625)">1</text>
+     </g>
+    </g>
+    <g id="voting-xtick_2">
+     <g id="voting-line2d_3">
+      <path d="M 124.533375 218.439063 
+L 124.533375 17.518594 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_4">
+      <g>
+       <use xlink:href="#voting-me5a5a611d5" x="124.533375" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="124.533375" y="234.55625" transform="rotate(-0 124.533375 234.55625)">3</text>
+     </g>
+    </g>
+    <g id="voting-xtick_3">
+     <g id="voting-line2d_5">
+      <path d="M 173.180087 218.439063 
+L 173.180087 17.518594 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_6">
+      <g>
+       <use xlink:href="#voting-me5a5a611d5" x="173.180087" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="173.180087" y="234.55625" transform="rotate(-0 173.180087 234.55625)">5</text>
+     </g>
+    </g>
+    <g id="voting-xtick_4">
+     <g id="voting-line2d_7">
+      <path d="M 270.473513 218.439063 
+L 270.473513 17.518594 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_8">
+      <g>
+       <use xlink:href="#voting-me5a5a611d5" x="270.473513" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="270.473513" y="234.55625" transform="rotate(-0 270.473513 234.55625)">9</text>
+     </g>
+    </g>
+    <g id="voting-xtick_5">
+     <g id="voting-line2d_9">
+      <path d="M 416.413651 218.439063 
+L 416.413651 17.518594 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_10">
+      <g>
+       <use xlink:href="#voting-me5a5a611d5" x="416.413651" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.413651" y="234.55625" transform="rotate(-0 416.413651 234.55625)">15</text>
+     </g>
+    </g>
+    <g id="voting-text_6">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.150156" y="250.557187" transform="rotate(-0 246.150156 250.557187)">Models voting</text>
+    </g>
+   </g>
+   <g id="voting-matplotlib.axis_2">
+    <g id="voting-ytick_1">
+     <g id="voting-line2d_11">
+      <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_12">
+      <defs>
+       <path id="voting-m41d537c633" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="222.997656" transform="rotate(-0 51.860313 222.997656)">65</text>
+     </g>
+    </g>
+    <g id="voting-ytick_2">
+     <g id="voting-line2d_13">
+      <path d="M 58.860313 189.736138 
+L 433.44 189.736138 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_14">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="189.736138" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="194.294732" transform="rotate(-0 51.860313 194.294732)">70</text>
+     </g>
+    </g>
+    <g id="voting-ytick_3">
+     <g id="voting-line2d_15">
+      <path d="M 58.860313 161.033214 
+L 433.44 161.033214 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_16">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="161.033214" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="165.591808" transform="rotate(-0 51.860313 165.591808)">75</text>
+     </g>
+    </g>
+    <g id="voting-ytick_4">
+     <g id="voting-line2d_17">
+      <path d="M 58.860313 132.33029 
+L 433.44 132.33029 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_18">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="132.33029" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="136.888884" transform="rotate(-0 51.860313 136.888884)">80</text>
+     </g>
+    </g>
+    <g id="voting-ytick_5">
+     <g id="voting-line2d_19">
+      <path d="M 58.860313 103.627366 
+L 433.44 103.627366 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_20">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="103.627366" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="108.18596" transform="rotate(-0 51.860313 108.18596)">85</text>
+     </g>
+    </g>
+    <g id="voting-ytick_6">
+     <g id="voting-line2d_21">
+      <path d="M 58.860313 74.924442 
+L 433.44 74.924442 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_22">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="74.924442" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="79.483036" transform="rotate(-0 51.860313 79.483036)">90</text>
+     </g>
+    </g>
+    <g id="voting-ytick_7">
+     <g id="voting-line2d_23">
+      <path d="M 58.860313 46.221518 
+L 433.44 46.221518 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_24">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="46.221518" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="50.780112" transform="rotate(-0 51.860313 50.780112)">95</text>
+     </g>
+    </g>
+    <g id="voting-ytick_8">
+     <g id="voting-line2d_25">
+      <path d="M 58.860313 17.518594 
+L 433.44 17.518594 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="voting-line2d_26">
+      <g>
+       <use xlink:href="#voting-m41d537c633" x="58.860313" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="voting-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.860313" y="22.077187" transform="rotate(-0 51.860313 22.077187)">100</text>
+     </g>
+    </g>
+    <g id="voting-text_15">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="117.978828" transform="rotate(-90 22.0725 117.978828)">Majority is right (%)</text>
+    </g>
+   </g>
+   <g id="voting-line2d_27">
+    <path d="M 75.886662 188.823385 
+L 124.533375 141.991694 
+L 173.180087 111.302528 
+L 270.473513 73.816509 
+L 416.413651 46.347811 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="voting-m0dbfd8fe22" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#voting-pa158e1898a)">
+     <use xlink:href="#voting-m0dbfd8fe22" x="75.886662" y="188.823385" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#voting-m0dbfd8fe22" x="124.533375" y="141.991694" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#voting-m0dbfd8fe22" x="173.180087" y="111.302528" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#voting-m0dbfd8fe22" x="270.473513" y="73.816509" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#voting-m0dbfd8fe22" x="416.413651" y="46.347811" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="voting-line2d_28">
+    <path d="M 75.886662 190.855552 
+L 124.533375 165.50513 
+L 173.180087 151.251258 
+L 270.473513 131.05588 
+L 416.413651 118.68492 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="voting-mc64da98482" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #00a888"/>
+    </defs>
+    <g clip-path="url(#voting-pa158e1898a)">
+     <use xlink:href="#voting-mc64da98482" x="75.886662" y="190.855552" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#voting-mc64da98482" x="124.533375" y="165.50513" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#voting-mc64da98482" x="173.180087" y="151.251258" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#voting-mc64da98482" x="270.473513" y="131.05588" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#voting-mc64da98482" x="416.413651" y="118.68492" style="fill: #00a888; stroke: #00a888"/>
+    </g>
+   </g>
+   <g id="voting-line2d_29">
+    <path d="M 75.886662 189.805025 
+L 124.533375 185.419219 
+L 173.180087 180.884157 
+L 270.473513 178.065529 
+L 416.413651 175.430601 
+" clip-path="url(#voting-pa158e1898a)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="voting-m7319d5a3fc" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#voting-pa158e1898a)">
+     <use xlink:href="#voting-m7319d5a3fc" x="75.886662" y="189.805025" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#voting-m7319d5a3fc" x="124.533375" y="185.419219" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#voting-m7319d5a3fc" x="173.180087" y="180.884157" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#voting-m7319d5a3fc" x="270.473513" y="178.065529" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#voting-m7319d5a3fc" x="416.413651" y="175.430601" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="voting-patch_3">
+    <path d="M 58.860313 218.439063 
+L 58.860313 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="voting-patch_4">
+    <path d="M 58.860313 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="voting-text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="416.413651" y="39.459109" transform="rotate(-0 416.413651 39.459109)">independent mistakes</text>
+   </g>
+   <g id="voting-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="416.413651" y="111.796218" transform="rotate(-0 416.413651 111.796218)">half shared</text>
+   </g>
+   <g id="voting-text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="416.413651" y="168.541899" transform="rotate(-0 416.413651 168.541899)">90% shared</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="voting-pa158e1898a">
+   <rect x="58.860313" y="17.518594" width="374.579687" height="200.920469"/>
+  </clipPath>
+ </defs>
+</svg>

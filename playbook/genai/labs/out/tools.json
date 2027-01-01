@@ -1,0 +1,30 @@
+{
+ "schema": {
+  "name": "search_orders",
+  "description": "Find a customer's orders, newest first. Use before answering any question about a delivery.",
+  "input_schema": {
+   "type": "object",
+   "properties": {
+    "customer": {
+     "type": "string"
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "open",
+      "shipped",
+      "returned"
+     ]
+    },
+    "limit": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "customer"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "bad": "'customer' is missing; 'status' must be one of ['open', 'shipped', 'returned']; 'limit' must be integer, got \"5\". Fix and call again."
+}

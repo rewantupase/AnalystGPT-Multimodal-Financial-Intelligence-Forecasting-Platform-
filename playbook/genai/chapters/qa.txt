@@ -1,0 +1,62 @@
+@ Choosing
+What is an agent?|A model that uses tools in a loop until a goal is met.
+Workflow or agent?|In a workflow, code decides the next step. In an agent, the model does. Use an agent only if the path cannot be known beforehand.
+Why do long tasks fail?|Errors multiply. At 95% per step, 20 steps succeed 36% of the time.
+What helps most with long tasks?|A checker that catches bad steps. Catching 95% of them takes 36% to about 95%.
+Name five workflow patterns.|Chain, route, parallel, orchestrate, evaluate and improve.
+@ Context
+What is context engineering?|Choosing the smallest useful set of tokens the model sees at each step.
+Why does agent cost grow so quickly?|Each step re-sends the full history, so the total grows with the square of the steps.
+What breaks a prompt cache?|Any change in the prefix. Keep fixed parts first, and the time and IDs last.
+Safest way to shrink context?|Clear old tool results that can be fetched again.
+What must a compaction keep?|Decisions, open problems, exact names and numbers.
+@ Tools and MCP
+What makes a good tool error?|It says what was wrong and how to fix it, so the model can correct itself.
+How do you expose a 200-endpoint API?|A few task-shaped tools, plus search for the rest. Not 200 tools.
+What is MCP?|A standard way for AI apps to connect to tools and data, over JSON-RPC.
+What changed in MCP in July 2026?|The handshake and sessions were removed. Each request carries its own version and capabilities, so any server copy can answer.
+Who uses tools, resources and prompts in MCP?|The model, the app, and the user.
+MCP or A2A?|MCP connects a model to tools. A2A connects an agent to another agent.
+Protocol error or tool error?|The client handles protocol errors. The model reads tool errors and can try again.
+@ Harness
+How does an agent survive a crash?|Journal every finished step and replay it on restart. Make actions idempotent.
+Why are both a journal and a request ID needed?|The crash can happen after the action but before it is written down.
+Limits every agent needs?|Steps, money, time, repeated calls, number of writes.
+When should a person approve?|For actions that cannot be undone. Show exactly what will happen.
+What is ReAct?|Think, act, observe, repeat.
+When does reflection work?|When there is a real signal, such as a failing test.
+Why does voting stop helping?|Voters share mistakes. Vary the approach or the evidence.
+@ Memory and retrieval
+Four kinds of memory?|Working, episodic, semantic, procedural.
+A user's city changes. What do you do?|End-date the old fact, save the new one with its source.
+What is memory poisoning?|Untrusted text gets saved and returns later as a fact.
+When is one search not enough?|When the next clue is inside the first answer.
+What is GraphRAG for?|Questions about a whole collection, such as its main themes.
+Why do coding agents often use grep?|Exact names matter and files change too fast for an index.
+Best reason for several agents?|Separate context windows for independent reading.
+@ Evals
+What do you grade, path or outcome?|The final state of the world.
+pass@k or pass^k?|pass@k: at least one success. pass^k: all succeed. Customers need the second.
+20 of 20 passed. How good is it?|The 95% range is about 84% to 100%.
+How do you compare two versions?|On the same tasks, paired, with an interval.
+Why use kappa?|It removes agreement due to luck. Always saying pass scores 90% agreement and zero kappa.
+Three biases of model judges?|Position, length, and preference for its own writing.
+@ Security
+Three ingredients of a data leak?|Private data, untrusted content, and a way to send data out.
+Can a prompt stop prompt injection?|No. Limit what a fooled model can do.
+Whose permissions should an agent use?|The user's own, checked in the backend on every call.
+Why can an image be dangerous in output?|Its address can carry private data to another server.
+@ Output and media
+How does constrained decoding work?|At each step, tokens that break the grammar are forbidden.
+Does valid JSON mean correct?|No. A random model can produce valid JSON.
+Why put reasoning before the answer field?|The model writes left to right, so reasoning afterwards cannot influence the answer.
+What is classifier-free guidance?|Exaggerating the difference between the prediction with and without the prompt.
+What does ControlNet add?|Control by pose, edges or depth, through a trained copy joined with zero-initialised layers.
+Why latent diffusion?|Denoising a small compressed picture is far cheaper than full pixels.
+Main parts of a voice cascade?|Speech to text, language model, text to speech, all streamed.
+What is hardest in voice?|Knowing when the person has finished.
+@ Operations
+What is the right cost measure?|Cost per successful task, including human time.
+When does a model cascade pay?|When the small model knows when it is unsure.
+Danger of a semantic cache?|Similar questions can need different answers.
+What belongs in one version?|Model, prompt, tools and index together.

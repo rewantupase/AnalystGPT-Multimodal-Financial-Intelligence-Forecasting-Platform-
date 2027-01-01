@@ -1,0 +1,746 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="lrsweep-figure_1">
+  <g id="lrsweep-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="lrsweep-axes_1">
+   <g id="lrsweep-patch_2">
+    <path d="M 55.040938 216.03625 
+L 433.44 216.03625 
+L 433.44 36.67792 
+L 55.040938 36.67792 
+L 55.040938 216.03625 
+z
+" style="fill: none"/>
+   </g>
+   <g id="lrsweep-matplotlib.axis_1">
+    <g id="lrsweep-xtick_1">
+     <g id="lrsweep-line2d_1">
+      <path d="M 72.240895 216.03625 
+L 72.240895 36.67792 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_2">
+      <defs>
+       <path id="lrsweep-ma4708fab96" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#lrsweep-ma4708fab96" x="72.240895" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_1">
+      <!-- $\mathdefault{10^{-5}}$ -->
+      <g style="fill: currentColor" transform="translate(58.140895 234.19625)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">5</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_2">
+     <g id="lrsweep-line2d_3">
+      <path d="M 141.040724 216.03625 
+L 141.040724 36.67792 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_4">
+      <g>
+       <use xlink:href="#lrsweep-ma4708fab96" x="141.040724" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_2">
+      <!-- $\mathdefault{10^{-4}}$ -->
+      <g style="fill: currentColor" transform="translate(126.940724 234.19625)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">4</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_3">
+     <g id="lrsweep-line2d_5">
+      <path d="M 209.840554 216.03625 
+L 209.840554 36.67792 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_6">
+      <g>
+       <use xlink:href="#lrsweep-ma4708fab96" x="209.840554" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_3">
+      <!-- $\mathdefault{10^{-3}}$ -->
+      <g style="fill: currentColor" transform="translate(195.740554 234.31625)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">3</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_4">
+     <g id="lrsweep-line2d_7">
+      <path d="M 278.640384 216.03625 
+L 278.640384 36.67792 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_8">
+      <g>
+       <use xlink:href="#lrsweep-ma4708fab96" x="278.640384" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_4">
+      <!-- $\mathdefault{10^{-2}}$ -->
+      <g style="fill: currentColor" transform="translate(264.540384 234.31625)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">2</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_5">
+     <g id="lrsweep-line2d_9">
+      <path d="M 347.440213 216.03625 
+L 347.440213 36.67792 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_10">
+      <g>
+       <use xlink:href="#lrsweep-ma4708fab96" x="347.440213" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_5">
+      <!-- $\mathdefault{10^{-1}}$ -->
+      <g style="fill: currentColor" transform="translate(333.340213 234.19625)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_6">
+     <g id="lrsweep-line2d_11">
+      <path d="M 416.240043 216.03625 
+L 416.240043 36.67792 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_12">
+      <g>
+       <use xlink:href="#lrsweep-ma4708fab96" x="416.240043" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_6">
+      <!-- $\mathdefault{10^{0}}$ -->
+      <g style="fill: currentColor" transform="translate(405.680043 234.31625)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_7">
+     <g id="lrsweep-line2d_13">
+      <defs>
+       <path id="lrsweep-m422d3a3b5b" d="M 0 0 
+L 0 2 
+" style="stroke: currentColor; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="56.977739" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_8">
+     <g id="lrsweep-line2d_14">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="61.583666" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_9">
+     <g id="lrsweep-line2d_15">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="65.573503" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_10">
+     <g id="lrsweep-line2d_16">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="69.092787" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_11">
+     <g id="lrsweep-line2d_17">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="92.951707" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_12">
+     <g id="lrsweep-line2d_18">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="105.066756" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_13">
+     <g id="lrsweep-line2d_19">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="113.66252" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_14">
+     <g id="lrsweep-line2d_20">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="120.329912" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_15">
+     <g id="lrsweep-line2d_21">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="125.777568" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_16">
+     <g id="lrsweep-line2d_22">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="130.383496" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_17">
+     <g id="lrsweep-line2d_23">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="134.373332" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_18">
+     <g id="lrsweep-line2d_24">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="137.892617" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_19">
+     <g id="lrsweep-line2d_25">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="161.751537" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_20">
+     <g id="lrsweep-line2d_26">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="173.866585" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_21">
+     <g id="lrsweep-line2d_27">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="182.462349" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_22">
+     <g id="lrsweep-line2d_28">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="189.129742" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_23">
+     <g id="lrsweep-line2d_29">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="194.577398" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_24">
+     <g id="lrsweep-line2d_30">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="199.183326" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_25">
+     <g id="lrsweep-line2d_31">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="203.173162" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_26">
+     <g id="lrsweep-line2d_32">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="206.692446" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_27">
+     <g id="lrsweep-line2d_33">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="230.551366" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_28">
+     <g id="lrsweep-line2d_34">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="242.666415" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_29">
+     <g id="lrsweep-line2d_35">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="251.262179" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_30">
+     <g id="lrsweep-line2d_36">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="257.929571" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_31">
+     <g id="lrsweep-line2d_37">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="263.377227" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_32">
+     <g id="lrsweep-line2d_38">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="267.983155" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_33">
+     <g id="lrsweep-line2d_39">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="271.972991" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_34">
+     <g id="lrsweep-line2d_40">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="275.492276" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_35">
+     <g id="lrsweep-line2d_41">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="299.351196" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_36">
+     <g id="lrsweep-line2d_42">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="311.466245" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_37">
+     <g id="lrsweep-line2d_43">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="320.062008" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_38">
+     <g id="lrsweep-line2d_44">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="326.729401" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_39">
+     <g id="lrsweep-line2d_45">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="332.177057" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_40">
+     <g id="lrsweep-line2d_46">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="336.782985" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_41">
+     <g id="lrsweep-line2d_47">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="340.772821" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_42">
+     <g id="lrsweep-line2d_48">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="344.292106" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_43">
+     <g id="lrsweep-line2d_49">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="368.151025" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_44">
+     <g id="lrsweep-line2d_50">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="380.266074" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_45">
+     <g id="lrsweep-line2d_51">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="388.861838" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_46">
+     <g id="lrsweep-line2d_52">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="395.52923" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_47">
+     <g id="lrsweep-line2d_53">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="400.976886" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_48">
+     <g id="lrsweep-line2d_54">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="405.582814" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_49">
+     <g id="lrsweep-line2d_55">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="409.57265" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-xtick_50">
+     <g id="lrsweep-line2d_56">
+      <g>
+       <use xlink:href="#lrsweep-m422d3a3b5b" x="413.091935" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lrsweep-text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="244.240469" y="250.317188" transform="rotate(-0 244.240469 250.317188)">Learning rate</text>
+    </g>
+   </g>
+   <g id="lrsweep-matplotlib.axis_2">
+    <g id="lrsweep-ytick_1">
+     <g id="lrsweep-line2d_57">
+      <path d="M 55.040938 216.03625 
+L 433.44 216.03625 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_58">
+      <defs>
+       <path id="lrsweep-me8a4fb226a" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="220.594844" transform="rotate(-0 48.040938 220.594844)">0.0</text>
+     </g>
+    </g>
+    <g id="lrsweep-ytick_2">
+     <g id="lrsweep-line2d_59">
+      <path d="M 55.040938 187.107487 
+L 433.44 187.107487 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_60">
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="187.107487" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="191.666081" transform="rotate(-0 48.040938 191.666081)">0.5</text>
+     </g>
+    </g>
+    <g id="lrsweep-ytick_3">
+     <g id="lrsweep-line2d_61">
+      <path d="M 55.040938 158.178724 
+L 433.44 158.178724 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_62">
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="158.178724" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="162.737318" transform="rotate(-0 48.040938 162.737318)">1.0</text>
+     </g>
+    </g>
+    <g id="lrsweep-ytick_4">
+     <g id="lrsweep-line2d_63">
+      <path d="M 55.040938 129.249961 
+L 433.44 129.249961 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_64">
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="129.249961" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="133.808555" transform="rotate(-0 48.040938 133.808555)">1.5</text>
+     </g>
+    </g>
+    <g id="lrsweep-ytick_5">
+     <g id="lrsweep-line2d_65">
+      <path d="M 55.040938 100.321198 
+L 433.44 100.321198 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_66">
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="100.321198" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="104.879792" transform="rotate(-0 48.040938 104.879792)">2.0</text>
+     </g>
+    </g>
+    <g id="lrsweep-ytick_6">
+     <g id="lrsweep-line2d_67">
+      <path d="M 55.040938 71.392435 
+L 433.44 71.392435 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_68">
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="71.392435" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="75.951029" transform="rotate(-0 48.040938 75.951029)">2.5</text>
+     </g>
+    </g>
+    <g id="lrsweep-ytick_7">
+     <g id="lrsweep-line2d_69">
+      <path d="M 55.040938 42.463673 
+L 433.44 42.463673 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lrsweep-line2d_70">
+      <g>
+       <use xlink:href="#lrsweep-me8a4fb226a" x="55.040938" y="42.463673" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lrsweep-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="47.022266" transform="rotate(-0 48.040938 47.022266)">3.0</text>
+     </g>
+    </g>
+    <g id="lrsweep-text_15">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="126.357085" transform="rotate(-90 22.074375 126.357085)">Loss after 700 steps</text>
+    </g>
+   </g>
+   <g id="lrsweep-line2d_71">
+    <path d="M 72.240895 81.984892 
+L 141.040724 83.968459 
+L 209.840554 105.206805 
+L 278.640384 181.391456 
+L 347.440213 193.220797 
+L 416.240043 138.063235 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="lrsweep-m731d817e3b" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #00a888"/>
+    </defs>
+    <g clip-path="url(#lrsweep-p5db4974eb3)">
+     <use xlink:href="#lrsweep-m731d817e3b" x="72.240895" y="81.984892" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#lrsweep-m731d817e3b" x="141.040724" y="83.968459" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#lrsweep-m731d817e3b" x="209.840554" y="105.206805" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#lrsweep-m731d817e3b" x="278.640384" y="181.391456" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#lrsweep-m731d817e3b" x="347.440213" y="193.220797" style="fill: #00a888; stroke: #00a888"/>
+     <use xlink:href="#lrsweep-m731d817e3b" x="416.240043" y="138.063235" style="fill: #00a888; stroke: #00a888"/>
+    </g>
+   </g>
+   <g id="lrsweep-line2d_72">
+    <path d="M 72.240895 83.94076 
+L 141.040724 104.452794 
+L 209.840554 180.975293 
+L 278.640384 193.985207 
+L 347.440213 193.900912 
+L 416.240043 42.463673 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="lrsweep-mc4f0e7fc0b" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#lrsweep-p5db4974eb3)">
+     <use xlink:href="#lrsweep-mc4f0e7fc0b" x="72.240895" y="83.94076" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#lrsweep-mc4f0e7fc0b" x="141.040724" y="104.452794" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#lrsweep-mc4f0e7fc0b" x="209.840554" y="180.975293" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#lrsweep-mc4f0e7fc0b" x="278.640384" y="193.985207" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#lrsweep-mc4f0e7fc0b" x="347.440213" y="193.900912" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#lrsweep-mc4f0e7fc0b" x="416.240043" y="42.463673" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="lrsweep-line2d_73">
+    <path d="M 72.240895 139.192823 
+L 141.040724 188.126447 
+L 209.840554 196.05774 
+L 278.640384 194.803899 
+L 347.440213 129.295496 
+L 416.240043 81.285769 
+" clip-path="url(#lrsweep-p5db4974eb3)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="lrsweep-m83dc2b733d" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#lrsweep-p5db4974eb3)">
+     <use xlink:href="#lrsweep-m83dc2b733d" x="72.240895" y="139.192823" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#lrsweep-m83dc2b733d" x="141.040724" y="188.126447" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#lrsweep-m83dc2b733d" x="209.840554" y="196.05774" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#lrsweep-m83dc2b733d" x="278.640384" y="194.803899" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#lrsweep-m83dc2b733d" x="347.440213" y="129.295496" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#lrsweep-m83dc2b733d" x="416.240043" y="81.285769" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="lrsweep-patch_3">
+    <path d="M 55.040938 216.03625 
+L 55.040938 36.67792 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="lrsweep-patch_4">
+    <path d="M 55.040937 216.03625 
+L 433.44 216.03625 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="lrsweep-legend_1">
+    <g id="lrsweep-line2d_74">
+     <path d="M 109.589688 24.666191 
+L 119.589688 24.666191 
+L 129.589688 24.666191 
+" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#lrsweep-m731d817e3b" x="119.589688" y="24.666191" style="fill: #00a888; stroke: #00a888"/>
+     </g>
+    </g>
+    <g id="lrsweep-text_16">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="137.589688" y="28.166191" transform="rotate(-0 137.589688 28.166191)">SGD</text>
+    </g>
+    <g id="lrsweep-line2d_75">
+     <path d="M 179.386563 24.666191 
+L 189.386563 24.666191 
+L 199.386563 24.666191 
+" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#lrsweep-mc4f0e7fc0b" x="189.386563" y="24.666191" style="fill: #f47230; stroke: #f47230"/>
+     </g>
+    </g>
+    <g id="lrsweep-text_17">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="207.386563" y="28.166191" transform="rotate(-0 207.386563 28.166191)">SGD + momentum</text>
+    </g>
+    <g id="lrsweep-line2d_76">
+     <path d="M 322.008438 24.666191 
+L 332.008438 24.666191 
+L 342.008438 24.666191 
+" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#lrsweep-m83dc2b733d" x="332.008438" y="24.666191" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="lrsweep-text_18">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="350.008438" y="28.166191" transform="rotate(-0 350.008438 28.166191)">Adam</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="lrsweep-p5db4974eb3">
+   <rect x="55.040938" y="36.67792" width="378.399063" height="179.35833"/>
+  </clipPath>
+ </defs>
+</svg>

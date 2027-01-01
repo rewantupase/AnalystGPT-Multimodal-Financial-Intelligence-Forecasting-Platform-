@@ -1,0 +1,58 @@
+@ Basics
+Why are activation functions needed?|Without them, stacked linear layers equal one linear layer.
+Why avoid sigmoid in hidden layers?|Its slope is at most 0.25, so gradients shrink quickly with depth.
+Parameters in a 3×3 convolution from 16 to 32 channels?|3 × 3 × 16 × 32 + 32 = 4,640, whatever the image size.
+reshape or permute?|reshape re-cuts the same memory order. permute swaps axes.
+Starting loss with 10 classes?|ln(10) = 2.30.
+What is backpropagation?|The chain rule run backwards once, reusing work, to get every weight's gradient.
+Why does PyTorch need zero_grad?|Gradients add up across backward calls.
+Why does training use more memory than inference?|Forward values must be kept for the backward pass.
+@ Training
+What is He initialisation?|Weights with variance 2/n, so the signal keeps its size through ReLU layers.
+Why not start all weights equal?|All neurons would learn the same thing forever.
+Why do skip connections help?|They give signals and gradients a direct path. The gradient includes a 1 that does not vanish.
+BatchNorm or LayerNorm?|BatchNorm uses batch statistics and differs at test time. LayerNorm uses one example and always behaves the same.
+How does AdamW differ from Adam?|Weight decay is applied directly to the weights, not mixed into the gradient.
+Why does Adam correct for bias?|Its running averages start at zero, so early values are too small.
+Why use warm-up?|Early gradients and Adam's averages are unreliable, so start with small steps.
+What does gradient clipping do?|Caps the gradient's length, to survive rare huge steps.
+How does gradient accumulation work?|Sum gradients over small batches, with each loss divided by their number, then step once.
+@ Overfitting
+How does dropout work at test time?|It is off. Training outputs were scaled up by 1/(1 − p).
+What is mixup?|Training on blends of two examples and their labels.
+What is double descent?|Test error rises as the model just fits the training data, then falls again for larger models.
+Why does early stopping work?|It halts before the network fits noise.
+@ Vision
+Convolution output size?|(input + 2 × padding − kernel) / stride + 1, rounded down.
+What is the receptive field?|The part of the input that one output can see.
+Why use a 1×1 convolution?|To mix channels or change their number cheaply.
+What is IoU?|Overlap divided by union of two boxes or masks.
+What does non-maximum suppression do?|Keeps the most confident box and removes others that overlap it too much.
+Why does U-Net have skip connections?|To carry fine detail past the small middle.
+ViT or CNN with little data?|CNN, or a pretrained ViT. ViTs lack the built-in assumptions and need more data.
+@ Sequences
+Why do plain RNNs forget?|Gradients are multiplied by similar matrices at every step and vanish.
+How does an LSTM help?|Its cell state changes mostly by addition, controlled by gates.
+Why divide attention scores by √d?|Dot products have variance d. Without scaling, softmax saturates and its gradient disappears.
+Where is the mask applied?|To the scores before softmax, with minus infinity.
+Why several heads?|Each can focus on a different relation, at about the same total cost.
+@ Generating
+What is the reparameterisation trick?|Write the sample as mean + spread × noise, so gradients flow through mean and spread.
+What does the KL term do in a VAE?|Keeps codes close to a standard normal, so that you can sample.
+What is mode collapse?|A GAN produces only a few kinds of output.
+What does flow matching learn?|The direction from noise to data at each point on a straight line between them.
+Why did diffusion overtake GANs?|Stable training, full variety and easy steering, at the cost of many steps.
+What is FID?|The distance between feature statistics of real and generated images. Lower is better.
+@ Beyond
+What is contrastive learning?|Two views of the same thing should be close, and others far.
+What is representation collapse?|Everything gets the same vector. Negatives, a slow teacher or variance rules prevent it.
+How does CLIP classify without training?|It compares an image with text descriptions of each class and picks the closest.
+What does a graph network layer do?|Each node mixes its vector with its neighbours'.
+What is over-smoothing?|With many graph layers, all nodes end up looking the same.
+@ Practice
+How do you debug a network that won't learn?|Look at the inputs, check the first loss, overfit one batch, then sweep the learning rate.
+DDP or FSDP?|DDP copies the model and splits data. FSDP also splits weights and optimiser state.
+Memory per parameter for Adam in full precision?|16 bytes: weight 4, gradient 4, optimiser 8.
+Why does float16 need loss scaling?|Small gradients would round to zero. bfloat16 has a wider range and does not need it.
+Why may pruning not speed things up?|Scattered zeros still get multiplied. Remove whole channels or heads.
+Why does distillation work?|The teacher's probabilities show which classes resemble each other.

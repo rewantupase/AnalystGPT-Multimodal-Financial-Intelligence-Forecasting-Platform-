@@ -1,0 +1,289 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="gnn-figure_1">
+  <g id="gnn-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="gnn-axes_1">
+   <g id="gnn-patch_2">
+    <path d="M 58.859375 218.439063 
+L 433.44 218.439063 
+L 433.44 17.518594 
+L 58.859375 17.518594 
+L 58.859375 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="gnn-matplotlib.axis_1">
+    <g id="gnn-xtick_1">
+     <g id="gnn-line2d_1">
+      <path d="M 75.885767 218.439063 
+L 75.885767 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_2">
+      <defs>
+       <path id="gnn-ma33ed63965" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#gnn-ma33ed63965" x="75.885767" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="75.885767" y="234.55625" transform="rotate(-0 75.885767 234.55625)">1</text>
+     </g>
+    </g>
+    <g id="gnn-xtick_2">
+     <g id="gnn-line2d_3">
+      <path d="M 143.991335 218.439063 
+L 143.991335 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_4">
+      <g>
+       <use xlink:href="#gnn-ma33ed63965" x="143.991335" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="143.991335" y="234.55625" transform="rotate(-0 143.991335 234.55625)">2</text>
+     </g>
+    </g>
+    <g id="gnn-xtick_3">
+     <g id="gnn-line2d_5">
+      <path d="M 212.096903 218.439063 
+L 212.096903 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_6">
+      <g>
+       <use xlink:href="#gnn-ma33ed63965" x="212.096903" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="212.096903" y="234.55625" transform="rotate(-0 212.096903 234.55625)">3</text>
+     </g>
+    </g>
+    <g id="gnn-xtick_4">
+     <g id="gnn-line2d_7">
+      <path d="M 280.202472 218.439063 
+L 280.202472 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_8">
+      <g>
+       <use xlink:href="#gnn-ma33ed63965" x="280.202472" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="280.202472" y="234.55625" transform="rotate(-0 280.202472 234.55625)">4</text>
+     </g>
+    </g>
+    <g id="gnn-xtick_5">
+     <g id="gnn-line2d_9">
+      <path d="M 348.30804 218.439063 
+L 348.30804 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_10">
+      <g>
+       <use xlink:href="#gnn-ma33ed63965" x="348.30804" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="348.30804" y="234.55625" transform="rotate(-0 348.30804 234.55625)">8</text>
+     </g>
+    </g>
+    <g id="gnn-xtick_6">
+     <g id="gnn-line2d_11">
+      <path d="M 416.413608 218.439063 
+L 416.413608 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_12">
+      <g>
+       <use xlink:href="#gnn-ma33ed63965" x="416.413608" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.413608" y="234.55625" transform="rotate(-0 416.413608 234.55625)">16</text>
+     </g>
+    </g>
+    <g id="gnn-text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="246.149688" y="250.557187" transform="rotate(-0 246.149688 250.557187)">Graph layers</text>
+    </g>
+   </g>
+   <g id="gnn-matplotlib.axis_2">
+    <g id="gnn-ytick_1">
+     <g id="gnn-line2d_13">
+      <path d="M 58.859375 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_14">
+      <defs>
+       <path id="gnn-mf9a6f80dfd" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#gnn-mf9a6f80dfd" x="58.859375" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="222.997656" transform="rotate(-0 51.859375 222.997656)">0</text>
+     </g>
+    </g>
+    <g id="gnn-ytick_2">
+     <g id="gnn-line2d_15">
+      <path d="M 58.859375 178.254969 
+L 433.44 178.254969 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_16">
+      <g>
+       <use xlink:href="#gnn-mf9a6f80dfd" x="58.859375" y="178.254969" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="182.813562" transform="rotate(-0 51.859375 182.813562)">20</text>
+     </g>
+    </g>
+    <g id="gnn-ytick_3">
+     <g id="gnn-line2d_17">
+      <path d="M 58.859375 138.070875 
+L 433.44 138.070875 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_18">
+      <g>
+       <use xlink:href="#gnn-mf9a6f80dfd" x="58.859375" y="138.070875" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="142.629469" transform="rotate(-0 51.859375 142.629469)">40</text>
+     </g>
+    </g>
+    <g id="gnn-ytick_4">
+     <g id="gnn-line2d_19">
+      <path d="M 58.859375 97.886781 
+L 433.44 97.886781 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_20">
+      <g>
+       <use xlink:href="#gnn-mf9a6f80dfd" x="58.859375" y="97.886781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="102.445375" transform="rotate(-0 51.859375 102.445375)">60</text>
+     </g>
+    </g>
+    <g id="gnn-ytick_5">
+     <g id="gnn-line2d_21">
+      <path d="M 58.859375 57.702687 
+L 433.44 57.702687 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_22">
+      <g>
+       <use xlink:href="#gnn-mf9a6f80dfd" x="58.859375" y="57.702687" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="62.261281" transform="rotate(-0 51.859375 62.261281)">80</text>
+     </g>
+    </g>
+    <g id="gnn-ytick_6">
+     <g id="gnn-line2d_23">
+      <path d="M 58.859375 17.518594 
+L 433.44 17.518594 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="gnn-line2d_24">
+      <g>
+       <use xlink:href="#gnn-mf9a6f80dfd" x="58.859375" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="gnn-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="51.859375" y="22.077188" transform="rotate(-0 51.859375 22.077188)">100</text>
+     </g>
+    </g>
+    <g id="gnn-text_14">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.071563" y="117.978828" transform="rotate(-90 22.071563 117.978828)">Accuracy (%)</text>
+    </g>
+   </g>
+   <g id="gnn-line2d_25">
+    <path d="M 75.885767 123.48022 
+L 143.991335 85.747837 
+L 212.096903 72.412935 
+L 280.202472 66.193966 
+L 348.30804 171.258631 
+L 416.413608 170.660654 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="gnn-m2ed450eb54" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#gnn-p45a0eccd08)">
+     <use xlink:href="#gnn-m2ed450eb54" x="75.885767" y="123.48022" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#gnn-m2ed450eb54" x="143.991335" y="85.747837" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#gnn-m2ed450eb54" x="212.096903" y="72.412935" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#gnn-m2ed450eb54" x="280.202472" y="66.193966" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#gnn-m2ed450eb54" x="348.30804" y="171.258631" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#gnn-m2ed450eb54" x="416.413608" y="170.660654" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="gnn-line2d_26">
+    <path d="M 58.859375 148.415887 
+L 433.44 148.415887 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke: #f47230; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="gnn-line2d_27">
+    <path d="M 58.859375 168.208945 
+L 433.44 168.208945 
+" clip-path="url(#gnn-p45a0eccd08)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="gnn-patch_3">
+    <path d="M 58.859375 218.439063 
+L 58.859375 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="gnn-patch_4">
+    <path d="M 58.859375 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="gnn-text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="82.696324" y="144.397478" transform="rotate(-0 82.696324 144.397478)">no graph, features only</text>
+   </g>
+   <g id="gnn-text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="75.885767" y="164.190536" transform="rotate(-0 75.885767 164.190536)">guessing</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="gnn-p45a0eccd08">
+   <rect x="58.859375" y="17.518594" width="374.580625" height="200.920469"/>
+  </clipPath>
+ </defs>
+</svg>

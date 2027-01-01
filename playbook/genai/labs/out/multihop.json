@@ -1,0 +1,19 @@
+{
+ "R": {
+  "1": {
+   "one search, 6 results": 1.0,
+   "one search, 30 results": 1.0,
+   "3 small searches": 1.0
+  },
+  "2": {
+   "one search, 6 results": 0.0,
+   "one search, 30 results": 0.0,
+   "3 small searches": 1.0
+  },
+  "3": {
+   "one search, 6 results": 0.0,
+   "one search, 30 results": 0.0,
+   "3 small searches": 1.0
+  }
+ }
+}
