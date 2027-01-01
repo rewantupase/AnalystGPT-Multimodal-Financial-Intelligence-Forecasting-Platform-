@@ -9,14 +9,11 @@ a 1 0 Token
 b 1 1 *Router|scores the experts
 c 0 2 Expert 3|weight 0.7
 d 2 2 Expert 6|weight 0.3
-e 1 3 Add
 a > b
 b > c
 b > d
-c > e
-d > e
 ```
-caption: Only two of eight experts run. The rest cost memory but no compute.
+caption: Only two of eight experts run, and their answers are added. The rest cost memory but no compute.
 
 | Model | Total | Active per token |
 |---|---|---|
