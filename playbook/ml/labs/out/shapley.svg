@@ -1,0 +1,353 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="shapley-figure_1">
+  <g id="shapley-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="shapley-axes_1">
+   <g id="shapley-patch_2">
+    <path d="M 88.286875 218.439063 
+L 433.44 218.439063 
+L 433.44 12.96 
+L 88.286875 12.96 
+L 88.286875 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="shapley-matplotlib.axis_1">
+    <g id="shapley-xtick_1">
+     <g id="shapley-line2d_1">
+      <path d="M 112.147523 218.439063 
+L 112.147523 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_2">
+      <defs>
+       <path id="shapley-m2de829975e" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="112.147523" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="112.147523" y="234.55625" transform="rotate(-0 112.147523 234.55625)">−25</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_2">
+     <g id="shapley-line2d_3">
+      <path d="M 154.311243 218.439063 
+L 154.311243 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_4">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="154.311243" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="154.311243" y="234.55625" transform="rotate(-0 154.311243 234.55625)">0</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_3">
+     <g id="shapley-line2d_5">
+      <path d="M 196.474964 218.439063 
+L 196.474964 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_6">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="196.474964" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="196.474964" y="234.55625" transform="rotate(-0 196.474964 234.55625)">25</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_4">
+     <g id="shapley-line2d_7">
+      <path d="M 238.638684 218.439063 
+L 238.638684 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_8">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="238.638684" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="238.638684" y="234.55625" transform="rotate(-0 238.638684 234.55625)">50</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_5">
+     <g id="shapley-line2d_9">
+      <path d="M 280.802404 218.439063 
+L 280.802404 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_10">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="280.802404" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="280.802404" y="234.55625" transform="rotate(-0 280.802404 234.55625)">75</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_6">
+     <g id="shapley-line2d_11">
+      <path d="M 322.966124 218.439063 
+L 322.966124 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_12">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="322.966124" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="322.966124" y="234.55625" transform="rotate(-0 322.966124 234.55625)">100</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_7">
+     <g id="shapley-line2d_13">
+      <path d="M 365.129844 218.439063 
+L 365.129844 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_14">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="365.129844" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="365.129844" y="234.55625" transform="rotate(-0 365.129844 234.55625)">125</text>
+     </g>
+    </g>
+    <g id="shapley-xtick_8">
+     <g id="shapley-line2d_15">
+      <path d="M 407.293564 218.439063 
+L 407.293564 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="shapley-line2d_16">
+      <g>
+       <use xlink:href="#shapley-m2de829975e" x="407.293564" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="407.293564" y="234.55625" transform="rotate(-0 407.293564 234.55625)">150</text>
+     </g>
+    </g>
+    <g id="shapley-text_9">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="260.863438" y="250.557188" transform="rotate(-0 260.863438 250.557188)">Effect on predicted price ($1,000s)</text>
+    </g>
+   </g>
+   <g id="shapley-matplotlib.axis_2">
+    <g id="shapley-ytick_1">
+     <g id="shapley-line2d_17">
+      <defs>
+       <path id="shapley-m95ae4f8ef0" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="201.051622" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="205.610685" transform="rotate(-0 81.286875 205.610685)">income</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_2">
+     <g id="shapley-line2d_18">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="176.665311" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="181.224373" transform="rotate(-0 81.286875 181.224373)">households</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_3">
+     <g id="shapley-line2d_19">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="152.278999" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="156.838061" transform="rotate(-0 81.286875 156.838061)">bedrooms</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_4">
+     <g id="shapley-line2d_20">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="127.892687" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="132.45175" transform="rotate(-0 81.286875 132.45175)">home age</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_5">
+     <g id="shapley-line2d_21">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="103.506375" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="108.064969" transform="rotate(-0 81.286875 108.064969)">rooms</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_6">
+     <g id="shapley-line2d_22">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="79.120064" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="83.679126" transform="rotate(-0 81.286875 83.679126)">latitude</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_7">
+     <g id="shapley-line2d_23">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="54.733752" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_16">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="59.292814" transform="rotate(-0 81.286875 59.292814)">population</text>
+     </g>
+    </g>
+    <g id="shapley-ytick_8">
+     <g id="shapley-line2d_24">
+      <g>
+       <use xlink:href="#shapley-m95ae4f8ef0" x="88.286875" y="30.34744" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="shapley-text_17">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="81.286875" y="34.906503" transform="rotate(-0 81.286875 34.906503)">longitude</text>
+     </g>
+    </g>
+   </g>
+   <g id="shapley-patch_3">
+    <path d="M 154.311243 209.099105 
+L 152.093055 209.099105 
+L 152.093055 193.004139 
+L 154.311243 193.004139 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #f47230"/>
+   </g>
+   <g id="shapley-patch_4">
+    <path d="M 154.311243 184.712793 
+L 156.614966 184.712793 
+L 156.614966 168.617828 
+L 154.311243 168.617828 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #257de0"/>
+   </g>
+   <g id="shapley-patch_5">
+    <path d="M 154.311243 160.326482 
+L 149.158407 160.326482 
+L 149.158407 144.231516 
+L 154.311243 144.231516 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #f47230"/>
+   </g>
+   <g id="shapley-patch_6">
+    <path d="M 154.311243 135.94017 
+L 162.563472 135.94017 
+L 162.563472 119.845204 
+L 154.311243 119.845204 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #257de0"/>
+   </g>
+   <g id="shapley-patch_7">
+    <path d="M 154.311243 111.553858 
+L 129.099608 111.553858 
+L 129.099608 95.458893 
+L 154.311243 95.458893 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #f47230"/>
+   </g>
+   <g id="shapley-patch_8">
+    <path d="M 154.311243 87.167547 
+L 125.390949 87.167547 
+L 125.390949 71.072581 
+L 154.311243 71.072581 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #f47230"/>
+   </g>
+   <g id="shapley-patch_9">
+    <path d="M 154.311243 62.781235 
+L 229.891249 62.781235 
+L 229.891249 46.686269 
+L 154.311243 46.686269 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #257de0"/>
+   </g>
+   <g id="shapley-patch_10">
+    <path d="M 154.311243 38.394923 
+L 396.335926 38.394923 
+L 396.335926 22.299957 
+L 154.311243 22.299957 
+z
+" clip-path="url(#shapley-pc931a89035)" style="fill: #257de0"/>
+   </g>
+   <g id="shapley-line2d_25">
+    <path d="M 154.311243 218.439063 
+L 154.311243 12.96 
+" clip-path="url(#shapley-pc931a89035)" style="fill: none; stroke: #808080; stroke-linecap: square"/>
+   </g>
+   <g id="shapley-patch_11">
+    <path d="M 88.286875 218.439063 
+L 88.286875 12.96 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="shapley-patch_12">
+    <path d="M 88.286875 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="shapley-text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="149.563231" y="204.16881" transform="rotate(-0 149.563231 204.16881)">-1</text>
+   </g>
+   <g id="shapley-text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="159.144789" y="179.782498" transform="rotate(-0 159.144789 179.782498)">+1</text>
+   </g>
+   <g id="shapley-text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="146.628584" y="155.396186" transform="rotate(-0 146.628584 155.396186)">-3</text>
+   </g>
+   <g id="shapley-text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="165.093295" y="131.009875" transform="rotate(-0 165.093295 131.009875)">+5</text>
+   </g>
+   <g id="shapley-text_22">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="126.569785" y="106.623563" transform="rotate(-0 126.569785 106.623563)">-15</text>
+   </g>
+   <g id="shapley-text_23">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="122.861125" y="82.237251" transform="rotate(-0 122.861125 82.237251)">-17</text>
+   </g>
+   <g id="shapley-text_24">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="232.421072" y="57.850939" transform="rotate(-0 232.421072 57.850939)">+45</text>
+   </g>
+   <g id="shapley-text_25">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="398.86575" y="33.464628" transform="rotate(-0 398.86575 33.464628)">+144</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="shapley-pc931a89035">
+   <rect x="88.286875" y="12.96" width="345.153125" height="205.479063"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,333 @@
+<svg viewBox="0 0 374.4 316.8" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="calib-figure_1">
+  <g id="calib-patch_1">
+   <path d="M 0 316.8 
+L 374.4 316.8 
+L 374.4 0 
+L 0 0 
+L 0 316.8 
+z
+" style="fill: none"/>
+  </g>
+  <g id="calib-axes_1">
+   <g id="calib-patch_2">
+    <path d="M 55.040938 268.839063 
+L 351.9 268.839063 
+L 351.9 17.518594 
+L 55.040938 17.518594 
+L 55.040938 268.839063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="calib-matplotlib.axis_1">
+    <g id="calib-xtick_1">
+     <g id="calib-line2d_1">
+      <path d="M 55.040938 268.839063 
+L 55.040938 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_2">
+      <defs>
+       <path id="calib-mcc29471ef0" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#calib-mcc29471ef0" x="55.040938" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="55.040938" y="284.95625" transform="rotate(-0 55.040938 284.95625)">0.0</text>
+     </g>
+    </g>
+    <g id="calib-xtick_2">
+     <g id="calib-line2d_3">
+      <path d="M 114.41275 268.839063 
+L 114.41275 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_4">
+      <g>
+       <use xlink:href="#calib-mcc29471ef0" x="114.41275" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="114.41275" y="284.95625" transform="rotate(-0 114.41275 284.95625)">0.2</text>
+     </g>
+    </g>
+    <g id="calib-xtick_3">
+     <g id="calib-line2d_5">
+      <path d="M 173.784563 268.839063 
+L 173.784563 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_6">
+      <g>
+       <use xlink:href="#calib-mcc29471ef0" x="173.784563" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="173.784563" y="284.95625" transform="rotate(-0 173.784563 284.95625)">0.4</text>
+     </g>
+    </g>
+    <g id="calib-xtick_4">
+     <g id="calib-line2d_7">
+      <path d="M 233.156375 268.839063 
+L 233.156375 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_8">
+      <g>
+       <use xlink:href="#calib-mcc29471ef0" x="233.156375" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="233.156375" y="284.95625" transform="rotate(-0 233.156375 284.95625)">0.6</text>
+     </g>
+    </g>
+    <g id="calib-xtick_5">
+     <g id="calib-line2d_9">
+      <path d="M 292.528188 268.839063 
+L 292.528188 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_10">
+      <g>
+       <use xlink:href="#calib-mcc29471ef0" x="292.528188" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="292.528188" y="284.95625" transform="rotate(-0 292.528188 284.95625)">0.8</text>
+     </g>
+    </g>
+    <g id="calib-xtick_6">
+     <g id="calib-line2d_11">
+      <path d="M 351.9 268.839063 
+L 351.9 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_12">
+      <g>
+       <use xlink:href="#calib-mcc29471ef0" x="351.9" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="351.9" y="284.95625" transform="rotate(-0 351.9 284.95625)">1.0</text>
+     </g>
+    </g>
+    <g id="calib-text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="203.470469" y="300.957188" transform="rotate(-0 203.470469 300.957188)">Model said</text>
+    </g>
+   </g>
+   <g id="calib-matplotlib.axis_2">
+    <g id="calib-ytick_1">
+     <g id="calib-line2d_13">
+      <path d="M 55.040938 268.839063 
+L 351.9 268.839063 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_14">
+      <defs>
+       <path id="calib-m0a49a33133" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#calib-m0a49a33133" x="55.040938" y="268.839063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="273.397656" transform="rotate(-0 48.040938 273.397656)">0.0</text>
+     </g>
+    </g>
+    <g id="calib-ytick_2">
+     <g id="calib-line2d_15">
+      <path d="M 55.040938 218.574969 
+L 351.9 218.574969 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_16">
+      <g>
+       <use xlink:href="#calib-m0a49a33133" x="55.040938" y="218.574969" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="223.133562" transform="rotate(-0 48.040938 223.133562)">0.2</text>
+     </g>
+    </g>
+    <g id="calib-ytick_3">
+     <g id="calib-line2d_17">
+      <path d="M 55.040938 168.310875 
+L 351.9 168.310875 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_18">
+      <g>
+       <use xlink:href="#calib-m0a49a33133" x="55.040938" y="168.310875" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="172.869469" transform="rotate(-0 48.040938 172.869469)">0.4</text>
+     </g>
+    </g>
+    <g id="calib-ytick_4">
+     <g id="calib-line2d_19">
+      <path d="M 55.040938 118.046781 
+L 351.9 118.046781 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_20">
+      <g>
+       <use xlink:href="#calib-m0a49a33133" x="55.040938" y="118.046781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="122.605375" transform="rotate(-0 48.040938 122.605375)">0.6</text>
+     </g>
+    </g>
+    <g id="calib-ytick_5">
+     <g id="calib-line2d_21">
+      <path d="M 55.040938 67.782687 
+L 351.9 67.782687 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_22">
+      <g>
+       <use xlink:href="#calib-m0a49a33133" x="55.040938" y="67.782687" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="72.341281" transform="rotate(-0 48.040938 72.341281)">0.8</text>
+     </g>
+    </g>
+    <g id="calib-ytick_6">
+     <g id="calib-line2d_23">
+      <path d="M 55.040938 17.518594 
+L 351.9 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="calib-line2d_24">
+      <g>
+       <use xlink:href="#calib-m0a49a33133" x="55.040938" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="calib-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="22.077187" transform="rotate(-0 48.040938 22.077187)">1.0</text>
+     </g>
+    </g>
+    <g id="calib-text_14">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="143.178828" transform="rotate(-90 22.074375 143.178828)">Really happened</text>
+    </g>
+   </g>
+   <g id="calib-line2d_25">
+    <path d="M 55.040938 268.839063 
+L 351.9 17.518594 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="calib-line2d_26">
+    <path d="M 61.705421 263.127234 
+L 98.758285 232.132342 
+L 129.049583 206.451411 
+L 158.471971 183.434585 
+L 189.535124 151.556177 
+L 219.008296 125.135307 
+L 248.317689 124.536925 
+L 277.021245 85.539803 
+L 305.036746 57.89136 
+L 346.0796 20.440925 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="calib-m51f9a7a067" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#calib-p02c30770f9)">
+     <use xlink:href="#calib-m51f9a7a067" x="61.705421" y="263.127234" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="98.758285" y="232.132342" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="129.049583" y="206.451411" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="158.471971" y="183.434585" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="189.535124" y="151.556177" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="219.008296" y="125.135307" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="248.317689" y="124.536925" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="277.021245" y="85.539803" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="305.036746" y="57.89136" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#calib-m51f9a7a067" x="346.0796" y="20.440925" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="calib-line2d_27">
+    <path d="M 56.26448 254.988871 
+L 99.394086 221.716475 
+L 128.841064 215.579096 
+L 158.653732 218.225913 
+L 188.16042 200.44172 
+L 218.808814 207.541387 
+L 248.020719 217.574688 
+L 278.827169 195.024659 
+L 307.348801 163.930059 
+L 346.954157 106.876983 
+" clip-path="url(#calib-p02c30770f9)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="calib-mccbccf9125" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g clip-path="url(#calib-p02c30770f9)">
+     <use xlink:href="#calib-mccbccf9125" x="56.26448" y="254.988871" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="99.394086" y="221.716475" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="128.841064" y="215.579096" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="158.653732" y="218.225913" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="188.16042" y="200.44172" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="218.808814" y="207.541387" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="248.020719" y="217.574688" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="278.827169" y="195.024659" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="307.348801" y="163.930059" style="fill: #f47230; stroke: #f47230"/>
+     <use xlink:href="#calib-mccbccf9125" x="346.954157" y="106.876983" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="calib-patch_3">
+    <path d="M 55.040938 268.839063 
+L 55.040938 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="calib-patch_4">
+    <path d="M 55.040938 268.839063 
+L 351.9 268.839063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="calib-text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="256.317689" y="140.536925" transform="rotate(-0 256.317689 140.536925)">LightGBM</text>
+   </g>
+   <g id="calib-text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="256.020719" y="233.574688" transform="rotate(-0 256.020719 233.574688)">Naive Bayes</text>
+   </g>
+   <g id="calib-text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: currentColor" transform="translate(115.203082 178.925735) rotate(-40)">perfect</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="calib-p02c30770f9">
+   <rect x="55.040938" y="17.518594" width="296.859063" height="251.320469"/>
+  </clipPath>
+ </defs>
+</svg>

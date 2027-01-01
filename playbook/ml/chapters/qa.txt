@@ -1,0 +1,62 @@
+@ Statistics
+What is the central limit theorem?|Averages of many independent values are roughly normal whatever the original shape, with spread equal to the standard deviation over √n.
+What is a p-value?|How often you would see a result at least this extreme if there were no real effect.
+What is statistical power?|The chance of detecting an effect that truly exists. Usually set to 80%.
+Why is peeking at an A/B test harmful?|Each look is another chance for a false alarm. Twenty looks gave about 25% false wins in simulation, not 5%.
+What is the bootstrap?|Resample the data with replacement many times and recompute the statistic, to see how much it varies.
+Why does squared error go with linear regression?|It is maximum likelihood when errors are normal. Cross-entropy is the same idea for yes/no outcomes.
+What is Simpson's paradox?|A trend within every group reverses when the groups are combined.
+@ Data
+Which models need scaled features?|Those using distance or penalties: kNN, k-means, SVM, PCA, regularised linear, neural networks. Trees do not.
+What is target encoding and its danger?|Replace a category by its mean outcome. Each row can leak its own label, so compute it out of fold.
+How do you treat missing values?|First ask why. Use a model that accepts them, or a median plus a missing flag. Learn the median on training data only.
+Why encode hour as sine and cosine?|So that 23:00 and 00:00 are close together.
+Why use a pipeline?|Every learned step is fitted on training folds only, and the same object runs in production.
+@ Linear models
+Gradient of logistic loss?|(p − y) times x. The sigmoid's derivative cancels.
+Why does lasso give exact zeros?|Its pull is constant down to zero. Ridge's pull fades as the weight shrinks.
+What is multicollinearity?|Features that nearly duplicate each other. Individual weights become unstable, though predictions may be fine.
+What does a logistic weight of 0.7 mean?|One more unit multiplies the odds by e^0.7, about 2.
+Normal equation or gradient descent?|Exact when features are few. Gradient descent for many features or streaming data.
+@ Trees
+How does a tree choose a split?|It tries every feature and cut, and keeps the one that lowers impurity or variance the most.
+Why does a random forest sample features?|To make trees less correlated, so averaging removes more variance.
+What is out-of-bag error?|Each tree misses about 37% of rows. Score rows with only the trees that missed them.
+Can a tree extrapolate?|No. Predictions are averages of training values.
+Why is it called gradient boosting?|Each tree is fitted to the negative gradient of the loss. For squared error that is the residual.
+How do learning rate and number of trees interact?|A smaller rate needs more trees and often generalises better. Use early stopping.
+LightGBM versus XGBoost versus CatBoost?|LightGBM: histograms and leaf-wise growth, fast. XGBoost: regularised second-order trees. CatBoost: ordered encoding of categories.
+@ Other models
+What is the curse of dimensionality?|With many features, all points become about equally far apart, so nearest means little.
+What are support vectors?|The points on or inside the margin. Only they determine the SVM boundary.
+What is the kernel trick?|Computing dot products as if in a higher-dimensional space, without going there.
+Why is naive Bayes naive?|It assumes features are independent given the class.
+How do you choose k in k-means?|Silhouette or elbow for hints, then stability and whether the groups lead to different actions.
+When does k-means fail?|Non-round groups, very different sizes or densities, unscaled features.
+What does PCA do?|Finds orthogonal directions of greatest variance and keeps the top few. It ignores labels.
+How can t-SNE mislead?|Distances between clusters and cluster sizes mean little.
+@ Evaluation
+Train, validation, test: why three?|Fit, choose, report. Choosing on a set makes its score optimistic.
+What is the winner's curse?|The best of many tries looks better than it is. Confirm on untouched data.
+How do you split time data?|Train on the past and test on the future, over several cut-offs.
+What does ROC AUC mean?|The chance that a random positive scores above a random negative.
+What is calibration?|Among cases given 70%, about 70% should happen.
+How do you choose a threshold?|Minimise expected cost. If calibrated: alarm cost / (alarm cost + miss cost).
+MAE or RMSE?|RMSE punishes large misses and targets the mean. MAE targets the median and resists outliers.
+What do class weights do?|They mostly shift the threshold, and they distort probabilities.
+Problem with SMOTE?|It leaks if done before splitting, and often does no better than moving the threshold.
+@ Time and ranking
+First forecasting baselines?|Last value and same period last season.
+What is stationarity?|The mean and spread do not change over time. Differencing often gets you there.
+What does NDCG reward?|Putting the most relevant items near the top.
+What is cold start?|No history for a new user or item. Use content features, popularity or a few questions.
+What is position bias?|Items get clicks because they are placed first. Record and correct for position.
+@ Causes and production
+Why not read SHAP as causal?|It explains the model's behaviour and not what would happen if you changed the feature.
+What is a confounder?|Something that affects both the treatment and the outcome.
+What unit do you randomise in an A/B test?|Usually the user, so that each person has one experience and observations are independent.
+What is uplift modelling?|Predicting who changes behaviour because of an action. It needs randomised data.
+What is training-serving skew?|The same feature is computed differently in training and live.
+What is point-in-time correctness?|Each training row uses only values known at that moment.
+What is PSI?|A measure of how far a feature's distribution has moved. Under 0.1 is usually called stable, above 0.25 large.
+Batch or online prediction?|Batch unless the answer depends on something that just happened.

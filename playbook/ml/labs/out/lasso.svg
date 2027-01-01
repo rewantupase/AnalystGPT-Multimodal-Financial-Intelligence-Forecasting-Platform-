@@ -1,0 +1,888 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="lasso-figure_1">
+  <g id="lasso-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="lasso-axes_1">
+   <g id="lasso-patch_2">
+    <path d="M 72.725938 216.03625 
+L 433.44 216.03625 
+L 433.44 19.710912 
+L 72.725938 19.710912 
+L 72.725938 216.03625 
+z
+" style="fill: none"/>
+   </g>
+   <g id="lasso-matplotlib.axis_1">
+    <g id="lasso-xtick_1">
+     <g id="lasso-line2d_1">
+      <path d="M 89.122031 216.03625 
+L 89.122031 19.710912 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_2">
+      <defs>
+       <path id="lasso-mc856920735" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#lasso-mc856920735" x="89.122031" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_1">
+      <!-- $\mathdefault{10^{-4}}$ -->
+      <g style="fill: currentColor" transform="translate(75.022031 234.19625)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">4</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_2">
+     <g id="lasso-line2d_3">
+      <path d="M 171.1025 216.03625 
+L 171.1025 19.710912 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_4">
+      <g>
+       <use xlink:href="#lasso-mc856920735" x="171.1025" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_2">
+      <!-- $\mathdefault{10^{-3}}$ -->
+      <g style="fill: currentColor" transform="translate(157.0025 234.31625)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">3</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_3">
+     <g id="lasso-line2d_5">
+      <path d="M 253.082969 216.03625 
+L 253.082969 19.710912 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_6">
+      <g>
+       <use xlink:href="#lasso-mc856920735" x="253.082969" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_3">
+      <!-- $\mathdefault{10^{-2}}$ -->
+      <g style="fill: currentColor" transform="translate(238.982969 234.31625)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">2</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_4">
+     <g id="lasso-line2d_7">
+      <path d="M 335.063437 216.03625 
+L 335.063437 19.710912 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_8">
+      <g>
+       <use xlink:href="#lasso-mc856920735" x="335.063437" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_4">
+      <!-- $\mathdefault{10^{-1}}$ -->
+      <g style="fill: currentColor" transform="translate(320.963437 234.19625)">
+       <text>
+        <tspan x="0" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.919" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">−</tspan>
+        <tspan x="22.422656" y="-5.875" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_5">
+     <g id="lasso-line2d_9">
+      <path d="M 417.043906 216.03625 
+L 417.043906 19.710912 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_10">
+      <g>
+       <use xlink:href="#lasso-mc856920735" x="417.043906" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_5">
+      <!-- $\mathdefault{10^{0}}$ -->
+      <g style="fill: currentColor" transform="translate(406.483906 234.31625)">
+       <text>
+        <tspan x="0" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">1</tspan>
+        <tspan x="7.634766" y="-0.809625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+        <tspan x="15.384375" y="-5.765625" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: currentColor">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_6">
+     <g id="lasso-line2d_11">
+      <defs>
+       <path id="lasso-mada24db633" d="M 0 0 
+L 0 2 
+" style="stroke: currentColor; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="76.423096" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_7">
+     <g id="lasso-line2d_12">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="81.177303" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_8">
+     <g id="lasso-line2d_13">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="85.370811" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_9">
+     <g id="lasso-line2d_14">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="113.800611" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_10">
+     <g id="lasso-line2d_15">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="128.236655" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_11">
+     <g id="lasso-line2d_16">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="138.479192" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_12">
+     <g id="lasso-line2d_17">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="146.42392" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_13">
+     <g id="lasso-line2d_18">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="152.915236" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_14">
+     <g id="lasso-line2d_19">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="158.403565" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_15">
+     <g id="lasso-line2d_20">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="163.157772" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_16">
+     <g id="lasso-line2d_21">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="167.351279" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_17">
+     <g id="lasso-line2d_22">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="195.78108" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_18">
+     <g id="lasso-line2d_23">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="210.217124" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_19">
+     <g id="lasso-line2d_24">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="220.45966" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_20">
+     <g id="lasso-line2d_25">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="228.404389" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_21">
+     <g id="lasso-line2d_26">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="234.895704" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_22">
+     <g id="lasso-line2d_27">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="240.384033" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_23">
+     <g id="lasso-line2d_28">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="245.13824" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_24">
+     <g id="lasso-line2d_29">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="249.331748" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_25">
+     <g id="lasso-line2d_30">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="277.761549" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_26">
+     <g id="lasso-line2d_31">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="292.197593" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_27">
+     <g id="lasso-line2d_32">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="302.440129" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_28">
+     <g id="lasso-line2d_33">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="310.384857" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_29">
+     <g id="lasso-line2d_34">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="316.876173" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_30">
+     <g id="lasso-line2d_35">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="322.364502" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_31">
+     <g id="lasso-line2d_36">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="327.118709" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_32">
+     <g id="lasso-line2d_37">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="331.312217" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_33">
+     <g id="lasso-line2d_38">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="359.742018" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_34">
+     <g id="lasso-line2d_39">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="374.178062" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_35">
+     <g id="lasso-line2d_40">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="384.420598" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_36">
+     <g id="lasso-line2d_41">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="392.365326" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_37">
+     <g id="lasso-line2d_42">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="398.856642" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_38">
+     <g id="lasso-line2d_43">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="404.344971" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_39">
+     <g id="lasso-line2d_44">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="409.099178" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-xtick_40">
+     <g id="lasso-line2d_45">
+      <g>
+       <use xlink:href="#lasso-mada24db633" x="413.292686" y="216.03625" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="lasso-text_6">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="253.082969" y="250.317188" transform="rotate(-0 253.082969 250.317188)">Lasso penalty (stronger to the right)</text>
+    </g>
+   </g>
+   <g id="lasso-matplotlib.axis_2">
+    <g id="lasso-ytick_1">
+     <g id="lasso-line2d_46">
+      <path d="M 72.725938 190.898445 
+L 433.44 190.898445 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_47">
+      <defs>
+       <path id="lasso-mb14cd6466d" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="190.898445" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="195.457039" transform="rotate(-0 65.725938 195.457039)">−0.75</text>
+     </g>
+    </g>
+    <g id="lasso-ytick_2">
+     <g id="lasso-line2d_48">
+      <path d="M 72.725938 164.217151 
+L 433.44 164.217151 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_49">
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="164.217151" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="168.775744" transform="rotate(-0 65.725938 168.775744)">−0.50</text>
+     </g>
+    </g>
+    <g id="lasso-ytick_3">
+     <g id="lasso-line2d_50">
+      <path d="M 72.725938 137.535856 
+L 433.44 137.535856 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_51">
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="137.535856" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="142.09445" transform="rotate(-0 65.725938 142.09445)">−0.25</text>
+     </g>
+    </g>
+    <g id="lasso-ytick_4">
+     <g id="lasso-line2d_52">
+      <path d="M 72.725938 110.854561 
+L 433.44 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_53">
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="110.854561" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="115.413155" transform="rotate(-0 65.725938 115.413155)">0.00</text>
+     </g>
+    </g>
+    <g id="lasso-ytick_5">
+     <g id="lasso-line2d_54">
+      <path d="M 72.725938 84.173267 
+L 433.44 84.173267 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_55">
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="84.173267" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="88.731861" transform="rotate(-0 65.725938 88.731861)">0.25</text>
+     </g>
+    </g>
+    <g id="lasso-ytick_6">
+     <g id="lasso-line2d_56">
+      <path d="M 72.725938 57.491972 
+L 433.44 57.491972 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_57">
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="57.491972" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="62.050566" transform="rotate(-0 65.725938 62.050566)">0.50</text>
+     </g>
+    </g>
+    <g id="lasso-ytick_7">
+     <g id="lasso-line2d_58">
+      <path d="M 72.725938 30.810678 
+L 433.44 30.810678 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="lasso-line2d_59">
+      <g>
+       <use xlink:href="#lasso-mb14cd6466d" x="72.725938" y="30.810678" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="lasso-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="65.725938" y="35.369271" transform="rotate(-0 65.725938 35.369271)">0.75</text>
+     </g>
+    </g>
+    <g id="lasso-text_14">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.06875" y="117.873581" transform="rotate(-90 22.06875 117.873581)">Weight (standardised)</text>
+    </g>
+   </g>
+   <g id="lasso-line2d_60">
+    <path d="M 89.122031 201.983015 
+L 97.530284 201.952755 
+L 105.938538 201.914465 
+L 114.346791 201.865929 
+L 122.755044 201.80451 
+L 131.163297 201.726657 
+L 139.57155 201.628047 
+L 147.979804 201.503148 
+L 156.388057 201.344949 
+L 164.79631 201.144428 
+L 173.204563 200.890432 
+L 181.612817 200.568706 
+L 190.02107 200.160978 
+L 198.429323 199.644538 
+L 206.837576 198.990415 
+L 215.245829 198.161638 
+L 223.654083 197.111692 
+L 232.062336 195.782268 
+L 240.470589 194.098273 
+L 248.878842 191.965674 
+L 257.287095 188.780345 
+L 265.695349 184.442532 
+L 274.103602 178.948981 
+L 282.511855 171.992234 
+L 290.920108 163.083347 
+L 299.328361 151.321464 
+L 307.736615 136.473961 
+L 316.144868 118.599403 
+L 324.553121 110.854561 
+L 332.961374 110.854561 
+L 341.369627 110.854561 
+L 349.777881 110.854561 
+L 358.186134 110.854561 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #00a888; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_61">
+    <path d="M 89.122031 207.112371 
+L 97.530284 207.08298 
+L 105.938538 207.045811 
+L 114.346791 206.998664 
+L 122.755044 206.939036 
+L 131.163297 206.863405 
+L 139.57155 206.767602 
+L 147.979804 206.646244 
+L 156.388057 206.492517 
+L 164.79631 206.297541 
+L 173.204563 206.050533 
+L 181.612817 205.737614 
+L 190.02107 205.340835 
+L 198.429323 204.838199 
+L 206.837576 204.201484 
+L 215.245829 203.394461 
+L 223.654083 202.37177 
+L 232.062336 201.077026 
+L 240.470589 199.436617 
+L 248.878842 197.359572 
+L 257.287095 194.128484 
+L 265.695349 189.654114 
+L 274.103602 183.987667 
+L 282.511855 176.81194 
+L 290.920108 167.638304 
+L 299.328361 155.601584 
+L 307.736615 140.404319 
+L 316.144868 122.586797 
+L 324.553121 113.978397 
+L 332.961374 112.23892 
+L 341.369627 110.854561 
+L 349.777881 110.854561 
+L 358.186134 110.854561 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_62">
+    <path d="M 89.122031 94.816895 
+L 97.530284 94.815253 
+L 105.938538 94.813176 
+L 114.346791 94.810541 
+L 122.755044 94.807209 
+L 131.163297 94.802982 
+L 139.57155 94.797628 
+L 147.979804 94.790846 
+L 156.388057 94.782254 
+L 164.79631 94.771355 
+L 173.204563 94.757547 
+L 181.612817 94.740053 
+L 190.02107 94.717866 
+L 198.429323 94.689758 
+L 206.837576 94.654152 
+L 215.245829 94.609012 
+L 223.654083 94.551801 
+L 232.062336 94.479377 
+L 240.470589 94.387607 
+L 248.878842 94.271442 
+L 257.287095 94.179237 
+L 265.695349 94.100739 
+L 274.103602 94.001357 
+L 282.511855 93.87548 
+L 290.920108 93.715558 
+L 299.328361 93.538217 
+L 307.736615 93.317334 
+L 316.144868 93.300898 
+L 324.553121 95.092343 
+L 332.961374 98.533603 
+L 341.369627 101.620312 
+L 349.777881 105.482298 
+L 358.186134 110.373048 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_63">
+    <path d="M 89.122031 129.63273 
+L 97.530284 129.579541 
+L 105.938538 129.511859 
+L 114.346791 129.426619 
+L 122.755044 129.318171 
+L 131.163297 129.181574 
+L 139.57155 129.008741 
+L 147.979804 128.79006 
+L 156.388057 128.513364 
+L 164.79631 128.164877 
+L 173.204563 127.724134 
+L 181.612817 127.166669 
+L 190.02107 126.464004 
+L 198.429323 125.575192 
+L 206.837576 124.450795 
+L 215.245829 123.03157 
+L 223.654083 121.239016 
+L 232.062336 118.966313 
+L 240.470589 116.093527 
+L 248.878842 112.450449 
+L 257.287095 110.854561 
+L 265.695349 110.854561 
+L 274.103602 110.854561 
+L 282.511855 110.854561 
+L 290.920108 110.854561 
+L 299.328361 110.854561 
+L 307.736615 110.854561 
+L 316.144868 110.854561 
+L 324.553121 110.854561 
+L 332.961374 110.854561 
+L 341.369627 110.854561 
+L 349.777881 110.854561 
+L 358.186134 110.854561 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_64">
+    <path d="M 89.122031 60.755469 
+L 97.530284 60.810177 
+L 105.938538 60.880043 
+L 114.346791 60.967679 
+L 122.755044 61.079568 
+L 131.163297 61.219944 
+L 139.57155 61.397452 
+L 147.979804 61.621919 
+L 156.388057 61.905774 
+L 164.79631 62.261801 
+L 173.204563 62.711656 
+L 181.612817 63.280139 
+L 190.02107 63.994091 
+L 198.429323 64.896388 
+L 206.837576 66.036938 
+L 215.245829 67.472762 
+L 223.654083 69.28241 
+L 232.062336 71.579026 
+L 240.470589 74.477631 
+L 248.878842 78.159131 
+L 257.287095 80.336725 
+L 265.695349 81.402052 
+L 274.103602 82.752645 
+L 282.511855 84.46187 
+L 290.920108 87.325911 
+L 299.328361 94.51964 
+L 307.736615 103.59562 
+L 316.144868 105.492936 
+L 324.553121 107.717396 
+L 332.961374 110.854561 
+L 341.369627 110.854561 
+L 349.777881 110.854561 
+L 358.186134 110.854561 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_65">
+    <path d="M 89.122031 155.966311 
+L 97.530284 155.947422 
+L 105.938538 155.923675 
+L 114.346791 155.893351 
+L 122.755044 155.85522 
+L 131.163297 155.806538 
+L 139.57155 155.74481 
+L 147.979804 155.666541 
+L 156.388057 155.5673 
+L 164.79631 155.440598 
+L 173.204563 155.279843 
+L 181.612817 155.075906 
+L 190.02107 154.815868 
+L 198.429323 154.486014 
+L 206.837576 154.067667 
+L 215.245829 153.53534 
+L 223.654083 152.858642 
+L 232.062336 152.003141 
+L 240.470589 150.916849 
+L 248.878842 149.544304 
+L 257.287095 147.245402 
+L 265.695349 143.959748 
+L 274.103602 139.799318 
+L 282.511855 134.53028 
+L 290.920108 128.058257 
+L 299.328361 120.728786 
+L 307.736615 111.478042 
+L 316.144868 110.854561 
+L 324.553121 110.854561 
+L 332.961374 110.854561 
+L 341.369627 110.854561 
+L 349.777881 110.854561 
+L 358.186134 110.854561 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_66">
+    <path d="M 89.122031 92.344544 
+L 97.530284 92.35872 
+L 105.938538 92.376244 
+L 114.346791 92.399048 
+L 122.755044 92.427258 
+L 131.163297 92.463945 
+L 139.57155 92.510592 
+L 147.979804 92.569897 
+L 156.388057 92.645287 
+L 164.79631 92.743286 
+L 173.204563 92.868124 
+L 181.612817 93.02709 
+L 190.02107 93.232801 
+L 198.429323 93.494653 
+L 206.837576 93.827793 
+L 215.245829 94.25601 
+L 223.654083 94.804724 
+L 232.062336 95.495926 
+L 240.470589 96.37854 
+L 248.878842 97.487559 
+L 257.287095 99.070272 
+L 265.695349 101.221333 
+L 274.103602 103.943532 
+L 282.511855 107.392301 
+L 290.920108 110.854561 
+L 299.328361 110.854561 
+L 307.736615 110.854561 
+L 316.144868 110.854561 
+L 324.553121 110.835848 
+L 332.961374 110.768194 
+L 341.369627 110.854561 
+L 349.777881 110.854561 
+L 358.186134 110.854561 
+L 366.594387 110.854561 
+L 375.00264 110.854561 
+L 383.410893 110.854561 
+L 391.819147 110.854561 
+L 400.2274 110.854561 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #808080; stroke-opacity: 0.7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-line2d_67">
+    <path d="M 89.122031 28.634791 
+L 97.530284 28.645461 
+L 105.938538 28.659052 
+L 114.346791 28.67615 
+L 122.755044 28.697923 
+L 131.163297 28.725317 
+L 139.57155 28.759971 
+L 147.979804 28.80381 
+L 156.388057 28.859269 
+L 164.79631 28.929034 
+L 173.204563 29.017243 
+L 181.612817 29.128783 
+L 190.02107 29.269232 
+L 198.429323 29.446844 
+L 206.837576 29.67148 
+L 215.245829 29.954814 
+L 223.654083 30.312472 
+L 232.062336 30.766047 
+L 240.470589 31.33915 
+L 248.878842 32.06614 
+L 257.287095 32.318394 
+L 265.695349 32.1917 
+L 274.103602 32.031276 
+L 282.511855 31.828103 
+L 290.920108 31.579209 
+L 299.328361 31.309545 
+L 307.736615 30.972547 
+L 316.144868 30.586779 
+L 324.553121 31.665387 
+L 332.961374 34.064666 
+L 341.369627 36.998482 
+L 349.777881 40.860469 
+L 358.186134 45.751213 
+L 366.594387 51.252353 
+L 375.00264 58.14497 
+L 383.410893 66.873644 
+L 391.819147 77.927464 
+L 400.2274 91.925802 
+L 408.635653 110.854561 
+L 417.043906 110.854561 
+" clip-path="url(#lasso-pbcb82f2123)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-patch_3">
+    <path d="M 72.725938 216.03625 
+L 72.725938 19.710912 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-patch_4">
+    <path d="M 72.725937 216.03625 
+L 433.44 216.03625 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="lasso-text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="114.346791" y="194.865929" transform="rotate(-0 114.346791 194.865929)">longitude</text>
+   </g>
+   <g id="lasso-text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="114.346791" y="221.998664" transform="rotate(-0 114.346791 221.998664)">latitude</text>
+   </g>
+   <g id="lasso-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="114.346791" y="21.67615" transform="rotate(-0 114.346791 21.67615)">income</text>
+   </g>
+   <g id="lasso-text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: currentColor" x="206.837576" y="140.737611" transform="rotate(-0 206.837576 140.737611)">other five features</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="lasso-pbcb82f2123">
+   <rect x="72.725938" y="19.710912" width="360.714062" height="196.325338"/>
+  </clipPath>
+ </defs>
+</svg>

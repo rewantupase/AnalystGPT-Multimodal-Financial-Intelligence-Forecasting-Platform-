@@ -1,0 +1,32 @@
+{
+ "base": 2.0224418038024816,
+ "pred": 3.603526700025226,
+ "phi": {
+  "longitude": 1.435,
+  "latitude": -0.171,
+  "home age": 0.049,
+  "rooms": -0.149,
+  "bedrooms": -0.031,
+  "population": 0.448,
+  "households": 0.014,
+  "income": -0.013
+ },
+ "perm": {
+  "longitude": 1.047,
+  "latitude": 1.176,
+  "home age": 0.033,
+  "rooms": 0.162,
+  "bedrooms": 0.052,
+  "population": 0.132,
+  "households": 0.015,
+  "income": 0.498
+ },
+ "income_alone": 0.4979562509714503,
+ "income_twin": [
+  0.1683949240170286,
+  0.09506660033671939
+ ],
+ "naive": -3.280132157896226,
+ "weighted": 9.655196126219202,
+ "ate_r2": 0.8432975726317061
+}

@@ -1,0 +1,309 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="forest-figure_1">
+  <g id="forest-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="forest-axes_1">
+   <g id="forest-patch_2">
+    <path d="M 62.674063 218.439063 
+L 433.44 218.439063 
+L 433.44 21.753188 
+L 62.674063 21.753188 
+L 62.674063 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="forest-matplotlib.axis_1">
+    <g id="forest-xtick_1">
+     <g id="forest-line2d_1">
+      <path d="M 79.52706 218.439063 
+L 79.52706 21.753188 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_2">
+      <defs>
+       <path id="forest-mba327517db" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#forest-mba327517db" x="79.52706" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="79.52706" y="234.55625" transform="rotate(-0 79.52706 234.55625)">1</text>
+     </g>
+    </g>
+    <g id="forest-xtick_2">
+     <g id="forest-line2d_3">
+      <path d="M 144.448574 218.439063 
+L 144.448574 21.753188 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_4">
+      <g>
+       <use xlink:href="#forest-mba327517db" x="144.448574" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="144.448574" y="234.55625" transform="rotate(-0 144.448574 234.55625)">3</text>
+     </g>
+    </g>
+    <g id="forest-xtick_3">
+     <g id="forest-line2d_5">
+      <path d="M 215.596274 218.439063 
+L 215.596274 21.753188 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_6">
+      <g>
+       <use xlink:href="#forest-mba327517db" x="215.596274" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="215.596274" y="234.55625" transform="rotate(-0 215.596274 234.55625)">10</text>
+     </g>
+    </g>
+    <g id="forest-xtick_4">
+     <g id="forest-line2d_7">
+      <path d="M 280.517788 218.439063 
+L 280.517788 21.753188 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_8">
+      <g>
+       <use xlink:href="#forest-mba327517db" x="280.517788" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="280.517788" y="234.55625" transform="rotate(-0 280.517788 234.55625)">30</text>
+     </g>
+    </g>
+    <g id="forest-xtick_5">
+     <g id="forest-line2d_9">
+      <path d="M 351.665489 218.439063 
+L 351.665489 21.753188 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_10">
+      <g>
+       <use xlink:href="#forest-mba327517db" x="351.665489" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="351.665489" y="234.55625" transform="rotate(-0 351.665489 234.55625)">100</text>
+     </g>
+    </g>
+    <g id="forest-xtick_6">
+     <g id="forest-line2d_11">
+      <path d="M 416.587003 218.439063 
+L 416.587003 21.753188 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_12">
+      <g>
+       <use xlink:href="#forest-mba327517db" x="416.587003" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.587003" y="234.55625" transform="rotate(-0 416.587003 234.55625)">300</text>
+     </g>
+    </g>
+    <g id="forest-text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="248.057031" y="250.557187" transform="rotate(-0 248.057031 250.557187)">Trees in the forest</text>
+    </g>
+   </g>
+   <g id="forest-matplotlib.axis_2">
+    <g id="forest-ytick_1">
+     <g id="forest-line2d_13">
+      <path d="M 62.674063 206.392388 
+L 433.44 206.392388 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_14">
+      <defs>
+       <path id="forest-m1bb16d3c59" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="206.392388" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="210.950982" transform="rotate(-0 55.674063 210.950982)">0.50</text>
+     </g>
+    </g>
+    <g id="forest-ytick_2">
+     <g id="forest-line2d_15">
+      <path d="M 62.674063 180.113505 
+L 433.44 180.113505 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_16">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="180.113505" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="184.672099" transform="rotate(-0 55.674063 184.672099)">0.55</text>
+     </g>
+    </g>
+    <g id="forest-ytick_3">
+     <g id="forest-line2d_17">
+      <path d="M 62.674063 153.834623 
+L 433.44 153.834623 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_18">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="153.834623" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="158.393216" transform="rotate(-0 55.674063 158.393216)">0.60</text>
+     </g>
+    </g>
+    <g id="forest-ytick_4">
+     <g id="forest-line2d_19">
+      <path d="M 62.674063 127.55574 
+L 433.44 127.55574 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_20">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="127.55574" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="132.114334" transform="rotate(-0 55.674063 132.114334)">0.65</text>
+     </g>
+    </g>
+    <g id="forest-ytick_5">
+     <g id="forest-line2d_21">
+      <path d="M 62.674063 101.276857 
+L 433.44 101.276857 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_22">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="101.276857" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="105.835451" transform="rotate(-0 55.674063 105.835451)">0.70</text>
+     </g>
+    </g>
+    <g id="forest-ytick_6">
+     <g id="forest-line2d_23">
+      <path d="M 62.674063 74.997974 
+L 433.44 74.997974 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_24">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="74.997974" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="79.556568" transform="rotate(-0 55.674063 79.556568)">0.75</text>
+     </g>
+    </g>
+    <g id="forest-ytick_7">
+     <g id="forest-line2d_25">
+      <path d="M 62.674063 48.719092 
+L 433.44 48.719092 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_26">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="48.719092" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="53.277685" transform="rotate(-0 55.674063 53.277685)">0.80</text>
+     </g>
+    </g>
+    <g id="forest-ytick_8">
+     <g id="forest-line2d_27">
+      <path d="M 62.674063 22.440209 
+L 433.44 22.440209 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="forest-line2d_28">
+      <g>
+       <use xlink:href="#forest-m1bb16d3c59" x="62.674063" y="22.440209" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="forest-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="55.674063" y="26.998803" transform="rotate(-0 55.674063 26.998803)">0.85</text>
+     </g>
+    </g>
+    <g id="forest-text_16">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.0725" y="120.096125" transform="rotate(-90 22.0725 120.096125)">RMSE on unseen homes ($100,000s)</text>
+    </g>
+   </g>
+   <g id="forest-line2d_29">
+    <path d="M 79.52706 30.693455 
+L 144.448574 135.096846 
+L 215.596274 185.920513 
+L 280.517788 200.40921 
+L 351.665489 207.852894 
+L 416.587003 209.498795 
+" clip-path="url(#forest-p53bc147f65)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="forest-m7e23ca5623" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#forest-p53bc147f65)">
+     <use xlink:href="#forest-m7e23ca5623" x="79.52706" y="30.693455" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#forest-m7e23ca5623" x="144.448574" y="135.096846" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#forest-m7e23ca5623" x="215.596274" y="185.920513" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#forest-m7e23ca5623" x="280.517788" y="200.40921" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#forest-m7e23ca5623" x="351.665489" y="207.852894" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#forest-m7e23ca5623" x="416.587003" y="209.498795" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="forest-patch_3">
+    <path d="M 62.674063 218.439062 
+L 62.674063 21.753188 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="forest-patch_4">
+    <path d="M 62.674063 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="forest-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="79.52706" y="21.693455" transform="rotate(-0 79.52706 21.693455)">0.83</text>
+   </g>
+   <g id="forest-text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.587003" y="200.498795" transform="rotate(-0 416.587003 200.498795)">0.49</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="forest-p53bc147f65">
+   <rect x="62.674063" y="21.753188" width="370.765938" height="196.685875"/>
+  </clipPath>
+ </defs>
+</svg>

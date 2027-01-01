@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI engineer playbook</title>
-<meta name="claude:search" content="A handbook for becoming an AI engineer, shown as a shelf of coloured folders. Chapters cover maths, machine learning, transformers, training, inference, RAG, agents, evals, security, system design, coding and interviews, with diagrams, measured charts and tested code. Includes a GPU memory calculator, a sampling playground and a flashcard quiz. Also: study guide, interview prep, textbook, cheat sheet.">
+<title>%%TITLE%%</title>
+<meta name="claude:search" content="%%SEARCH%%">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
 <style>
@@ -54,8 +54,8 @@ output b{font:800 34px "Sofia Sans Condensed",sans-serif}.r{display:grid;grid-te
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <nav id="bar" aria-label="Main"><a href="#home">Library</a><a href="#quiz">Quiz</a><a href="#interviews">Interviews</a><span id="now"></span></nav>
 <main>
-<section id="home" class="wrap"><h1>The AI engineer playbook</h1><p class="in">%%NCH%% folders, from first principles to the job offer. The charts come from running the code that sits beside them. Short on time? Read Transformers, RAG, Agents and Evals, then take the quiz.</p>
-<input id="q" type="search" placeholder="Search, e.g. KV cache" aria-label="Search the playbook"><ul id="hits" hidden></ul><div id="lib">%%SHELF%%</div></section>
+<section id="home" class="wrap"><h1>%%H1%%</h1><p class="in">%%INTRO%%</p>
+<input id="q" type="search" placeholder="%%PH%%" aria-label="Search the playbook"><ul id="hits" hidden></ul><div id="lib">%%SHELF%%</div></section>
 %%ARTS%%
 <section id="quiz" class="wrap" hidden><h1>Quiz</h1><p>%%NQ%% interview questions. <span class="only">Answer aloud first, then reveal. A card counts as learned after two correct answers. Progress stays in this browser.</span></p>
 <div class="sel"><div class="f"><label for="z-top">Topic</label><select id="z-top"></select></div><button type="button" id="z-reset">Start over</button></div>
@@ -71,11 +71,9 @@ $('q').addEventListener('input',()=>{const s=$('q').value.trim().toLowerCase(),u
 const r=idx.map(o=>({o,n:o.x.toLowerCase().split(s).length-1+(o.t.toLowerCase().includes(s)?50:0)})).filter(r=>r.n).sort((a,b)=>b.n-a.n);
 if(!r.length){u.innerHTML='<li>Nothing found. Try a shorter word.</li>';return}
 r.forEach(({o})=>{const i=o.x.toLowerCase().indexOf(s),l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('strong'),m=document.createElement('small');a.href='#'+o.id;b.textContent=o.t;m.textContent=i<0?'':'… '+o.x.slice(Math.max(0,i-50),i+90)+' …';a.append(b,m);l.append(a);u.append(l)})});
-const vr=()=>{const n=i=>Math.max(0,+$(i).value||0),w=n('v-size')*n('v-bits')/8,per=2*n('v-layers')*n('v-kv')*2,k=per*n('v-ctx')*n('v-users')/1e9,t=(w+k)*1.1;$('v-out').innerHTML=`<b>${t.toFixed(1)} GB</b> with 10% overhead<br>Weights ${w.toFixed(1)} GB, KV cache ${k.toFixed(1)} GB (${(per/1024).toFixed(0)} KB per token at 16-bit)`};$('vram').addEventListener('input',vr);vr();
-const W=[['caution',3.2],['relief',2.9],['surprise',2.4],['a',1.9],['optimism',1.7],['fear',1.1],['joy',.2],['bananas',-1.6]];
-const sp=()=>{const t=+$('s-t').value,p=+$('s-p').value,z=W.map(w=>Math.exp(w[1]/t)),s=z.reduce((a,b)=>a+b);let c=0;$('s-tv').textContent=t.toFixed(2);$('s-pv').textContent=p.toFixed(2);const keep=z.map(v=>{const k=c<p-1e-9;c+=v/s;return k}),ks=z.reduce((a,v,i)=>a+(keep[i]?v:0),0);$('s-bars').innerHTML=W.map((w,i)=>{const v=keep[i]?100*z[i]/ks:0;return`<div class="r${keep[i]?'':' off'}"><span>${w[0]}</span><i style="width:${v}%"></i><span>${keep[i]?v.toFixed(v<1?1:0)+'%':'cut'}</span></div>`}).join('')};$('samp').addEventListener('input',sp);sp();
-let box={};try{box=JSON.parse(localStorage.getItem('playbook-quiz')||'{}')}catch{}
-const save=()=>{try{localStorage.setItem('playbook-quiz',JSON.stringify(box))}catch{}},tops=['All topics',...new Set(QA.map(q=>q[0]))];$('z-top').innerHTML=tops.map(t=>`<option>${t}</option>`).join('');let last=-1;
+%%JS%%
+let box={};try{box=JSON.parse(localStorage.getItem('%%KEY%%')||'{}')}catch{}
+const save=()=>{try{localStorage.setItem('%%KEY%%',JSON.stringify(box))}catch{}},tops=['All topics',...new Set(QA.map(q=>q[0]))];$('z-top').innerHTML=tops.map(t=>`<option>${t}</option>`).join('');let last=-1;
 const deal=()=>{const t=$('z-top').value,pool=QA.map((q,i)=>i).filter(i=>t==='All topics'||QA[i][0]===t),left=pool.filter(i=>(box[QA[i][1]]||0)<2),c=$('card');const known=pool.length-left.length;
 if(!left.length){c.innerHTML=`<h2>All ${pool.length} learned</h2><p>Pick another topic, or start over in a week to see what stuck.</p>`;return}
 const ch=left.filter(i=>i!==last),src=ch.length?ch:left,i=src[Math.floor(Math.random()*src.length)];last=i;const q=QA[i];

@@ -1,0 +1,263 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="peek-figure_1">
+  <g id="peek-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="peek-axes_1">
+   <g id="peek-patch_2">
+    <path d="M 51.227188 218.439063 
+L 433.44 218.439063 
+L 433.44 16.216388 
+L 51.227188 16.216388 
+L 51.227188 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="peek-matplotlib.axis_1">
+    <g id="peek-xtick_1">
+     <g id="peek-line2d_1">
+      <defs>
+       <path id="peek-m4b2c7236bb" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#peek-m4b2c7236bb" x="91.261336" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="91.261336" y="234.55625" transform="rotate(-0 91.261336 234.55625)">1</text>
+     </g>
+    </g>
+    <g id="peek-xtick_2">
+     <g id="peek-line2d_2">
+      <g>
+       <use xlink:href="#peek-m4b2c7236bb" x="166.797465" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="166.797465" y="234.55625" transform="rotate(-0 166.797465 234.55625)">2</text>
+     </g>
+    </g>
+    <g id="peek-xtick_3">
+     <g id="peek-line2d_3">
+      <g>
+       <use xlink:href="#peek-m4b2c7236bb" x="242.333594" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="242.333594" y="234.55625" transform="rotate(-0 242.333594 234.55625)">5</text>
+     </g>
+    </g>
+    <g id="peek-xtick_4">
+     <g id="peek-line2d_4">
+      <g>
+       <use xlink:href="#peek-m4b2c7236bb" x="317.869723" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="317.869723" y="234.55625" transform="rotate(-0 317.869723 234.55625)">10</text>
+     </g>
+    </g>
+    <g id="peek-xtick_5">
+     <g id="peek-line2d_5">
+      <g>
+       <use xlink:href="#peek-m4b2c7236bb" x="393.405852" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="393.405852" y="234.55625" transform="rotate(-0 393.405852 234.55625)">20</text>
+     </g>
+    </g>
+    <g id="peek-text_6">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="242.333594" y="250.557187" transform="rotate(-0 242.333594 250.557187)">Times you checked the result</text>
+    </g>
+   </g>
+   <g id="peek-matplotlib.axis_2">
+    <g id="peek-ytick_1">
+     <g id="peek-line2d_6">
+      <path d="M 51.227188 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="peek-line2d_7">
+      <defs>
+       <path id="peek-m34bd661053" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#peek-m34bd661053" x="51.227188" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="222.997656" transform="rotate(-0 44.227188 222.997656)">0</text>
+     </g>
+    </g>
+    <g id="peek-ytick_2">
+     <g id="peek-line2d_8">
+      <path d="M 51.227188 179.920458 
+L 433.44 179.920458 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="peek-line2d_9">
+      <g>
+       <use xlink:href="#peek-m34bd661053" x="51.227188" y="179.920458" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="184.479051" transform="rotate(-0 44.227188 184.479051)">5</text>
+     </g>
+    </g>
+    <g id="peek-ytick_3">
+     <g id="peek-line2d_10">
+      <path d="M 51.227188 141.401853 
+L 433.44 141.401853 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="peek-line2d_11">
+      <g>
+       <use xlink:href="#peek-m34bd661053" x="51.227188" y="141.401853" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="145.960447" transform="rotate(-0 44.227188 145.960447)">10</text>
+     </g>
+    </g>
+    <g id="peek-ytick_4">
+     <g id="peek-line2d_12">
+      <path d="M 51.227188 102.883248 
+L 433.44 102.883248 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="peek-line2d_13">
+      <g>
+       <use xlink:href="#peek-m34bd661053" x="51.227188" y="102.883248" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="107.441842" transform="rotate(-0 44.227188 107.441842)">15</text>
+     </g>
+    </g>
+    <g id="peek-ytick_5">
+     <g id="peek-line2d_14">
+      <path d="M 51.227188 64.364643 
+L 433.44 64.364643 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="peek-line2d_15">
+      <g>
+       <use xlink:href="#peek-m34bd661053" x="51.227188" y="64.364643" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="68.923237" transform="rotate(-0 44.227188 68.923237)">20</text>
+     </g>
+    </g>
+    <g id="peek-ytick_6">
+     <g id="peek-line2d_16">
+      <path d="M 51.227188 25.846039 
+L 433.44 25.846039 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="peek-line2d_17">
+      <g>
+       <use xlink:href="#peek-m34bd661053" x="51.227188" y="25.846039" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="peek-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="44.227188" y="30.404632" transform="rotate(-0 44.227188 30.404632)">25</text>
+     </g>
+    </g>
+    <g id="peek-text_13">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="117.327725" transform="rotate(-90 22.074375 117.327725)">False wins when nothing changed (%)</text>
+    </g>
+   </g>
+   <g id="peek-patch_3">
+    <path d="M 68.600497 218.439063 
+L 113.922175 218.439063 
+L 113.922175 183.001946 
+L 68.600497 183.001946 
+z
+" clip-path="url(#peek-p6520cf58b1)" style="fill: #257de0"/>
+   </g>
+   <g id="peek-patch_4">
+    <path d="M 144.136626 218.439063 
+L 189.458303 218.439063 
+L 189.458303 155.84633 
+L 144.136626 155.84633 
+z
+" clip-path="url(#peek-p6520cf58b1)" style="fill: #f47230"/>
+   </g>
+   <g id="peek-patch_5">
+    <path d="M 219.672755 218.439063 
+L 264.994432 218.439063 
+L 264.994432 105.964737 
+L 219.672755 105.964737 
+z
+" clip-path="url(#peek-p6520cf58b1)" style="fill: #f47230"/>
+   </g>
+   <g id="peek-patch_6">
+    <path d="M 295.208884 218.439063 
+L 340.530561 218.439063 
+L 340.530561 68.986876 
+L 295.208884 68.986876 
+z
+" clip-path="url(#peek-p6520cf58b1)" style="fill: #f47230"/>
+   </g>
+   <g id="peek-patch_7">
+    <path d="M 370.745013 218.439063 
+L 416.06669 218.439063 
+L 416.06669 25.846039 
+L 370.745013 25.846039 
+z
+" clip-path="url(#peek-p6520cf58b1)" style="fill: #f47230"/>
+   </g>
+   <g id="peek-line2d_18">
+    <path d="M 51.227188 179.920458 
+L 433.44 179.920458 
+" clip-path="url(#peek-p6520cf58b1)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="peek-patch_8">
+    <path d="M 51.227188 218.439063 
+L 51.227188 16.216388 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="peek-patch_9">
+    <path d="M 51.227188 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="peek-text_14">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="91.261336" y="179.150086" transform="rotate(-0 91.261336 179.150086)">5%</text>
+   </g>
+   <g id="peek-text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="166.797465" y="151.994469" transform="rotate(-0 166.797465 151.994469)">8%</text>
+   </g>
+   <g id="peek-text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="242.333594" y="102.112876" transform="rotate(-0 242.333594 102.112876)">15%</text>
+   </g>
+   <g id="peek-text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="317.869723" y="65.135016" transform="rotate(-0 317.869723 65.135016)">19%</text>
+   </g>
+   <g id="peek-text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="393.405852" y="21.994178" transform="rotate(-0 393.405852 21.994178)">25%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="peek-p6520cf58b1">
+   <rect x="51.227188" y="16.216388" width="382.212812" height="202.222675"/>
+  </clipPath>
+ </defs>
+</svg>

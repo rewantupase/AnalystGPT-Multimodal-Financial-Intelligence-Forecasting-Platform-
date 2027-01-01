@@ -1,0 +1,61 @@
+{
+ "auc": {
+  "Census income": {
+   "Logistic": 0.9055441881748787,
+   "kNN": 0.8785948038334195,
+   "Random forest": 0.918784007575551,
+   "LightGBM": 0.9282633559029424,
+   "Neural net": 0.9005432436533162
+  },
+  "Expensive homes": {
+   "Logistic": 0.9165705854567628,
+   "kNN": 0.9235884069926094,
+   "Random forest": 0.9553723374944981,
+   "LightGBM": 0.965720257525397,
+   "Neural net": 0.9435549754372583
+  },
+  "Breast cancer": {
+   "Logistic": 0.992644597525525,
+   "kNN": 0.989733437167769,
+   "Random forest": 0.9912876523150725,
+   "LightGBM": 0.9911302444025392,
+   "Neural net": 0.9775050918507167
+  }
+ },
+ "seconds": {
+  "Census income": {
+   "Logistic": 0.07,
+   "kNN": 0.03,
+   "Random forest": 1.41,
+   "LightGBM": 0.48,
+   "Neural net": 3.96
+  },
+  "Expensive homes": {
+   "Logistic": 0.02,
+   "kNN": 0.01,
+   "Random forest": 1.75,
+   "LightGBM": 0.22,
+   "Neural net": 2.24
+  },
+  "Breast cancer": {
+   "Logistic": 0.0,
+   "kNN": 0.0,
+   "Random forest": 0.43,
+   "LightGBM": 0.09,
+   "Neural net": 0.06
+  }
+ },
+ "brier": {
+  "LightGBM": 0.08832157107749938,
+  "Naive Bayes": 0.17043562677835655
+ },
+ "winner": [
+  0.58,
+  0.485
+ ],
+ "psi": {
+  "same": 0.003463122636950723,
+  "small": 0.06306103416388494,
+  "big": 0.6031063263967387
+ }
+}

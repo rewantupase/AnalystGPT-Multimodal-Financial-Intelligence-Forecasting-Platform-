@@ -1,16 +1,19 @@
-# The AI engineer playbook
+# The playbooks
 
-- `AI-Engineer-Playbook.pdf`: the whole book, offline
-- `site/index.html`: the same book with search, calculators and a quiz
-- `chapters/`: the text, in Markdown
-- `labs/`: the programs behind the code and charts
+| Volume | Folder | Book |
+|---|---|---|
+| 1. AI engineer | `ai/` | `AI-Engineer-Playbook.pdf` |
+| 2. Machine learning | `ml/` | `Machine-Learning-Playbook.pdf` |
 
-Run the labs:
+In each folder: `chapters/` is the text, `labs/` holds the programs behind the code and charts, `site/index.html` is the book with search, calculators and a quiz, and `book.py` sets its look.
 
-    pip install torch numpy matplotlib scikit-learn markdown pygments
-    cd labs && sh fetch_refs.sh refs        # papers and Shakespeare; needs pdftotext
-    python gpt.py refs/shakes.txt           # about 2 minutes on 4 CPU cores
-    python bpe.py refs/shakes.txt; python rag.py refs
-    python agent.py                         # the others take no arguments
-    cd .. && python build.py                # rebuild the site
-    node pdf.js                             # rebuild the PDF; needs playwright
+Run the labs (Python 3.12):
+
+    pip install torch numpy pandas matplotlib scikit-learn lightgbm markdown pygments
+    export PYTHONPATH=$PWD/labs
+    sh labs/fetch_data.sh data && export DATA=$PWD/data     # volumes 2 and 3, about 250 MB
+    python ml/labs/trees.py                                 # each lab is one file
+    python build.py ml                                      # rebuild a site
+    node pdf.js ml Machine-Learning-Playbook.pdf            # rebuild a PDF; needs playwright
+
+Volume 1 also needs reference texts: `sh ai/labs/fetch_refs.sh refs`, then `python ai/labs/gpt.py refs/shakes.txt`, `python ai/labs/bpe.py refs/shakes.txt` and `python ai/labs/rag.py refs`.

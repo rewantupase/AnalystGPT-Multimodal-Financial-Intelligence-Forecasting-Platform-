@@ -1,8 +1,8 @@
 """Shared chart style. Text and axes are tagged so the site can recolour them per theme."""
-import json, pathlib, re, matplotlib
+import json, pathlib, re, sys, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT = pathlib.Path(__file__).parent / "out"; OUT.mkdir(exist_ok=True)
+OUT = pathlib.Path(sys.argv[0]).resolve().parent / "out"; OUT.mkdir(exist_ok=True)
 B, O, A = "#257de0", "#f47230", "#00a888"          # blue, orange, aqua
 INK, MUTE = "#101010", "#808080"
 plt.rcParams.update({"svg.fonttype": "none", "font.family": "sans-serif", "font.size": 12,

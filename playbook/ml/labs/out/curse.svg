@@ -1,0 +1,307 @@
+<svg viewBox="0 0 446.4 266.4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="curse-figure_1">
+  <g id="curse-patch_1">
+   <path d="M 0 266.4 
+L 446.4 266.4 
+L 446.4 0 
+L 0 0 
+L 0 266.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="curse-axes_1">
+   <g id="curse-patch_2">
+    <path d="M 55.040938 218.439063 
+L 433.44 218.439063 
+L 433.44 17.518594 
+L 55.040938 17.518594 
+L 55.040938 218.439063 
+z
+" style="fill: none"/>
+   </g>
+   <g id="curse-matplotlib.axis_1">
+    <g id="curse-xtick_1">
+     <g id="curse-line2d_1">
+      <path d="M 72.240895 218.439063 
+L 72.240895 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_2">
+      <defs>
+       <path id="curse-m300fe90859" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="72.240895" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="72.240895" y="234.55625" transform="rotate(-0 72.240895 234.55625)">1</text>
+     </g>
+    </g>
+    <g id="curse-xtick_2">
+     <g id="curse-line2d_3">
+      <path d="M 110.608888 218.439063 
+L 110.608888 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_4">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="110.608888" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="110.608888" y="234.55625" transform="rotate(-0 110.608888 234.55625)">2</text>
+     </g>
+    </g>
+    <g id="curse-xtick_3">
+     <g id="curse-line2d_5">
+      <path d="M 161.328616 218.439063 
+L 161.328616 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_6">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="161.328616" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="161.328616" y="234.55625" transform="rotate(-0 161.328616 234.55625)">5</text>
+     </g>
+    </g>
+    <g id="curse-xtick_4">
+     <g id="curse-line2d_7">
+      <path d="M 199.696608 218.439063 
+L 199.696608 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_8">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="199.696608" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="199.696608" y="234.55625" transform="rotate(-0 199.696608 234.55625)">10</text>
+     </g>
+    </g>
+    <g id="curse-xtick_5">
+     <g id="curse-line2d_9">
+      <path d="M 238.064601 218.439063 
+L 238.064601 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_10">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="238.064601" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="238.064601" y="234.55625" transform="rotate(-0 238.064601 234.55625)">20</text>
+     </g>
+    </g>
+    <g id="curse-xtick_6">
+     <g id="curse-line2d_11">
+      <path d="M 288.784329 218.439063 
+L 288.784329 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_12">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="288.784329" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="288.784329" y="234.55625" transform="rotate(-0 288.784329 234.55625)">50</text>
+     </g>
+    </g>
+    <g id="curse-xtick_7">
+     <g id="curse-line2d_13">
+      <path d="M 327.152322 218.439063 
+L 327.152322 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_14">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="327.152322" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="327.152322" y="234.55625" transform="rotate(-0 327.152322 234.55625)">100</text>
+     </g>
+    </g>
+    <g id="curse-xtick_8">
+     <g id="curse-line2d_15">
+      <path d="M 416.240043 218.439063 
+L 416.240043 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_16">
+      <g>
+       <use xlink:href="#curse-m300fe90859" x="416.240043" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="416.240043" y="234.55625" transform="rotate(-0 416.240043 234.55625)">500</text>
+     </g>
+    </g>
+    <g id="curse-text_9">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="244.240469" y="250.557187" transform="rotate(-0 244.240469 250.557187)">Number of features</text>
+    </g>
+   </g>
+   <g id="curse-matplotlib.axis_2">
+    <g id="curse-ytick_1">
+     <g id="curse-line2d_17">
+      <path d="M 55.040938 218.439063 
+L 433.44 218.439063 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_18">
+      <defs>
+       <path id="curse-m5bbca9bc27" d="M 0 0 
+L -3.5 0 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#curse-m5bbca9bc27" x="55.040938" y="218.439063" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="222.997656" transform="rotate(-0 48.040938 222.997656)">0.0</text>
+     </g>
+    </g>
+    <g id="curse-ytick_2">
+     <g id="curse-line2d_19">
+      <path d="M 55.040938 178.254969 
+L 433.44 178.254969 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_20">
+      <g>
+       <use xlink:href="#curse-m5bbca9bc27" x="55.040938" y="178.254969" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="182.813562" transform="rotate(-0 48.040938 182.813562)">0.2</text>
+     </g>
+    </g>
+    <g id="curse-ytick_3">
+     <g id="curse-line2d_21">
+      <path d="M 55.040938 138.070875 
+L 433.44 138.070875 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_22">
+      <g>
+       <use xlink:href="#curse-m5bbca9bc27" x="55.040938" y="138.070875" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="142.629469" transform="rotate(-0 48.040938 142.629469)">0.4</text>
+     </g>
+    </g>
+    <g id="curse-ytick_4">
+     <g id="curse-line2d_23">
+      <path d="M 55.040938 97.886781 
+L 433.44 97.886781 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_24">
+      <g>
+       <use xlink:href="#curse-m5bbca9bc27" x="55.040938" y="97.886781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="102.445375" transform="rotate(-0 48.040938 102.445375)">0.6</text>
+     </g>
+    </g>
+    <g id="curse-ytick_5">
+     <g id="curse-line2d_25">
+      <path d="M 55.040938 57.702687 
+L 433.44 57.702687 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_26">
+      <g>
+       <use xlink:href="#curse-m5bbca9bc27" x="55.040938" y="57.702687" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="62.261281" transform="rotate(-0 48.040938 62.261281)">0.8</text>
+     </g>
+    </g>
+    <g id="curse-ytick_6">
+     <g id="curse-line2d_27">
+      <path d="M 55.040938 17.518594 
+L 433.44 17.518594 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #808080; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="curse-line2d_28">
+      <g>
+       <use xlink:href="#curse-m5bbca9bc27" x="55.040938" y="17.518594" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="curse-text_15">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: currentColor" x="48.040938" y="22.077188" transform="rotate(-0 48.040938 22.077188)">1.0</text>
+     </g>
+    </g>
+    <g id="curse-text_16">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: currentColor" x="22.074375" y="117.978828" transform="rotate(-90 22.074375 117.978828)">Nearest ÷ average distance</text>
+    </g>
+   </g>
+   <g id="curse-line2d_29">
+    <path d="M 72.240895 218.286404 
+L 110.608888 212.122322 
+L 161.328616 176.943327 
+L 199.696608 125.240615 
+L 238.064601 108.239616 
+L 288.784329 67.550636 
+L 327.152322 57.301398 
+L 416.240043 32.293901 
+" clip-path="url(#curse-p73d6c4419c)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: square"/>
+    <defs>
+     <path id="curse-m2790c4cd9c" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g clip-path="url(#curse-p73d6c4419c)">
+     <use xlink:href="#curse-m2790c4cd9c" x="72.240895" y="218.286404" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="110.608888" y="212.122322" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="161.328616" y="176.943327" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="199.696608" y="125.240615" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="238.064601" y="108.239616" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="288.784329" y="67.550636" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="327.152322" y="57.301398" style="fill: #257de0; stroke: #257de0"/>
+     <use xlink:href="#curse-m2790c4cd9c" x="416.240043" y="32.293901" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="curse-patch_3">
+    <path d="M 55.040938 218.439063 
+L 55.040938 17.518594 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="curse-patch_4">
+    <path d="M 55.040938 218.439063 
+L 433.44 218.439063 
+" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="curse-p73d6c4419c">
+   <rect x="55.040938" y="17.518594" width="378.399062" height="200.920469"/>
+  </clipPath>
+ </defs>
+</svg>
